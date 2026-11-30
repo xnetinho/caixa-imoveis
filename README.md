@@ -53,14 +53,14 @@ e um array `ufs[]` com `data_geracao_caixa`, `coletado_em`, `fonte` e `total` **
 ## Robustez (portal protegido por Radware Bot Manager)
 
 - **Download com `curl` puro** (sem UA de navegador): padrão comprovado por probe. Headers "estilo navegador" são bloqueados (CAPTCHA). Rotacionar User-Agent **não** ajuda — é o que dispara o bloqueio.
-- **Workers paralelos com `max-parallel: 6`** + **jitter** no backoff: espalha as requisições por IPs e evita padrão rítmico.
+- **Workers paralelos com `max-parallel: 3`** + **jitter** no backoff: espalha as requisições por IPs e evita padrão rítmico.
 - **Validação de conteúdo antes de gravar**: assinatura "Lista de Im", cabeçalho reconhecível e ≥1 imóvel. UF bloqueada/falha **não sobrescreve** os arquivos bons.
 - **Colunas dinâmicas**: mapeadas pelo nome do cabeçalho (normalizado). Colunas desconhecidas são preservadas como `extra_*`.
 - **ID confiável**: extraído do link do imóvel (a coluna de ID pode vir em notação científica).
 
 ## Workflows
 
-- **Atualizar dados Caixa** (`atualizar.yml`) — a cada 2h + manual (`workflow_dispatch`). Baixa os 27 CSVs por-UF em **workers paralelos** (`max-parallel: 6`), consolida no dataset global e commita apenas se houver mudança. UFs que falham são marcadas no `_status.json` (dado anterior preservado).
+- **Atualizar dados Caixa** (`atualizar.yml`) — a cada 2h + manual (`workflow_dispatch`). Baixa os 27 CSVs por-UF em **workers paralelos** (`max-parallel: 3`), consolida no dataset global e commita apenas se houver mudança. UFs que falham são marcadas no `_status.json` (dado anterior preservado).
 - **Enriquecer geodata** (`enriquecer-geo.yml`) — **por evento** (roda após cada atualização de dados) + manual. Geocodifica os endereços sem coordenadas respeitando a **cota diária** (`GEO_LIMITE_GOOGLE`, default `800`, configurável por env var). O contador diário fica em `.github/state/_geo_daily.json`.
 - **Probe** (`probe.yml`) — diagnóstico de viabilidade (9 UFs, 2 modos de download, sem commit).
 - **Deploy GitHub Pages** (`pages.yml`) — publica `index.html` a cada push de código na `master` ou execução manual. Os dados são carregados diretamente do GitHub Raw, sem depender de redeploy.

@@ -15,13 +15,13 @@ concurrency:
 jobs:
   baixar:
     # Um worker por UF: cada runner faz 1 download (curl puro), espalhando as
-    # requisições por IPs distintos. max-parallel: 6 limita o burst para o
+    # requisições por IPs distintos. max-parallel: 3 limita o burst para o
     # Radware não marcar o tráfego vindo do ASN do GitHub.
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
       fail-fast: false
-      max-parallel: 6
+      max-parallel: 3
       matrix:
         uf: [AC, AL, AP, AM, BA, CE, DF, ES, GO, MA, MT, MS, MG, PA, PB, PR,
              PE, PI, RJ, RN, RS, RO, RR, SC, SP, SE, TO]
@@ -67,6 +67,11 @@ jobs:
         id: consolida
         run: |
           set -o pipefail
+          if ! ls -d artifacts/uf-* >/dev/null 2>&1; then
+            echo "Nenhuma UF baixou — nada a consolidar."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           for d in artifacts/uf-*; do
             uf=${d#artifacts/uf-}
             mkdir -p "data/$uf"
@@ -105,8 +110,8 @@ jobs:
     # .github/state/_geo_daily.json — não o "por execução". Quando a cota do dia
     # acaba, os ciclos seguintes viram no-op (sem chamar API).
     needs: consolidar
-    # always(): UF com 403 deixa `baixar` em falha e, sem isso, o geocode seria pulado.
-    if: ${{ always() && needs.consolidar.result == 'success' }}
+    # !cancelled(): não depende dos downloads (403 da Caixa); a cota diária é o freio.
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
