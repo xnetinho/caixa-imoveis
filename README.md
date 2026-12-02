@@ -60,8 +60,9 @@ e um array `ufs[]` com `data_geracao_caixa`, `coletado_em`, `fonte` e `total` **
 
 ## Workflows
 
-- **Atualizar dados Caixa** (`atualizar.yml`) — a cada 2h + manual (`workflow_dispatch`). Baixa os 27 CSVs por-UF em **workers paralelos** (`max-parallel: 3`), consolida no dataset global e commita apenas se houver mudança. UFs que falham são marcadas no `_status.json` (dado anterior preservado).
-- **Enriquecer geodata** (`enriquecer-geo.yml`) — **por evento** (roda após cada atualização de dados) + manual. Geocodifica os endereços sem coordenadas respeitando a **cota diária** (`GEO_LIMITE_GOOGLE`, default `800`, configurável por env var). O contador diário fica em `.github/state/_geo_daily.json`.
+- **Coleta agendada** (`scripts/baixar_local.sh`, cron num servidor próprio a cada 6h) — o Radware bloqueia os runners do GitHub. Faz o mesmo que o workflow abaixo e dá push no `master`.
+- **Atualizar dados Caixa** (`atualizar.yml`) — só manual (`workflow_dispatch`). Baixa os 27 CSVs por-UF em **workers paralelos** (`max-parallel: 3`), consolida no dataset global e commita apenas se houver mudança. UFs que falham são marcadas no `_status.json` (dado anterior preservado).
+- **Enriquecer geodata** (`enriquecer-geo.yml`) — **a cada 4h** + manual. Geocodifica os endereços sem coordenadas respeitando a **cota diária** (`GEO_LIMITE_GOOGLE`, default `800`, configurável por env var). O contador diário fica em `.github/state/_geo_daily.json`.
 - **Probe** (`probe.yml`) — diagnóstico de viabilidade (9 UFs, 2 modos de download, sem commit).
 - **Deploy GitHub Pages** (`pages.yml`) — publica `index.html` a cada push de código na `master` ou execução manual. Os dados são carregados diretamente do GitHub Raw, sem depender de redeploy.
 

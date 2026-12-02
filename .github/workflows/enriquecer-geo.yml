@@ -4,11 +4,12 @@ name: Enriquecer geodata
 # (GEO_LIMITE_GOOGLE, default 800) — o contador diário fica em
 # .github/state/_geo_daily.json e zera ao virar o dia.
 #
-# A geocodificação automática (por evento, após novos dados) acontece como job
-# `geocode` do workflow "Atualizar dados Caixa". Este workflow serve para
-# cargas completas ou retomadas MANUAIS (workflow_dispatch).
+# Roda a cada 4h (a cota diária é o freio) e também sob demanda (workflow_dispatch).
+# Independe da coleta de dados, que vem do cron em scripts/baixar_local.sh.
 
 on:
+  schedule:
+    - cron: '37 */4 * * *'
   workflow_dispatch:
     inputs:
       uf:
