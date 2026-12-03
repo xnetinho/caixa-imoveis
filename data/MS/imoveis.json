@@ -1,9 +1,9 @@
 {
  "uf": "MS",
- "data_geracao_caixa": "26/11/2026",
- "coletado_em": "27/11/2026 16:52",
+ "data_geracao_caixa": "02/12/2026",
+ "coletado_em": "03/12/2026 19:12",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_MS.csv",
- "total": 220,
+ "total": 221,
  "colunas": [
   "id",
   "uf",
@@ -19,6 +19,27 @@
   "link"
  ],
  "imoveis": [
+  {
+   "id": "8444427575940",
+   "uf": "MS",
+   "cidade": "ANTONIO JOAO",
+   "bairro": "VILA PENZO",
+   "endereco": "RUA BONIFACIO JAQUET, N. SN, LT 23 QD 61",
+   "preco": 129364.82,
+   "valor_avaliacao": 134500.0,
+   "desconto": 3.82,
+   "financiamento": "Não",
+   "descricao": "Casa, 47.99 de área total, 47.99 de área privativa, 625.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427575940",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -22.1939447,
+    "lng": -55.9599714
+   },
+   "geo_pendente": false
+  },
   {
    "id": "8787711238859",
    "uf": "MS",
@@ -37,27 +58,6 @@
     "fonte": "google",
     "lat": -22.1837797,
     "lng": -55.9530386
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444427575940",
-   "uf": "MS",
-   "cidade": "ANTONIO JOAO",
-   "bairro": "VILA PENZO",
-   "endereco": "RUA BONIFACIO JAQUET, N. SN, LT 23 QD 61",
-   "preco": 142847.5,
-   "valor_avaliacao": 134500.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 47.99 de área total, 47.99 de área privativa, 625.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427575940",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.1939447,
-    "lng": -55.9599714
    },
    "geo_pendente": false
   },
@@ -83,23 +83,44 @@
    "geo_pendente": false
   },
   {
-   "id": "1444416876440",
+   "id": "8787716236250",
    "uf": "MS",
    "cidade": "AQUIDAUANA",
-   "bairro": "VL SANTA TEREZINHA",
-   "endereco": "RUA ANTONIO CAMPELLO, N. SN, QD 463 LT 33",
-   "preco": 153783.93,
-   "valor_avaliacao": 254000.0,
-   "desconto": 39.46,
+   "bairro": "EXPOSIÇÃO",
+   "endereco": "RUA JOSE RODRIGUES DOS ANJOS, N. 955, UNIDADE 06 QUADRA 602 LOTE E",
+   "preco": 90746.77,
+   "valor_avaliacao": 155000.0,
+   "desconto": 41.46,
    "financiamento": "Sim",
-   "descricao": "Casa, 101.43 de área total, 101.43 de área privativa, 687.50 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444416876440",
+   "descricao": "Casa, 49.18 de área total, 49.18 de área privativa, 144.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716236250",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -20.4656993,
-    "lng": -55.7712048
+    "lat": -20.4474411,
+    "lng": -55.7621277
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444417682280",
+   "uf": "MS",
+   "cidade": "AQUIDAUANA",
+   "bairro": "Alto",
+   "endereco": "RUA AUGUSTO ALVES CORREA, N. 107, LT 08 QD 550",
+   "preco": 109021.08,
+   "valor_avaliacao": 185000.0,
+   "desconto": 41.07,
+   "financiamento": "Sim",
+   "descricao": "Casa, 0.00 de área total, 74.98 de área privativa, 630.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417682280",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.4502211,
+    "lng": -55.7704304
    },
    "geo_pendente": false
   },
@@ -209,23 +230,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8444406667722",
+   "id": "8444416627715",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
-   "bairro": "JARDIM CENTENARIO",
-   "endereco": "RUA BARRA DA CORDA, N. 908, CS 04",
-   "preco": 85488.44,
-   "valor_avaliacao": 198000.0,
-   "desconto": 56.83,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 54.88 de área privativa, 112.50 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406667722",
+   "bairro": "JARDIM COLORADO",
+   "endereco": "RUA LEONEL ROCHA, N. 142, QUADRA: 06 LOTE: 03",
+   "preco": 73237.36,
+   "valor_avaliacao": 186944.28,
+   "desconto": 60.83,
+   "financiamento": "Sim",
+   "descricao": "Casa, 90.00 de área total, 90.00 de área privativa, 200.00 de área do terreno, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416627715",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -20.5378367,
-    "lng": -54.6490708
+    "lat": -20.5538899,
+    "lng": -54.6582034
    },
    "geo_pendente": false
   },
@@ -235,12 +256,12 @@
    "cidade": "CAMPO GRANDE",
    "bairro": "JARDIM CENTENARIO",
    "endereco": "RUA MORRO DO CHAPEU, N. 377, LT 13 QD 22",
-   "preco": 174020.79,
+   "preco": 162419.41,
    "valor_avaliacao": 380000.0,
-   "desconto": 54.21,
+   "desconto": 57.26,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 142.19 de área privativa, 360.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405327600",
    "tipo": "casa",
    "geo": {
@@ -251,44 +272,149 @@
    "geo_pendente": false
   },
   {
-   "id": "8444410354466",
+   "id": "8444406667722",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
-   "bairro": "LOTEAMENTO RANCHO ALEGRE II",
-   "endereco": "RUA FLORA DO PANTANAL, N. 989, CS 02, QD 12 LOT 08",
-   "preco": 95360.69,
-   "valor_avaliacao": 194200.0,
-   "desconto": 50.9,
-   "financiamento": "Não",
-   "descricao": "Casa, 80.70 de área total, 59.23 de área privativa, 125.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410354466",
+   "bairro": "JARDIM CENTENARIO",
+   "endereco": "RUA BARRA DA CORDA, N. 908, CS 04",
+   "preco": 85488.44,
+   "valor_avaliacao": 198000.0,
+   "desconto": 56.83,
+   "financiamento": "Sim",
+   "descricao": "Casa, 0.00 de área total, 54.88 de área privativa, 112.50 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406667722",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -20.5115519,
-    "lng": -54.6825384
+    "lat": -20.5378367,
+    "lng": -54.6490708
    },
    "geo_pendente": false
   },
   {
-   "id": "1444418876650",
+   "id": "8555516375760",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
-   "bairro": "CAIOBA",
-   "endereco": "RUA GUAVIRAL, N. 491, LT 18, QD 09",
-   "preco": 130240.82,
-   "valor_avaliacao": 237000.0,
-   "desconto": 45.05,
+   "bairro": "VARANDAS DO CAMPO",
+   "endereco": "RUA FRANCISCO MORATO, N. 302, Apto 01, BL01  QD09  BL01  LT02",
+   "preco": 57050.29,
+   "valor_avaliacao": 115700.0,
+   "desconto": 50.7,
    "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 109.80 de área privativa, 200.00 de área do terreno,  4 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "descricao": "Apartamento, 0.00 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418876650",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555516375760",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5597045,
+    "lng": -54.6040144
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444428245618",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM INAPOLIS",
+   "endereco": "RUA MOSCOVITA, N. 700, CS 03 PARTE LT 04 QD 106",
+   "preco": 64878.59,
+   "valor_avaliacao": 128000.0,
+   "desconto": 49.32,
+   "financiamento": "Sim",
+   "descricao": "Casa, 0.00 de área total, 46.14 de área privativa, 106.50 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428245618",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -20.5119337,
-    "lng": -54.6851109
+    "lat": -20.4878677,
+    "lng": -54.7349065
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555511806569",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "VARANDAS DO CAMPO",
+   "endereco": "RUA CABREUVA, N. 107, Apto 04, BL 23, QD 04",
+   "preco": 64488.72,
+   "valor_avaliacao": 125000.0,
+   "desconto": 48.41,
+   "financiamento": "Sim",
+   "descricao": "Apartamento, 121.88 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555511806569",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5587542,
+    "lng": -54.6018346
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444417259493",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM NOROESTE",
+   "endereco": "RUA JANDAIA, N. 799, CS 03",
+   "preco": 66280.07,
+   "valor_avaliacao": 125000.0,
+   "desconto": 46.98,
+   "financiamento": "Sim",
+   "descricao": "Casa, 44.40 de área total, 44.40 de área privativa, 120.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417259493",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.4557118,
+    "lng": -54.5249181
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444400602165",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "PORTAL CAIOBA",
+   "endereco": "RUA DAS VALQUIRIAS, N. 57, QUADRA 40, LOTE 19",
+   "preco": 97272.69,
+   "valor_avaliacao": 180000.0,
+   "desconto": 45.96,
+   "financiamento": "Sim",
+   "descricao": "Casa, 69.93 de área total, 69.93 de área privativa, 360.00 de área do terreno, 2 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444400602165",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5195092,
+    "lng": -54.68206840000001
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444409045480",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM NOROESTE",
+   "endereco": "RUA BARBACENA, N. 893, CS03, QD221 LT05",
+   "preco": 86059.54,
+   "valor_avaliacao": 157000.0,
+   "desconto": 45.19,
+   "financiamento": "Sim",
+   "descricao": "Casa, 54.92 de área total, 88.19 de área privativa, 360.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409045480",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.4586683,
+    "lng": -54.5328644
    },
    "geo_pendente": false
   },
@@ -298,12 +424,12 @@
    "cidade": "CAMPO GRANDE",
    "bairro": "VILA NHANHÁ",
    "endereco": "RUA SOL NASCENTE, N. 718, LT 01 QD 03",
-   "preco": 129548.89,
+   "preco": 126227.12,
    "valor_avaliacao": 230000.0,
-   "desconto": 43.68,
-   "financiamento": "Não",
+   "desconto": 45.12,
+   "financiamento": "Sim",
    "descricao": "Casa, 41.71 de área total, 41.71 de área privativa, 204.75 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433095114",
    "tipo": "casa",
    "geo": {
@@ -314,23 +440,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8444413192904",
+   "id": "8555525328648",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
-   "bairro": "JARDIM COLUMBIA",
-   "endereco": "RUA PARANAPEBAS, N. 1548, CS 02 LT 12 QD 87",
-   "preco": 127295.86,
-   "valor_avaliacao": 226000.0,
-   "desconto": 43.68,
-   "financiamento": "Não",
-   "descricao": "Casa, 75.00 de área total, 66.00 de área privativa, 132.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413192904",
-   "tipo": "casa",
+   "bairro": "CENTENARIO",
+   "endereco": "RUA JOSÉ CARLOS SILVA DE ALMEIDA, N. 364, Apto 11, BL 11",
+   "preco": 82316.09,
+   "valor_avaliacao": 148000.0,
+   "desconto": 44.39,
+   "financiamento": "Sim",
+   "descricao": "Apartamento, 45.88 de área total, 42.17 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555525328648",
+   "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -20.380209,
-    "lng": -54.546341
+    "lat": -20.5433543,
+    "lng": -54.6530407
    },
    "geo_pendente": false
   },
@@ -340,18 +466,102 @@
    "cidade": "CAMPO GRANDE",
    "bairro": "JARDIM SAO CONRADO",
    "endereco": "RUA OURO PRETO, N. 100, CS 01, QD 145 LD 11",
-   "preco": 139882.69,
+   "preco": 136295.95,
    "valor_avaliacao": 245000.0,
-   "desconto": 42.91,
+   "desconto": 44.37,
    "financiamento": "Sim",
    "descricao": "Casa, 101.88 de área total, 49.54 de área privativa, 101.88 de área do terreno,  2 qto(s), a.serv, WC, cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409961907",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -20.5015023,
     "lng": -54.6700184
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1444417164842",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM SAO CONRADO",
+   "endereco": "RUA MAJOR JOSE PINTO, N. 721, Apto 203, BL L",
+   "preco": 72665.02,
+   "valor_avaliacao": 130000.0,
+   "desconto": 44.11,
+   "financiamento": "Sim",
+   "descricao": "Apartamento, 0.00 de área total, 44.98 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444417164842",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.4989395,
+    "lng": -54.6756287
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1444416098706",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "VARANDAS DO CAMPO",
+   "endereco": "RUA CABREUVA, N. 321, Apto 1, BL 04",
+   "preco": 83009.03,
+   "valor_avaliacao": 147000.0,
+   "desconto": 43.54,
+   "financiamento": "Sim",
+   "descricao": "Apartamento, 0.00 de área total, 42.91 de área privativa, 0.00 de área do terreno, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444416098706",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.559428,
+    "lng": -54.60464700000001
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444429764422",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "VILA SAO JORGE DA LAGOA",
+   "endereco": "RUA RIO DOURADO, N. 672, CS 02 LT28 QD27",
+   "preco": 135931.59,
+   "valor_avaliacao": 240000.0,
+   "desconto": 43.37,
+   "financiamento": "Sim",
+   "descricao": "Casa, 0.00 de área total, 82.64 de área privativa, 113.63 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429764422",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5274876,
+    "lng": -54.6669524
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444415296464",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM ITAMARACA",
+   "endereco": "RUA ACAI, N. 121, CS 01",
+   "preco": 79915.69,
+   "valor_avaliacao": 140000.0,
+   "desconto": 42.92,
+   "financiamento": "Sim",
+   "descricao": "Casa, 45.00 de área total, 45.00 de área privativa, 90.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415296464",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5167721,
+    "lng": -54.5672254
    },
    "geo_pendente": false
   },
@@ -415,6 +625,48 @@
     "fonte": "google",
     "lat": -20.5595497,
     "lng": -54.6018201
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555519207680",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "CENTRO OESTE",
+   "endereco": "RUA CABREUVA, N. 316, Apto 02, BL 07",
+   "preco": 65921.81,
+   "valor_avaliacao": 115000.0,
+   "desconto": 42.68,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 47.58 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Direta Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555519207680",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5590019,
+    "lng": -54.6042753
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444436762103",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "RESIDENCIAL RAMEZ TEBET",
+   "endereco": "RUA CLAUDIO COUTINHO, N. 1400, Apto 32, 3° PAV BL 18 LT J3",
+   "preco": 71654.14,
+   "valor_avaliacao": 125000.0,
+   "desconto": 42.68,
+   "financiamento": "Sim",
+   "descricao": "Apartamento, 46.24 de área total, 42.64 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444436762103",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5409154,
+    "lng": -54.6258057
    },
    "geo_pendente": false
   },
@@ -545,27 +797,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444429764422",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "VILA SAO JORGE DA LAGOA",
-   "endereco": "RUA RIO DOURADO, N. 672, CS 02 LT28 QD27",
-   "preco": 139605.42,
-   "valor_avaliacao": 240000.0,
-   "desconto": 41.84,
-   "financiamento": "Sim",
-   "descricao": "Casa, 0.00 de área total, 82.64 de área privativa, 113.63 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429764422",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.5274876,
-    "lng": -54.6669524
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787702599348",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
@@ -608,6 +839,48 @@
    "geo_pendente": false
   },
   {
+   "id": "8787701464813",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM CENTENARIO",
+   "endereco": "RUA JOSE RODRIGUES DE MELO, N. 215, Apto 21, BL N VG N21",
+   "preco": 87819.45,
+   "valor_avaliacao": 150000.0,
+   "desconto": 41.46,
+   "financiamento": "Sim",
+   "descricao": "Apartamento, 0.00 de área total, 42.17 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787701464813",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5433618,
+    "lng": -54.6548522
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787712448253",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "CENTENARIO",
+   "endereco": "RUA PADRE JULIAO URQUIZA, N. 146, Apto 01, TERREO BLOCO 07",
+   "preco": 83135.75,
+   "valor_avaliacao": 142000.0,
+   "desconto": 41.46,
+   "financiamento": "Sim",
+   "descricao": "Apartamento, 48.15 de área total, 48.16 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712448253",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.524671,
+    "lng": -54.6306348
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444416051155",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
@@ -646,27 +919,6 @@
     "fonte": "google",
     "lat": -20.558876,
     "lng": -54.6289141
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444435711572",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "JARDIM CENTRO OESTE",
-   "endereco": "RUA LAURA CAPELLI LEAO, N. 22, CS 03",
-   "preco": 104296.65,
-   "valor_avaliacao": 176000.0,
-   "desconto": 40.75,
-   "financiamento": "Não",
-   "descricao": "Casa, 82.07 de área total, 82.07 de área privativa, 142.66 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435711572",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.5395432,
-    "lng": -54.6165283
    },
    "geo_pendente": false
   },
@@ -797,44 +1049,128 @@
    "geo_pendente": false
   },
   {
-   "id": "8555507676117",
+   "id": "8787717144554",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
-   "bairro": "LOS ANGELES",
-   "endereco": "RUA CIRO AZEVEDO, N. 453, CS 01 PAV TERREO",
-   "preco": 120000.0,
-   "valor_avaliacao": 200000.0,
-   "desconto": 40.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 56.13 de área total, 56.13 de área privativa, 227.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555507676117",
-   "tipo": "casa",
+   "bairro": "CENTENARIO",
+   "endereco": "RUA JOSE RODRIGUES DE MELO, N. 265, Apto 01, TERREO BL S",
+   "preco": 93629.95,
+   "valor_avaliacao": 158000.0,
+   "desconto": 40.75,
+   "financiamento": "Sim",
+   "descricao": "Apartamento, 45.89 de área total, 42.17 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717144554",
+   "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -20.5444487,
-    "lng": -54.6296966
+    "lat": -20.5438362,
+    "lng": -54.65539039999999
    },
    "geo_pendente": false
   },
   {
-   "id": "8555503999663",
+   "id": "1444418088899",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
-   "bairro": "TIRADENTES",
-   "endereco": "RUA MARQUES DE POMBAL, N. 1888, Apto 402, BL 12 TIPO E VG 233",
-   "preco": 144600.0,
-   "valor_avaliacao": 241000.0,
-   "desconto": 40.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 66.99 de área total, 60.21 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555503999663",
+   "bairro": "JARDIM CENTENARIO",
+   "endereco": "RUA JOSE CARLOS SILVA DE ALMEIDA, N. 364, Apto 23, BL 07",
+   "preco": 82734.32,
+   "valor_avaliacao": 139000.0,
+   "desconto": 40.48,
+   "financiamento": "Sim",
+   "descricao": "Apartamento, 45.87 de área total, 42.17 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418088899",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -20.4682254,
-    "lng": -54.6381384
+    "lat": -20.5433543,
+    "lng": -54.6530407
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1444416607708",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM SAO CONRADO",
+   "endereco": "AVENIDA GENERAL ALBERTO CARLOS MENDONCA LIMA, N. 2398, Apto 203, BL 01 PAV 02",
+   "preco": 71789.15,
+   "valor_avaliacao": 120000.0,
+   "desconto": 40.18,
+   "financiamento": "Sim",
+   "descricao": "Apartamento, 48.14 de área total, 44.98 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444416607708",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5003133,
+    "lng": -54.67591179999999
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444403038821",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM CENTENARIO",
+   "endereco": "RUA MOCAMBIQUE, N. 260, CS 01 LT 04 QD 22",
+   "preco": 129000.0,
+   "valor_avaliacao": 215000.0,
+   "desconto": 40.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 52.75 de área total, 52.50 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444403038821",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5361636,
+    "lng": -54.6501423
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444406854077",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM AERO RANCHO",
+   "endereco": "RUA BONGIAVANE, N. 162, CS 03",
+   "preco": 104488.19,
+   "valor_avaliacao": 173000.0,
+   "desconto": 39.61,
+   "financiamento": "Não",
+   "descricao": "Casa, 53.40 de área total, 53.40 de área privativa, 116.67 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406854077",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5166147,
+    "lng": -54.63891479999999
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1444413140523",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "CENTENARIO",
+   "endereco": "RUA ELVIS PRESLEY, N. 307, Apto 11,",
+   "preco": 57373.12,
+   "valor_avaliacao": 95000.0,
+   "desconto": 39.61,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 46.50 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Direta Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444413140523",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5277338,
+    "lng": -54.626355
    },
    "geo_pendente": false
   },
@@ -923,6 +1259,69 @@
    "geo_pendente": false
   },
   {
+   "id": "8444411368932",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM SAO CONRADO",
+   "endereco": "RUA ITANHOIM, N. 18, CASA 03",
+   "preco": 111212.08,
+   "valor_avaliacao": 184000.0,
+   "desconto": 39.56,
+   "financiamento": "Sim",
+   "descricao": "Casa, 48.62 de área total, 48.62 de área privativa, 98.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411368932",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.4919493,
+    "lng": -54.6851275
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787710109249",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM SAO CONRADO",
+   "endereco": "RUA GENERAL ANGELO IRULEGUI DA CUNHA, N. 1926, Apto 02, BL 06 LT 03B",
+   "preco": 113629.74,
+   "valor_avaliacao": 188000.0,
+   "desconto": 39.56,
+   "financiamento": "Sim",
+   "descricao": "Apartamento, 46.19 de área total, 46.19 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710109249",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.4906842,
+    "lng": -54.6883482
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444411929101",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM SANTA EMILIA",
+   "endereco": "RUA VITORIA ZARDO, N. 2108, CS 01, QD 46 LT 12",
+   "preco": 118465.05,
+   "valor_avaliacao": 196000.0,
+   "desconto": 39.56,
+   "financiamento": "Sim",
+   "descricao": "Casa, 61.39 de área total, 61.39 de área privativa, 227.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411929101",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5025654,
+    "lng": -54.6825533
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787715829967",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
@@ -940,6 +1339,48 @@
     "fonte": "google",
     "lat": -20.5161961,
     "lng": -54.62977540000001
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444417902000",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM NOROESTE",
+   "endereco": "RUA BORBOREMA, N. 201, CASA 03 LT20 QD 140",
+   "preco": 111816.5,
+   "valor_avaliacao": 185000.0,
+   "desconto": 39.56,
+   "financiamento": "Sim",
+   "descricao": "Casa, 44.66 de área total, 44.66 de área privativa, 90.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417902000",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.4661636,
+    "lng": -54.53592829999999
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444425911994",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM ANACHE",
+   "endereco": "RUA ELIAS CHACHA, N. 466, CS 01",
+   "preco": 119673.87,
+   "valor_avaliacao": 198000.0,
+   "desconto": 39.56,
+   "financiamento": "Sim",
+   "descricao": "Casa, 48.85 de área total, 48.85 de área privativa, 115.65 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425911994",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.3785021,
+    "lng": -54.5664858
    },
    "geo_pendente": false
   },
@@ -965,6 +1406,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8555503382615",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM MONTEREY",
+   "endereco": "RUA PRINCESA JULIANA, N. 51, QD 10 LT 16",
+   "preco": 113629.74,
+   "valor_avaliacao": 188000.0,
+   "desconto": 39.56,
+   "financiamento": "Sim",
+   "descricao": "Casa, 76.62 de área total, 76.62 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555503382615",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5397163,
+    "lng": -54.6613988
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444412649706",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
@@ -986,6 +1448,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444420353764",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "CENTENARIO",
+   "endereco": "RUA DOS GONCALVES, N. 69, CS 02",
+   "preco": 117860.63,
+   "valor_avaliacao": 195000.0,
+   "desconto": 39.56,
+   "financiamento": "Sim",
+   "descricao": "Casa, 61.83 de área total, 61.83 de área privativa, 149.75 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444420353764",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5226134,
+    "lng": -54.6286318
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787700366273",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
@@ -994,9 +1477,9 @@
    "preco": 139015.11,
    "valor_avaliacao": 230000.0,
    "desconto": 39.56,
-   "financiamento": "Não",
+   "financiamento": "Sim",
    "descricao": "Apartamento, 75.40 de área total, 54.45 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787700366273",
    "tipo": "apartamento",
    "geo": {
@@ -1091,27 +1574,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444420041640",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "JARDIM TV MORENA",
-   "endereco": "RUA BELA LORENA, N. 143,",
-   "preco": 851260.71,
-   "valor_avaliacao": 1406000.0,
-   "desconto": 39.46,
-   "financiamento": "Sim",
-   "descricao": "Casa, 278.32 de área total, 278.32 de área privativa, 520.00 de área do terreno,  4 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444420041640",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.483715,
-    "lng": -54.5991398
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444432254960",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
@@ -1120,9 +1582,9 @@
    "preco": 150014.6,
    "valor_avaliacao": 245000.0,
    "desconto": 38.77,
-   "financiamento": "Não",
+   "financiamento": "Sim",
    "descricao": "Casa, 67.42 de área total, 67.42 de área privativa, 140.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444432254960",
    "tipo": "casa",
    "geo": {
@@ -1143,7 +1605,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Casa, 60.97 de área total, 60.97 de área privativa, 126.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787700295325",
    "tipo": "casa",
    "geo": {
@@ -1204,15 +1666,36 @@
    "preco": 154300.73,
    "valor_avaliacao": 252000.0,
    "desconto": 38.77,
-   "financiamento": "Não",
+   "financiamento": "Sim",
    "descricao": "Casa, 53.00 de área total, 53.00 de área privativa, 94.30 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424649854",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -20.4245602,
     "lng": -54.6610149
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555507506041",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "CENTRO",
+   "endereco": "RUA RUI BARBOSA, N. SN, Apto 403, 4 ANDAR",
+   "preco": 142989.23,
+   "valor_avaliacao": 233000.0,
+   "desconto": 38.64,
+   "financiamento": "Sim",
+   "descricao": "Apartamento, 100.71 de área total, 88.80 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, WC Emp, 1 sala(s), DCE, cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555507506041",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.4608628,
+    "lng": -54.6145364
    },
    "geo_pendente": false
   },
@@ -1238,23 +1721,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8555507506041",
+   "id": "8444414648847",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
-   "bairro": "CENTRO",
-   "endereco": "RUA RUI BARBOSA, N. SN, Apto 403, 4 ANDAR",
-   "preco": 146655.63,
-   "valor_avaliacao": 233000.0,
+   "bairro": "JARDIM SAO CONRADO",
+   "endereco": "RUA DA COPA, N. 107, CASA 01",
+   "preco": 126514.08,
+   "valor_avaliacao": 201000.0,
    "desconto": 37.06,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 100.71 de área total, 88.80 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, WC Emp, 1 sala(s), DCE, cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555507506041",
-   "tipo": "apartamento",
+   "financiamento": "Sim",
+   "descricao": "Casa, 54.31 de área total, 54.31 de área privativa, 224.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414648847",
+   "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -20.4608628,
-    "lng": -54.6145364
+    "lat": -20.4950521,
+    "lng": -54.681047
    },
    "geo_pendente": false
   },
@@ -1406,39 +1889,39 @@
    "geo_pendente": false
   },
   {
-   "id": "1787702197888",
+   "id": "1444412046132",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
-   "bairro": "RESIDENCIAL NOVO SEMINARIO",
-   "endereco": "RUA CIRO MACUCO, N. 61, Apto 701, TR 06 VG 325",
-   "preco": 167613.66,
-   "valor_avaliacao": 263000.0,
-   "desconto": 36.27,
+   "bairro": "JARDIM TIJUCA",
+   "endereco": "RUA MARQUES DO RECIFE, N. 1115, LT 11 QD 78",
+   "preco": 268673.5,
+   "valor_avaliacao": 365000.0,
+   "desconto": 26.4,
    "financiamento": "Não",
-   "descricao": "Apartamento, 100.85 de área total, 46.84 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787702197888",
-   "tipo": "apartamento",
+   "descricao": "Casa, 147.10 de área total, 44.48 de área privativa, 360.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444412046132",
+   "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -20.4229742,
-    "lng": -54.6230177
+    "lat": -20.5123444,
+    "lng": -54.6667263
    },
    "geo_pendente": false
   },
   {
-   "id": "8787716276295",
+   "id": "8787718402050",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
    "bairro": "RESIDENCIAL TOLENTINO",
-   "endereco": "RUA POCRANE, N. 725, 56",
-   "preco": 153693.06,
-   "valor_avaliacao": 230000.0,
-   "desconto": 33.18,
+   "endereco": "RUA POCRANE, N. 725, CS 144",
+   "preco": 187064.5,
+   "valor_avaliacao": 222000.0,
+   "desconto": 15.74,
    "financiamento": "Não",
-   "descricao": "Casa, 212.89 de área total, 48.00 de área privativa, 150.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "descricao": "Casa, 48.09 de área total, 47.99 de área privativa, 150.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716276295",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718402050",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
@@ -1448,128 +1931,86 @@
    "geo_pendente": false
   },
   {
-   "id": "1444403509516",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "TIRADENTES",
-   "endereco": "AVENIDA MARQUES DE POMBAL, N. 1889, Apto 04, BLOCO M  PAV TÉRREO  TIPO DUPLO",
-   "preco": 227287.61,
-   "valor_avaliacao": 336000.0,
-   "desconto": 32.36,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 101.79 de área total, 97.54 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444403509516",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.4747159,
-    "lng": -54.564612
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787703242842",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "PARATI",
-   "endereco": "RUA LUIS COUTINHO, N. 295, Apto 103, BL 23 VG 124",
-   "preco": 124885.44,
-   "valor_avaliacao": 169000.0,
-   "desconto": 26.11,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 46.14 de área total, 39.95 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703242842",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.5038219,
-    "lng": -54.6228195
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787716014134",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "RESIDENCIAL TOLENTINO",
-   "endereco": "RUA POCRANE, N. 725, 02",
-   "preco": 184084.75,
-   "valor_avaliacao": 230000.0,
-   "desconto": 19.97,
-   "financiamento": "Não",
-   "descricao": "Casa, 214.82 de área total, 50.09 de área privativa, 150.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716014134",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.4029088,
-    "lng": -54.6338966
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555538305897",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "PIONEIROS",
-   "endereco": "AVENIDA SENADOR ANTONIO MENDES CANALE, N. 1299, Apto 112, BL 02 PAV 01",
-   "preco": 151256.13,
-   "valor_avaliacao": 180000.0,
-   "desconto": 15.97,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 61.11 de área total, 40.87 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555538305897",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.5087564,
-    "lng": -54.6119391
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1787702153490",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "VILA PLANALTO",
-   "endereco": "RUA AUDITE DA SILVA PAVAO, N. 620, Apto 1104, TORRE 1",
-   "preco": 442427.79,
-   "valor_avaliacao": 510000.0,
-   "desconto": 13.25,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 89.76 de área total, 65.75 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787702153490",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.4465333,
-    "lng": -54.6288732
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787716809455",
+   "id": "8787716639339",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
    "bairro": "JARDIM PARATI",
-   "endereco": "RUA DA DIVISAO, N. 975, 2196",
-   "preco": 188767.8,
-   "valor_avaliacao": 197000.0,
-   "desconto": 4.18,
+   "endereco": "RUA DA DIVISAO, N. 975, CS 1977",
+   "preco": 142220.01,
+   "valor_avaliacao": 168000.0,
+   "desconto": 15.35,
    "financiamento": "Não",
-   "descricao": "Casa, 41.01 de área total, 41.01 de área privativa, 172.49 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "descricao": "Casa, 172.49 de área total, 41.01 de área privativa, 88.63 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716809455",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716639339",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -20.5161961,
     "lng": -54.62977540000001
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444409899632",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "VILA NOGUEIRA",
+   "endereco": "RUA BATISTA, N. 369, CS 02",
+   "preco": 144957.41,
+   "valor_avaliacao": 170000.0,
+   "desconto": 14.74,
+   "financiamento": "Não",
+   "descricao": "Casa, 78.07 de área total, 78.07 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409899632",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5312285,
+    "lng": -54.6375421
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787711111247",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "RESIDENCIAL NOVO SEMINARIO",
+   "endereco": "RUA CIRO MACUCO, N. 175, Apto 401, BL 21 GAR 326",
+   "preco": 171111.04,
+   "valor_avaliacao": 198000.0,
+   "desconto": 13.59,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 81.84 de área total, 39.95 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711111247",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.4218387,
+    "lng": -54.62280020000001
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1444414650100",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "JARDIM ANACHE",
+   "endereco": "RUA FARIDE GEORGE, N. 379, Apto 102,",
+   "preco": 127417.14,
+   "valor_avaliacao": 141000.0,
+   "desconto": 9.64,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 50.08 de área total, 44.90 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444414650100",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.3788321,
+    "lng": -54.5612237
    },
    "geo_pendente": false
   },
@@ -1633,27 +2074,6 @@
     "fonte": "google",
     "lat": -20.5055656,
     "lng": -54.6488528
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444406854077",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "JARDIM AERO RANCHO",
-   "endereco": "RUA BONGIAVANE, N. 162, CS 03",
-   "preco": 173000.0,
-   "valor_avaliacao": 173000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 53.40 de área total, 53.40 de área privativa, 116.67 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406854077",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.5166147,
-    "lng": -54.63891479999999
    },
    "geo_pendente": false
   },
@@ -1763,27 +2183,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444412046132",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "JARDIM TIJUCA",
-   "endereco": "RUA MARQUES DO RECIFE, N. 1115, LT 11 QD 78",
-   "preco": 365000.0,
-   "valor_avaliacao": 365000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 147.10 de área total, 44.48 de área privativa, 360.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444412046132",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.5123444,
-    "lng": -54.6667263
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444405573678",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
@@ -1805,27 +2204,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444414650100",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "JARDIM ANACHE",
-   "endereco": "RUA FARIDE GEORGE, N. 379, Apto 102,",
-   "preco": 141000.0,
-   "valor_avaliacao": 141000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 50.08 de área total, 44.90 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444414650100",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.3788321,
-    "lng": -54.5612237
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444435489411",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
@@ -1843,27 +2221,6 @@
     "fonte": "google",
     "lat": -20.5409154,
     "lng": -54.6258057
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444403038821",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "JARDIM CENTENARIO",
-   "endereco": "RUA MOCAMBIQUE, N. 260, CS 01 LT 04 QD 22",
-   "preco": 215000.0,
-   "valor_avaliacao": 215000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 52.75 de área total, 52.50 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444403038821",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.5361636,
-    "lng": -54.6501423
    },
    "geo_pendente": false
   },
@@ -2414,27 +2771,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444409899632",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "VILA NOGUEIRA",
-   "endereco": "RUA BATISTA, N. 369, CS 02",
-   "preco": 170000.0,
-   "valor_avaliacao": 170000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 78.07 de área total, 78.07 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409899632",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.5312285,
-    "lng": -54.6375421
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787700019395",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
@@ -2540,48 +2876,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555518679023",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "VARANDAS DO CAMPO",
-   "endereco": "RUA CABREUVA, N. 316, Apto 03, BL 10",
-   "preco": 120000.0,
-   "valor_avaliacao": 120000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 47.58 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555518679023",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.5590019,
-    "lng": -54.6042753
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555519947579",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "VARANDAS DO CAMPO",
-   "endereco": "RUA CABREUVA, N. 316, Apto 02, BL 11",
-   "preco": 120000.0,
-   "valor_avaliacao": 120000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 47.58 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555519947579",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.5590019,
-    "lng": -54.6042753
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8555521057461",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
@@ -2620,48 +2914,6 @@
     "fonte": "google",
     "lat": -20.5594327,
     "lng": -54.60675879999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787718402050",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "RESIDENCIAL TOLENTINO",
-   "endereco": "RUA POCRANE, N. 725, CS 144",
-   "preco": 222000.0,
-   "valor_avaliacao": 222000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 48.09 de área total, 47.99 de área privativa, 150.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718402050",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.4029088,
-    "lng": -54.6338966
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787711111247",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "RESIDENCIAL NOVO SEMINARIO",
-   "endereco": "RUA CIRO MACUCO, N. 175, Apto 401, BL 21 GAR 326",
-   "preco": 198000.0,
-   "valor_avaliacao": 198000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 81.84 de área total, 39.95 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711111247",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.4218387,
-    "lng": -54.62280020000001
    },
    "geo_pendente": false
   },
@@ -2729,25 +2981,19 @@
    "geo_pendente": false
   },
   {
-   "id": "8787715385465",
+   "id": "8787717209923",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
-   "bairro": "UNIAO",
-   "endereco": "RUA PETROPOLIS, N. 1650, Apto 404, BL 11 LT M3RK",
-   "preco": 192762.93,
-   "valor_avaliacao": 185000.0,
+   "bairro": "RITA VIEIRA",
+   "endereco": "RUA MARIZA ANDRADE RIBEIRO, N. 1279, Apto 306, PAV03 TORRE02 LT01 QD01 VG237",
+   "preco": 219727.56,
+   "valor_avaliacao": 212000.0,
    "desconto": 0.0,
    "financiamento": "Não",
-   "descricao": "Apartamento, 85.77 de área total, 39.96 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "descricao": "Apartamento, 65.17 de área total, 40.43 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715385465",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.4810621,
-    "lng": -54.6628447
-   },
-   "geo_pendente": false
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717209923",
+   "tipo": "apartamento"
   },
   {
    "id": "8444437960766",
@@ -2960,6 +3206,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8787720066917",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "CORONEL ANTONINO",
+   "endereco": "RUA SUNKO YONAMINE, N. 565, Apto 204, PAV02 BL06 LT5R1G VG320",
+   "preco": 239698.02,
+   "valor_avaliacao": 217000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 68.83 de área total, 39.96 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787720066917",
+   "tipo": "apartamento"
+  },
+  {
    "id": "8787719642586",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
@@ -2998,6 +3259,48 @@
     "fonte": "google",
     "lat": -20.5045546,
     "lng": -54.69114330000001
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555520749793",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "VARANDAS DO CAMPO",
+   "endereco": "RUA JOSÉ PEDROSSIAN, N. 1388, Apto 03, BL 09",
+   "preco": 125807.16,
+   "valor_avaliacao": 113000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 47.97 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555520749793",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5580256,
+    "lng": -54.6037643
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555520745119",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "VARANDAS DO CAMPO",
+   "endereco": "RUA JOSÉ PEDROSSIAN, N. 1388, Apto 02,",
+   "preco": 126277.5,
+   "valor_avaliacao": 113000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 47.97 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555520745119",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5580256,
+    "lng": -54.6037643
    },
    "geo_pendente": false
   },
@@ -3065,6 +3368,36 @@
    "geo_pendente": false
   },
   {
+   "id": "8787719339476",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "CORONEL ANTONINO",
+   "endereco": "RUA SUNKO YONAMINE, N. 565, Apto 304, PAV03 BL04 LT5R1G VG332",
+   "preco": 216648.33,
+   "valor_avaliacao": 190000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 51.48 de área total, 39.96 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719339476",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8787720064817",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "CORONEL ANTONINO",
+   "endereco": "RUA SUNKO YONAMINE, N. 565, Apto 302, PAV03 BL22 LT5R1G VG237",
+   "preco": 239837.02,
+   "valor_avaliacao": 209000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 51.48 de área total, 39.96 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787720064817",
+   "tipo": "apartamento"
+  },
+  {
    "id": "8444426732236",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
@@ -3082,6 +3415,27 @@
     "fonte": "google",
     "lat": -20.5358054,
     "lng": -54.6367961
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555520749076",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "VARANDAS DO CAMPO",
+   "endereco": "RUA JOSÉ PEDROSSIAN, N. 1388, Apto 01, BL 10",
+   "preco": 130180.97,
+   "valor_avaliacao": 113000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 47.97 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555520749076",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5580256,
+    "lng": -54.6037643
    },
    "geo_pendente": false
   },
@@ -3233,6 +3587,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8555520748886",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "VARANDAS DO CAMPO",
+   "endereco": "RUA JOSE PEDROSSIAN, N. 1388, Apto 02, BL 03",
+   "preco": 144449.41,
+   "valor_avaliacao": 118000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 47.97 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555520748886",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5580256,
+    "lng": -54.6037643
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787719441165",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
@@ -3271,6 +3646,27 @@
     "fonte": "google",
     "lat": -20.5594327,
     "lng": -54.60675879999999
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555519947579",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "VARANDAS DO CAMPO",
+   "endereco": "RUA CABREUVA, N. 316, Apto 02, BL 11",
+   "preco": 150249.26,
+   "valor_avaliacao": 120000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 47.58 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555519947579",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5590019,
+    "lng": -54.6042753
    },
    "geo_pendente": false
   },
@@ -3338,27 +3734,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555522014014",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "VARANDAS DO CAMPO",
-   "endereco": "RUA MARIA DE LOURDES VIEIRA MATOS, N. 277, Apto 02, BL 13",
-   "preco": 151728.66,
-   "valor_avaliacao": 118000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 47.78 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555522014014",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.5566448,
-    "lng": -54.6040106
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8555514548170",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
@@ -3376,27 +3751,6 @@
     "fonte": "google",
     "lat": -20.5161961,
     "lng": -54.62977540000001
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555520748886",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "VARANDAS DO CAMPO",
-   "endereco": "RUA JOSE PEDROSSIAN, N. 1388, Apto 02, BL 03",
-   "preco": 155588.15,
-   "valor_avaliacao": 118000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 47.97 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555520748886",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.5580256,
-    "lng": -54.6037643
    },
    "geo_pendente": false
   },
@@ -3422,12 +3776,33 @@
    "geo_pendente": false
   },
   {
+   "id": "8555518679023",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "VARANDAS DO CAMPO",
+   "endereco": "RUA CABREUVA, N. 316, Apto 03, BL 10",
+   "preco": 167056.43,
+   "valor_avaliacao": 120000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 47.58 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555518679023",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5590019,
+    "lng": -54.6042753
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8555520743477",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
    "bairro": "VARANDAS DO CAMPO",
    "endereco": "RUA JOSÉ PEDROSSIAN, N. 1388, Apto 02, BL 04",
-   "preco": 155588.15,
+   "preco": 159668.38,
    "valor_avaliacao": 113000.0,
    "desconto": 0.0,
    "financiamento": "Não",
@@ -3439,90 +3814,6 @@
     "fonte": "google",
     "lat": -20.5580256,
     "lng": -54.6037643
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555520745119",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "VARANDAS DO CAMPO",
-   "endereco": "RUA JOSÉ PEDROSSIAN, N. 1388, Apto 02,",
-   "preco": 155588.15,
-   "valor_avaliacao": 113000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 47.97 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555520745119",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.5580256,
-    "lng": -54.6037643
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555520749076",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "VARANDAS DO CAMPO",
-   "endereco": "RUA JOSÉ PEDROSSIAN, N. 1388, Apto 01, BL 10",
-   "preco": 155588.15,
-   "valor_avaliacao": 113000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 47.97 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555520749076",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.5580256,
-    "lng": -54.6037643
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555520749793",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "VARANDAS DO CAMPO",
-   "endereco": "RUA JOSÉ PEDROSSIAN, N. 1388, Apto 03, BL 09",
-   "preco": 155588.15,
-   "valor_avaliacao": 113000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 47.97 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555520749793",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.5580256,
-    "lng": -54.6037643
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444414463989",
-   "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "VILA CARLOTA",
-   "endereco": "RUA DO DOLAR, N. 93, 01  1612",
-   "preco": 464280.63,
-   "valor_avaliacao": 337000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 89.89 de área total, 89.89 de área privativa, 180.00 de área do terreno,  3 qto(s), a.serv, WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444414463989",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.4916982,
-    "lng": -54.6011651
    },
    "geo_pendente": false
   },
@@ -3611,6 +3902,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8555522014014",
+   "uf": "MS",
+   "cidade": "CAMPO GRANDE",
+   "bairro": "VARANDAS DO CAMPO",
+   "endereco": "RUA MARIA DE LOURDES VIEIRA MATOS, N. 277, Apto 02, BL 13",
+   "preco": 183178.15,
+   "valor_avaliacao": 118000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 47.78 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555522014014",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5566448,
+    "lng": -54.6040106
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8555518804880",
    "uf": "MS",
    "cidade": "CAMPO GRANDE",
@@ -3653,23 +3965,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787716639339",
+   "id": "8444404590617",
    "uf": "MS",
-   "cidade": "CAMPO GRANDE",
-   "bairro": "JARDIM PARATI",
-   "endereco": "RUA DA DIVISAO, N. 975, CS 1977",
-   "preco": 336621.31,
-   "valor_avaliacao": 168000.0,
-   "desconto": 0.0,
+   "cidade": "CORUMBA",
+   "bairro": "NOVA CORUMBA",
+   "endereco": "ALAMEDA DAS GARCAS, N. 58, Apto 204, BL 10  LT 07 QD A",
+   "preco": 80973.91,
+   "valor_avaliacao": 134000.0,
+   "desconto": 39.58,
    "financiamento": "Não",
-   "descricao": "Casa, 172.49 de área total, 41.01 de área privativa, 88.63 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716639339",
-   "tipo": "casa",
+   "descricao": "Apartamento, 48.14 de área total, 44.98 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Direta Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404590617",
+   "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -20.5161961,
-    "lng": -54.62977540000001
+    "lat": -19.046861,
+    "lng": -57.65445099999999
    },
    "geo_pendente": false
   },
@@ -3684,7 +3996,7 @@
    "desconto": 36.27,
    "financiamento": "Sim",
    "descricao": "Casa, 98.08 de área total, 76.80 de área privativa, 146.41 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555520629145",
    "tipo": "casa",
    "geo": {
@@ -3695,35 +4007,14 @@
    "geo_pendente": false
   },
   {
-   "id": "1444411179244",
-   "uf": "MS",
-   "cidade": "CORUMBA",
-   "bairro": "CENTRO AMERICA",
-   "endereco": "RUA ULISSES GUIMARAES, N. 08, LT 08 QD 03",
-   "preco": 280418.29,
-   "valor_avaliacao": 440000.0,
-   "desconto": 36.27,
-   "financiamento": "Sim",
-   "descricao": "Casa, 200.00 de área total, 37.31 de área privativa, 200.00 de área do terreno,  1 qto(s), a.serv, 1 sala(s), cozinha.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444411179244",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -19.0143527,
-    "lng": -57.6317793
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8555537622856",
    "uf": "MS",
    "cidade": "COSTA RICA",
    "bairro": "Res. Buenos Aires II",
    "endereco": "RUA OLINDA, N. 138, LT 03 QD 02",
-   "preco": 155000.0,
+   "preco": 93000.0,
    "valor_avaliacao": 155000.0,
-   "desconto": 0.0,
+   "desconto": 40.0,
    "financiamento": "Não",
    "descricao": "Casa, 42.38 de área total, 42.38 de área privativa, 219.40 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -3737,128 +4028,23 @@
    "geo_pendente": false
   },
   {
-   "id": "10286358",
+   "id": "8787711998055",
    "uf": "MS",
    "cidade": "DOURADOS",
-   "bairro": "JARDIM DEOCLECIO ARTUZZI II",
-   "endereco": "RUA RENÊ MIGUEL (ANTIGA RUA DA1), N. 1795, QD 31, LT 01",
-   "preco": 55938.79,
-   "valor_avaliacao": 106000.0,
-   "desconto": 47.23,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 229.60 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286358",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.2649918,
-    "lng": -54.7871107
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444408033102",
-   "uf": "MS",
-   "cidade": "DOURADOS",
-   "bairro": "PARQUE ALVORADA",
-   "endereco": "RUA REINALDO BIANCHI, N. 941, LOTE 21 QD. 37",
-   "preco": 402812.36,
-   "valor_avaliacao": 733000.0,
-   "desconto": 45.05,
+   "bairro": "JARDIM JOQUEI CLUBE",
+   "endereco": "RUA TUBARAO, N. 905, CS 06 QD 14 LT B1",
+   "preco": 75305.5,
+   "valor_avaliacao": 130000.0,
+   "desconto": 42.08,
    "financiamento": "Sim",
-   "descricao": "Casa, 218.68 de área total, 81.86 de área privativa, 360.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444408033102",
+   "descricao": "Casa, 43.27 de área total, 43.27 de área privativa, 105.36 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711998055",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -22.2135284,
-    "lng": -54.8400401
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10218510",
-   "uf": "MS",
-   "cidade": "DOURADOS",
-   "bairro": "JARDIM AGUA BOA",
-   "endereco": "RUA SALVIANO PEDROSO, N. 370, QD 168, LT 01",
-   "preco": 1338586.31,
-   "valor_avaliacao": 2370000.0,
-   "desconto": 43.52,
-   "financiamento": "Sim",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 6120.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10218510",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.2480528,
-    "lng": -54.8056484
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10286360",
-   "uf": "MS",
-   "cidade": "DOURADOS",
-   "bairro": "JARDIM DEOCLECIO ARTUZZI",
-   "endereco": "RUA GESSÉ DA SILVA ALENCAR (ANTIGA RUA DA21), N. 1400, QD 46, LT 17",
-   "preco": 88732.22,
-   "valor_avaliacao": 156000.0,
-   "desconto": 43.13,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 375.57 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286360",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.26475,
-    "lng": -54.789192
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10286352",
-   "uf": "MS",
-   "cidade": "DOURADOS",
-   "bairro": "JARDIM DEOCLECIO ARTUZZI",
-   "endereco": "RUA CLOTILDE HOLIDIO PEDROSO (ANTIGA RUA DA18), N. 1725, QD 31, LT 14",
-   "preco": 49034.1,
-   "valor_avaliacao": 86000.0,
-   "desconto": 42.99,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 200.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286352",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.2694261,
-    "lng": -54.7825543
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10286349",
-   "uf": "MS",
-   "cidade": "DOURADOS",
-   "bairro": "JARDIM DEOCLECIO ARTUZZI II",
-   "endereco": "RUA MANOEL DOMINGOS DA SILVA (ANTIGA RUA DA14), N. 1360, QD 19, LT 07",
-   "preco": 85832.47,
-   "valor_avaliacao": 150000.0,
-   "desconto": 42.78,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 363.15 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286349",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.2686118,
-    "lng": -54.7898597
+    "lat": -22.2497892,
+    "lng": -54.7357825
    },
    "geo_pendente": false
   },
@@ -3884,27 +4070,6 @@
    "geo_pendente": false
   },
   {
-   "id": "10286363",
-   "uf": "MS",
-   "cidade": "DOURADOS",
-   "bairro": "JARDIM DEOCLECIO ARTUZZI II",
-   "endereco": "RUA DA15, N. 1250, QD 21, LT 07",
-   "preco": 103263.45,
-   "valor_avaliacao": 177000.0,
-   "desconto": 41.66,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 434.75 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286363",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.26475,
-    "lng": -54.789192
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444405826926",
    "uf": "MS",
    "cidade": "DOURADOS",
@@ -3926,122 +4091,17 @@
    "geo_pendente": false
   },
   {
-   "id": "10286359",
-   "uf": "MS",
-   "cidade": "DOURADOS",
-   "bairro": "RESIDENCIAL GREENVILLE",
-   "endereco": "RUA CLOTILDE HOLIDIO PEDROSO (ANTIGA RUA DA18), N. 1735, QD 31, LT 15",
-   "preco": 67063.02,
-   "valor_avaliacao": 114582.19,
-   "desconto": 41.48,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 285.61 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286359",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.2713316,
-    "lng": -54.7833836
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444407438670",
-   "uf": "MS",
-   "cidade": "DOURADOS",
-   "bairro": "JARDIM GUAICURUS",
-   "endereco": "RUA NILTON MATTOS PEREIRA FILHO, N. 1225, QD 41 LT 10B",
-   "preco": 186000.0,
-   "valor_avaliacao": 310000.0,
-   "desconto": 40.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 69.97 de área total, 69.97 de área privativa, 210.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407438670",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.2658667,
-    "lng": -54.7724588
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10286365",
-   "uf": "MS",
-   "cidade": "DOURADOS",
-   "bairro": "JARDIM RASSLEM",
-   "endereco": "RUA G (ANTIGA RUA DA10), N. 1685, QD 48, LT 06",
-   "preco": 86900.8,
-   "valor_avaliacao": 141000.0,
-   "desconto": 38.37,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 356.58 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286365",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.2557105,
-    "lng": -54.8087915
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10286354",
-   "uf": "MS",
-   "cidade": "DOURADOS",
-   "bairro": "JARDIM DEOCLECIO ARTUZZI",
-   "endereco": "RUA ANTÔNIO VIEIRA LIMA (ANTIGA RUA DA11), N. 1485, QD 09, LT 04",
-   "preco": 229911.13,
-   "valor_avaliacao": 360000.0,
-   "desconto": 36.14,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 300.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286354",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.2688956,
-    "lng": -54.780722
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787705793781",
-   "uf": "MS",
-   "cidade": "DOURADOS",
-   "bairro": "VIVAL DOS IPES",
-   "endereco": "MARGINAL RODOVIA MS 156, N. 2035, Apto 21, BL 12",
-   "preco": 94008.73,
-   "valor_avaliacao": 143000.0,
-   "desconto": 34.26,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 45.90 de área total, 42.17 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705793781",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.2733796,
-    "lng": -54.77904789999999
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "10286362",
    "uf": "MS",
    "cidade": "DOURADOS",
    "bairro": "JARDIM DEOCLECIO ARTUZZI",
    "endereco": "RUA CARLOS PERAZOLO NETO (ANTIGA RUA DA07), N. 2310, QD 20, LT 09",
-   "preco": 87496.01,
+   "preco": 85252.52,
    "valor_avaliacao": 130000.0,
-   "desconto": 32.7,
+   "desconto": 34.43,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 359.50 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286362",
    "tipo": "terreno",
    "geo": {
@@ -4057,12 +4117,12 @@
    "cidade": "DOURADOS",
    "bairro": "JARDIM DEOCLECIO ARTUZZI",
    "endereco": "RUA ANTÔNIO VIEIRA LIMA (ANTIGA RUA DA11), N. 1505, QD 09, LT 02",
-   "preco": 70473.01,
+   "preco": 68618.46,
    "valor_avaliacao": 103000.0,
-   "desconto": 31.58,
+   "desconto": 33.39,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 300.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286351",
    "tipo": "terreno",
    "geo": {
@@ -4078,12 +4138,12 @@
    "cidade": "DOURADOS",
    "bairro": "JARDIM DEOCLECIO ARTUZZI",
    "endereco": "RUA ANTÔNIO VIEIRA LIMA (ANTIGA RUA DA 11), N. 1495, QD 09, LT 03",
-   "preco": 74182.12,
+   "preco": 72327.56,
    "valor_avaliacao": 103000.0,
-   "desconto": 27.98,
+   "desconto": 29.78,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 300.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286357",
    "tipo": "terreno",
    "geo": {
@@ -4094,44 +4154,44 @@
    "geo_pendente": false
   },
   {
-   "id": "10286364",
-   "uf": "MS",
-   "cidade": "DOURADOS",
-   "bairro": "JARDIM DEOCLECIO ARTUZZI II",
-   "endereco": "RUA RENÊ MIGUEL (ANTIGA RUA DA1), N. 1820, QD 31, LT 16",
-   "preco": 932072.16,
-   "valor_avaliacao": 1255444.03,
-   "desconto": 25.76,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 503.55 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286364",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.2651561,
-    "lng": -54.7865913
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "10286361",
    "uf": "MS",
    "cidade": "DOURADOS",
    "bairro": "JARDIM RASSLEM",
    "endereco": "RUA G (ANTIGA RUA DA10), N. 2695, QD 09 LT 14",
-   "preco": 86305.59,
+   "preco": 84092.63,
    "valor_avaliacao": 90000.0,
-   "desconto": 4.11,
+   "desconto": 6.57,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 355.20 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286361",
    "tipo": "terreno",
    "geo": {
     "fonte": "google",
     "lat": -22.269554,
     "lng": -54.7817662
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "10286353",
+   "uf": "MS",
+   "cidade": "DOURADOS",
+   "bairro": "JARDIM DEOCLECIO ARTUZZI",
+   "endereco": "RUA MOACIR PEREIRA DOS SANTOS (ANTIGA RUA DA3), N. 2400, QD 11 LT 17",
+   "preco": 93875.86,
+   "valor_avaliacao": 94000.0,
+   "desconto": 0.14,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 390.47 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286353",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -22.2746129,
+    "lng": -54.7812212
    },
    "geo_pendente": false
   },
@@ -4153,27 +4213,6 @@
     "fonte": "google",
     "lat": -22.2176404,
     "lng": -54.8473617
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10286353",
-   "uf": "MS",
-   "cidade": "DOURADOS",
-   "bairro": "JARDIM DEOCLECIO ARTUZZI",
-   "endereco": "RUA MOACIR PEREIRA DOS SANTOS (ANTIGA RUA DA3), N. 2400, QD 11 LT 17",
-   "preco": 96346.28,
-   "valor_avaliacao": 94000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 390.47 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286353",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.2746129,
-    "lng": -54.7812212
    },
    "geo_pendente": false
   },
@@ -4204,12 +4243,12 @@
    "cidade": "DOURADOS",
    "bairro": "JARDIM DEOCLECIO ARTUZZI",
    "endereco": "RUA PAULO FERNANDES BIAZI (ANTIGA RUA DA10), N. 2485, QD 16 LT 07",
-   "preco": 116443.31,
+   "preco": 113532.22,
    "valor_avaliacao": 103000.0,
    "desconto": 0.0,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 457.42 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286355",
    "tipo": "terreno",
    "geo": {
@@ -4241,27 +4280,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555538984670",
-   "uf": "MS",
-   "cidade": "IGUATEMI",
-   "bairro": "ELIDA NOGUEIRA LOPES",
-   "endereco": "RUA PEROBA ROSA, N. 402, QD 511 LT 15",
-   "preco": 90937.55,
-   "valor_avaliacao": 105866.92,
-   "desconto": 14.11,
-   "financiamento": "Não",
-   "descricao": "Casa, 42.00 de área total, 42.56 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555538984670",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.680111,
-    "lng": -54.573733
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1555504182409",
    "uf": "MS",
    "cidade": "IVINHEMA",
@@ -4272,13 +4290,55 @@
    "desconto": 37.06,
    "financiamento": "Não",
    "descricao": "Casa, 168.68 de área total, 168.68 de área privativa, 300.00 de área do terreno,  1 qto(s).",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555504182409",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -22.3089372,
     "lng": -53.8166
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "10300586",
+   "uf": "MS",
+   "cidade": "JARDIM",
+   "bairro": "JARDIM BELA VISTA",
+   "endereco": "RUA JOSÉ DE ALENCAR, N. 438, QD 08, LTS 15/16",
+   "preco": 825322.02,
+   "valor_avaliacao": 1295000.0,
+   "desconto": 36.27,
+   "financiamento": "Sim",
+   "descricao": "Casa, 0.00 de área total, 363.12 de área privativa, 1148.00 de área do terreno.",
+   "modalidade": "Venda Direta Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10300586",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -21.4919976,
+    "lng": -56.1563937
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444411389573",
+   "uf": "MS",
+   "cidade": "LADARIO",
+   "bairro": "SANTO ANTONIO",
+   "endereco": "RUA JUSCELINO KUBITSCHEK, N. 996, LT40",
+   "preco": 76929.84,
+   "valor_avaliacao": 146000.0,
+   "desconto": 47.31,
+   "financiamento": "Sim",
+   "descricao": "Casa, 63.38 de área total, 63.38 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411389573",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -19.0094286,
+    "lng": -57.6104922
    },
    "geo_pendente": false
   },
@@ -4304,27 +4364,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787714539523",
-   "uf": "MS",
-   "cidade": "MUNDO NOVO",
-   "bairro": "BERNECK",
-   "endereco": "RUA BENJAMIM CONSTANT, N. 18, QD 499 LT 01",
-   "preco": 127241.6,
-   "valor_avaliacao": 140000.0,
-   "desconto": 9.12,
-   "financiamento": "Não",
-   "descricao": "Casa, 44.42 de área total, 44.42 de área privativa, 144.84 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714539523",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.9376196,
-    "lng": -54.2750688
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444418044905",
    "uf": "MS",
    "cidade": "NOVA ALVORADA DO SUL",
@@ -4346,6 +4385,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8078800004370",
+   "uf": "MS",
+   "cidade": "NOVA ANDRADINA",
+   "bairro": "CENTRO EDUCACIONAL",
+   "endereco": "RUA JOHANN GILL, N. 2270, LOTE 04 QUADRA 409",
+   "preco": 132178.89,
+   "valor_avaliacao": 210000.0,
+   "desconto": 37.06,
+   "financiamento": "Sim",
+   "descricao": "Casa, 109.80 de área total, 109.80 de área privativa, 400.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8078800004370",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -22.253899,
+    "lng": -53.3593748
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1444421251045",
    "uf": "MS",
    "cidade": "NOVA ANDRADINA",
@@ -4363,27 +4423,6 @@
     "fonte": "google",
     "lat": -22.2319051,
     "lng": -53.33114339999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444421752859",
-   "uf": "MS",
-   "cidade": "RIBAS DO RIO PARDO",
-   "bairro": "BOA VISTA",
-   "endereco": "RUA JOAO BARBOSA DE OLIVEIRA, N. 1420,",
-   "preco": 111000.0,
-   "valor_avaliacao": 185000.0,
-   "desconto": 40.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 59.83 de área total, 59.83 de área privativa, 250.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444421752859",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.4536893,
-    "lng": -53.7516311
    },
    "geo_pendente": false
   },
@@ -4456,7 +4495,7 @@
    "cidade": "SIDROLANDIA",
    "bairro": "Vila São Bento",
    "endereco": "RUA GENERAL MALAN, N. 132, LT 8A1 QD 21A",
-   "preco": 346056.22,
+   "preco": 312373.02,
    "valor_avaliacao": 305000.0,
    "desconto": 0.0,
    "financiamento": "Não",
@@ -4514,23 +4553,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787700233818",
+   "id": "1444412240877",
    "uf": "MS",
    "cidade": "TRES LAGOAS",
-   "bairro": "SITIO SANTA ROSA",
-   "endereco": "RUA ISAC MARQUES GARCIA, N. 2081, CS 204  MOD 2  QD D",
-   "preco": 135507.8,
-   "valor_avaliacao": 225846.34,
+   "bairro": "JARDIM ALVORADA",
+   "endereco": "RUA GETULIO MARQUES GARCIA, N. SN, LT 03 QD 33",
+   "preco": 525000.0,
+   "valor_avaliacao": 875000.0,
    "desconto": 40.0,
    "financiamento": "Não",
-   "descricao": "Casa, 55.05 de área total, 55.05 de área privativa, 153.96 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "descricao": "Casa, 334.70 de área total, 334.70 de área privativa, 1000.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787700233818",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444412240877",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -20.779549,
-    "lng": -51.7299417
+    "lat": -20.7903202,
+    "lng": -51.6833248
    },
    "geo_pendente": false
   },
@@ -4543,57 +4582,15 @@
    "preco": 127401.54,
    "valor_avaliacao": 210785.39,
    "desconto": 39.56,
-   "financiamento": "Não",
+   "financiamento": "Sim",
    "descricao": "Casa, 48.25 de área total, 48.25 de área privativa, 126.54 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787704567370",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -20.7648127,
     "lng": -51.7210528
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444414068476",
-   "uf": "MS",
-   "cidade": "TRES LAGOAS",
-   "bairro": "JARDIM PLANALTO",
-   "endereco": "RUA C, N. 1415, 03  1813",
-   "preco": 154421.59,
-   "valor_avaliacao": 179275.68,
-   "desconto": 13.87,
-   "financiamento": "Não",
-   "descricao": "Casa, 52.00 de área total, 52.00 de área privativa, 100.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414068476",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.8104922,
-    "lng": -51.7111076
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444412240877",
-   "uf": "MS",
-   "cidade": "TRES LAGOAS",
-   "bairro": "JARDIM ALVORADA",
-   "endereco": "RUA GETULIO MARQUES GARCIA, N. SN, LT 03 QD 33",
-   "preco": 875000.0,
-   "valor_avaliacao": 875000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 334.70 de área total, 334.70 de área privativa, 1000.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444412240877",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.7903202,
-    "lng": -51.6833248
    },
    "geo_pendente": false
   },
