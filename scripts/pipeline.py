@@ -34,6 +34,15 @@ BR_TZ = timezone(timedelta(hours=-3))
 BASE = "https://venda-imoveis.caixa.gov.br/listaweb"
 DATA_DIR = "data"
 STATE_DIR = ".github/state"
+# O Radware devolve 302 para UAs de Chrome/Safari desktop (testado em 03/12/2026);
+# estes passaram. Se voltar a bloquear, testar outros UAs antes de mexer no resto.
+UAS = [
+    "Mozilla/5.0 (X11; Linux x86_64; rv:131.0) Gecko/20100101 Firefox/131.0",
+    "Mozilla/5.0 (Android 14; Mobile; rv:131.0) Gecko/131.0 Firefox/131.0",
+    "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1",
+    "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36",
+    "Wget/1.21",
+]
 DELAY_S = 3                                           
 TIMEOUT_S = 120
 RETRY_MAX = 4                                                                 
@@ -94,10 +103,10 @@ def parse_valor(txt: str):
     except ValueError:
         return None
 def baixar(uf: str, dest: str):
-    """curl puro (sem UA custom). Retorna (http_code, erro_ou_None)."""
+    """curl com UA aleatório do pool UAS. Retorna (http_code, erro_ou_None)."""
     url = f"{BASE}/Lista_imoveis_{uf}.csv"
     r = subprocess.run(
-        ["curl", "-sS", "--max-time", str(TIMEOUT_S),
+        ["curl", "-sS", "--max-time", str(TIMEOUT_S), "-A", random.choice(UAS),
          "-o", dest, "-w", "%{http_code}", url],
         capture_output=True, text=True,
     )

@@ -4,7 +4,7 @@
 #   17 */6 * * * /root/.caixa-imoveis-cron/scripts/baixar_local.sh >> /root/caixa-cron.log 2>&1
 # Usa um clone próprio (nunca mexe no diretório de trabalho do desenvolvedor).
 set -uo pipefail
-export HOME=/root GIT_TERMINAL_PROMPT=0 GIT_PAGER=cat
+export HOME=/root GIT_TERMINAL_PROMPT=0 GIT_PAGER=cat PYTHONUNBUFFERED=1
 REPO_URL=https://github.com/xnetinho/caixa-imoveis
 DIR=/root/.caixa-imoveis-cron
 
