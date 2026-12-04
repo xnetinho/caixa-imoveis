@@ -34,15 +34,35 @@ BR_TZ = timezone(timedelta(hours=-3))
 BASE = "https://venda-imoveis.caixa.gov.br/listaweb"
 DATA_DIR = "data"
 STATE_DIR = ".github/state"
-# O Radware devolve 302 para UAs de Chrome/Safari desktop (testado em 03/12/2026);
-# estes passaram. Se voltar a bloquear, testar outros UAs antes de mexer no resto.
-UAS = [
-    "Mozilla/5.0 (X11; Linux x86_64; rv:131.0) Gecko/20100101 Firefox/131.0",
-    "Mozilla/5.0 (Android 14; Mobile; rv:131.0) Gecko/131.0 Firefox/131.0",
-    "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1",
-    "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36",
-    "Wget/1.21",
-]
+# O Radware devolve 302 para Chrome/Edge/Safari DESKTOP e para versões antigas
+# (Firefox <125, Chrome mobile <127, Samsung <25); testado em 03-04/12/2026.
+# Firefox novo, mobile novo, iOS e clientes HTTP passam. O pool é gerado por combinação. Se voltar a bloquear, testar UAs antes de mexer no resto.
+def _gerar_uas():
+    uas = []
+    for v in range(125, 135):
+        for so in ("X11; Linux x86_64", "X11; Ubuntu; Linux x86_64",
+                   "Windows NT 10.0; Win64; x64", "Macintosh; Intel Mac OS X 10.15"):
+            uas.append(f"Mozilla/5.0 ({so}; rv:{v}.0) Gecko/20100101 Firefox/{v}.0")
+        uas.append(f"Mozilla/5.0 (Android 14; Mobile; rv:{v}.0) Gecko/{v}.0 Firefox/{v}.0")
+    aparelhos = ["Pixel 7", "Pixel 8", "SM-S918B", "SM-A525M", "SM-G991B", "SM-A546E",
+                 "Moto G54", "M2101K6G", "2201116SG", "CPH2481", "K"]
+    for v in range(127, 135):
+        for ap in aparelhos:
+            uas.append(f"Mozilla/5.0 (Linux; Android {13 + v % 2}; {ap}) AppleWebKit/537.36 "
+                       f"(KHTML, like Gecko) Chrome/{v}.0.0.0 Mobile Safari/537.36")
+    for so in range(15, 19):
+        for dev, tipo in (("iPhone; CPU iPhone OS", "iPhone"), ("iPad; CPU OS", "iPad")):
+            for minor in range(0, 6):
+                uas.append(f"Mozilla/5.0 ({dev} {so}_{minor} like Mac OS X) AppleWebKit/605.1.15 "
+                           f"(KHTML, like Gecko) Version/{so}.{minor} Mobile/15E148 Safari/604.1")
+    for v in range(25, 29):
+        uas.append(f"Mozilla/5.0 (Linux; Android 13; SM-S918B) AppleWebKit/537.36 "
+                   f"(KHTML, like Gecko) SamsungBrowser/{v}.0 Chrome/121.0.0.0 Mobile Safari/537.36")
+    uas += [f"Wget/1.{m}" for m in ("20.3", "21", "21.2", "21.4 (linux-gnu)")]
+    uas += [f"curl/7.{m}" for m in (81.0, 88.1)] + [f"curl/8.{m}" for m in (2.1, 5.0, 7.1)]
+    uas += [f"okhttp/4.{m}" for m in ("9.3", "11.0", "12.0")]
+    return uas
+UAS = _gerar_uas()
 DELAY_S = 3                                           
 TIMEOUT_S = 120
 RETRY_MAX = 4                                                                 

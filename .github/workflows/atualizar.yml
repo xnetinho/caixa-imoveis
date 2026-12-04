@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   baixar:
-    # Um worker por UF: cada runner faz 1 download (curl puro), espalhando as
+    # Um worker por UF: cada runner faz 1 download (curl com UA aleatório, ver scripts/pipeline.py), espalhando as
     # requisições por IPs distintos. max-parallel: 3 limita o burst para o
     # Radware não marcar o tráfego vindo do ASN do GitHub.
     runs-on: ubuntu-latest
