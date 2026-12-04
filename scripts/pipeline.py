@@ -126,7 +126,10 @@ def baixar(uf: str, dest: str):
     """curl com UA aleatório do pool UAS. Retorna (http_code, erro_ou_None)."""
     url = f"{BASE}/Lista_imoveis_{uf}.csv"
     r = subprocess.run(
-        ["curl", "-sS", "--max-time", str(TIMEOUT_S), "-A", random.choice(UAS),
+        ["curl", "-sS", "--compressed", "--max-time", str(TIMEOUT_S), "-A", random.choice(UAS),
+         "-H", "Accept: text/csv,text/html,application/xhtml+xml,*/*;q=0.8",
+         "-H", "Accept-Language: pt-BR,pt;q=0.9,en;q=0.5",
+         "-H", "Referer: https://venda-imoveis.caixa.gov.br/sistema/download-lista.asp",
          "-o", dest, "-w", "%{http_code}", url],
         capture_output=True, text=True,
     )
