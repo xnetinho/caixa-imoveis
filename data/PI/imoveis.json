@@ -1,9 +1,9 @@
 {
  "uf": "PI",
- "data_geracao_caixa": "08/12/2026",
- "coletado_em": "09/12/2026 03:18",
+ "data_geracao_caixa": "09/12/2026",
+ "coletado_em": "10/12/2026 03:18",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_PI.csv",
- "total": 487,
+ "total": 461,
  "colunas": [
   "id",
   "uf",
@@ -19,27 +19,6 @@
   "link"
  ],
  "imoveis": [
-  {
-   "id": "8444421475626",
-   "uf": "PI",
-   "cidade": "AGUA BRANCA",
-   "bairro": "ALTO DO AÇUDE",
-   "endereco": "RUA SEIS, N. SN, LT 07 QD X",
-   "preco": 84385.47,
-   "valor_avaliacao": 178000.0,
-   "desconto": 52.6,
-   "financiamento": "Sim",
-   "descricao": "Casa, 65.74 de área total, 65.74 de área privativa, 190.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444421475626",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.9020145,
-    "lng": -42.6307072
-   },
-   "geo_pendente": false
-  },
   {
    "id": "8444413087060",
    "uf": "PI",
@@ -72,7 +51,7 @@
    "desconto": 48.09,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 69.32 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410879631",
    "tipo": "casa",
    "geo": {
@@ -93,7 +72,7 @@
    "desconto": 47.55,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 61.20 de área privativa, 300.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411261941",
    "tipo": "casa",
    "geo": {
@@ -114,7 +93,7 @@
    "desconto": 47.51,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 285.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412509165",
    "tipo": "terreno",
    "geo": {
@@ -135,7 +114,7 @@
    "desconto": 47.15,
    "financiamento": "Não",
    "descricao": "Casa, 70.00 de área total, 70.00 de área privativa, 202.40 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555530349682",
    "tipo": "casa",
    "geo": {
@@ -188,6 +167,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444414363230",
+   "uf": "PI",
+   "cidade": "AGUA BRANCA",
+   "bairro": "ALTO DO AÇUDE",
+   "endereco": "RUA 12, N. SN, LT 12 QD Q",
+   "preco": 82066.79,
+   "valor_avaliacao": 150642.27,
+   "desconto": 45.53,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 60.84 de área privativa, 200.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414363230",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.889397499999999,
+    "lng": -42.6351979
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1555534965665",
    "uf": "PI",
    "cidade": "AGUA BRANCA",
@@ -205,6 +205,27 @@
     "fonte": "google",
     "lat": -5.8999694,
     "lng": -42.626963
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444421475626",
+   "uf": "PI",
+   "cidade": "AGUA BRANCA",
+   "bairro": "ALTO DO AÇUDE",
+   "endereco": "RUA SEIS, N. SN, LT 07 QD X",
+   "preco": 98208.4,
+   "valor_avaliacao": 178000.0,
+   "desconto": 44.83,
+   "financiamento": "Não",
+   "descricao": "Casa, 65.74 de área total, 65.74 de área privativa, 190.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444421475626",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.9020145,
+    "lng": -42.6307072
    },
    "geo_pendente": false
   },
@@ -240,7 +261,7 @@
    "desconto": 43.71,
    "financiamento": "Sim",
    "descricao": "Casa, 53.90 de área total, 53.90 de área privativa, 300.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555512135633",
    "tipo": "casa",
    "geo": {
@@ -366,7 +387,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 73.14 de área total, 73.14 de área privativa, 175.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411960904",
    "tipo": "casa",
    "geo": {
@@ -408,7 +429,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 78.00 de área total, 78.00 de área privativa, 300.00 de área do terreno,  3 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428192727",
    "tipo": "casa",
    "geo": {
@@ -471,34 +492,13 @@
    "desconto": 39.61,
    "financiamento": "Não",
    "descricao": "Casa, 65.00 de área total, 65.00 de área privativa, 300.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444420852965",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.889397499999999,
     "lng": -42.6351979
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444403933502",
-   "uf": "PI",
-   "cidade": "ALAGOINHA DO PIAUI",
-   "bairro": "LOT VAQUEJADA",
-   "endereco": "AV JOAO GABRIEL DE BRITO, N. 726, QD B LT 1B",
-   "preco": 22971.14,
-   "valor_avaliacao": 100800.0,
-   "desconto": 77.22,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 92.50 de área privativa, 100.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444403933502",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.0097606,
-    "lng": -40.9360879
    },
    "geo_pendente": false
   },
@@ -513,7 +513,7 @@
    "desconto": 64.11,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 70.00 de área privativa, 160.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412619254",
    "tipo": "casa",
    "geo": {
@@ -566,27 +566,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444404224475",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "SAO LUIS",
-   "endereco": "RUA ANÍSIO DE ABREU, N. 648",
-   "preco": 25418.22,
-   "valor_avaliacao": 135000.0,
-   "desconto": 81.18,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 194.65 de área privativa, 400.00 de área do terreno,  3 qto(s), WC, 2 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404224475",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.043425099999999,
-    "lng": -42.447945
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444424311918",
    "uf": "PI",
    "cidade": "ALTOS",
@@ -625,69 +604,6 @@
     "fonte": "google",
     "lat": -11.2544854,
     "lng": -39.3752039
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444427105340",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "BOCA DE BARRO",
-   "endereco": "RUA II, N. 51, 51,",
-   "preco": 30423.92,
-   "valor_avaliacao": 101551.48,
-   "desconto": 70.05,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 50.89 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427105340",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0520212,
-    "lng": -42.4680341
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444418308390",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "BAIRRO SANTA LUZ",
-   "endereco": "RUA IX, N. 455, QD H, LT 03",
-   "preco": 51353.57,
-   "valor_avaliacao": 165000.0,
-   "desconto": 68.88,
-   "financiamento": "Não",
-   "descricao": "Casa, 63.44 de área total, 63.44 de área privativa, 220.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444418308390",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0464395,
-    "lng": -42.4461905
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444416442421",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "BOCA DE BARRO",
-   "endereco": "RUA PROJETADA B, N. 672,",
-   "preco": 32671.12,
-   "valor_avaliacao": 98608.49,
-   "desconto": 66.87,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 50.04 de área privativa, 160.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416442421",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0354993,
-    "lng": -42.4876018
    },
    "geo_pendente": false
   },
@@ -744,7 +660,7 @@
    "desconto": 63.69,
    "financiamento": "Não",
    "descricao": "Casa, 50.89 de área total, 50.89 de área privativa, 200.07 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427102481",
    "tipo": "casa",
    "geo": {
@@ -765,7 +681,7 @@
    "desconto": 63.08,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 48.75 de área privativa, 243.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409870979",
    "tipo": "casa",
    "geo": {
@@ -797,27 +713,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444426436289",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "BAIRRO CIANA",
-   "endereco": "RUA GRAJAÚ, N. 677,",
-   "preco": 41537.66,
-   "valor_avaliacao": 108937.6,
-   "desconto": 61.88,
-   "financiamento": "Não",
-   "descricao": "Casa, 63.71 de área total, 63.71 de área privativa, 300.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426436289",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.025418,
-    "lng": -42.444302
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444427949565",
    "uf": "PI",
    "cidade": "ALTOS",
@@ -828,34 +723,13 @@
    "desconto": 61.88,
    "financiamento": "Não",
    "descricao": "Casa, 52.21 de área total, 52.21 de área privativa, 210.21 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427949565",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.0354993,
     "lng": -42.4876018
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444427395560",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "BAIRRO SAO SEBASTIAO",
-   "endereco": "RUA JOSE OLINDO (LOGRADOURO DO CONDOMINIO RUA XXI), N. 522, QD 04",
-   "preco": 53173.39,
-   "valor_avaliacao": 137473.3,
-   "desconto": 61.33,
-   "financiamento": "Não",
-   "descricao": "Casa, 62.43 de área total, 62.43 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427395560",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0315294,
-    "lng": -42.4564207
    },
    "geo_pendente": false
   },
@@ -870,7 +744,7 @@
    "desconto": 60.89,
    "financiamento": "Não",
    "descricao": "Casa, 60.52 de área total, 60.52 de área privativa, 250.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428152520",
    "tipo": "casa",
    "geo": {
@@ -891,7 +765,7 @@
    "desconto": 60.44,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 45.90 de área privativa, 160.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404553614",
    "tipo": "casa",
    "geo": {
@@ -933,34 +807,13 @@
    "desconto": 55.8,
    "financiamento": "Não",
    "descricao": "Casa, 62.83 de área total, 62.83 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427311358",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.0412954,
     "lng": -42.4784564
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444406262510",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "CENTRO",
-   "endereco": "RUA MONSENHOR LOPES, N. 693",
-   "preco": 57687.06,
-   "valor_avaliacao": 130500.0,
-   "desconto": 55.8,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 66.50 de área privativa, 522.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406262510",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0326132,
-    "lng": -42.4543972
    },
    "geo_pendente": false
   },
@@ -996,7 +849,7 @@
    "desconto": 51.66,
    "financiamento": "Não",
    "descricao": "Casa, 60.14 de área total, 60.14 de área privativa, 207.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428871160",
    "tipo": "casa",
    "geo": {
@@ -1017,7 +870,7 @@
    "desconto": 51.66,
    "financiamento": "Não",
    "descricao": "Casa, 54.40 de área total, 54.40 de área privativa, 207.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433774143",
    "tipo": "casa",
    "geo": {
@@ -1070,27 +923,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444426133537",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "BAIXAO DOS PAIVA",
-   "endereco": "RUA IV, N. 125, LT 15",
-   "preco": 65979.21,
-   "valor_avaliacao": 134000.0,
-   "desconto": 50.77,
-   "financiamento": "Não",
-   "descricao": "Casa, 66.50 de área total, 66.50 de área privativa, 265.93 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426133537",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0529519,
-    "lng": -42.4656868
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444410675416",
    "uf": "PI",
    "cidade": "ALTOS",
@@ -1112,6 +944,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444406262510",
+   "uf": "PI",
+   "cidade": "ALTOS",
+   "bairro": "CENTRO",
+   "endereco": "RUA MONSENHOR LOPES, N. 693",
+   "preco": 66906.95,
+   "valor_avaliacao": 130500.0,
+   "desconto": 48.74,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 66.50 de área privativa, 522.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, Terraco.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406262510",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.0326132,
+    "lng": -42.4543972
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444424209153",
    "uf": "PI",
    "cidade": "ALTOS",
@@ -1122,7 +975,7 @@
    "desconto": 48.41,
    "financiamento": "Não",
    "descricao": "Casa, 62.00 de área total, 62.00 de área privativa, 278.25 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424209153",
    "tipo": "casa",
    "geo": {
@@ -1164,7 +1017,7 @@
    "desconto": 48.09,
    "financiamento": "Não",
    "descricao": "Casa, 65.18 de área total, 65.18 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428775633",
    "tipo": "casa",
    "geo": {
@@ -1332,7 +1185,7 @@
    "desconto": 46.98,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 66.50 de área privativa, 265.93 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426010010",
    "tipo": "casa",
    "geo": {
@@ -1406,6 +1259,48 @@
    "geo_pendente": false
   },
   {
+   "id": "8444426133537",
+   "uf": "PI",
+   "cidade": "ALTOS",
+   "bairro": "BAIXAO DOS PAIVA",
+   "endereco": "RUA IV, N. 125, LT 15",
+   "preco": 72191.72,
+   "valor_avaliacao": 134000.0,
+   "desconto": 46.13,
+   "financiamento": "Não",
+   "descricao": "Casa, 66.50 de área total, 66.50 de área privativa, 265.93 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426133537",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.0529519,
+    "lng": -42.4656868
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444427206635",
+   "uf": "PI",
+   "cidade": "ALTOS",
+   "bairro": "BURITIZINHO",
+   "endereco": "RUA PROJETADA 02, N. 53,",
+   "preco": 68959.25,
+   "valor_avaliacao": 128000.0,
+   "desconto": 46.13,
+   "financiamento": "Não",
+   "descricao": "Casa, 62.83 de área total, 62.83 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427206635",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.5543785,
+    "lng": -47.5709952
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444424143497",
    "uf": "PI",
    "cidade": "ALTOS",
@@ -1437,7 +1332,7 @@
    "desconto": 45.55,
    "financiamento": "Não",
    "descricao": "Casa, 58.42 de área total, 58.42 de área privativa, 210.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427768510",
    "tipo": "casa",
    "geo": {
@@ -1458,7 +1353,7 @@
    "desconto": 45.19,
    "financiamento": "Sim",
    "descricao": "Casa, 61.75 de área total, 61.75 de área privativa, 147.25 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423692667",
    "tipo": "casa",
    "geo": {
@@ -1584,7 +1479,7 @@
    "desconto": 42.86,
    "financiamento": "Não",
    "descricao": "Casa, 60.75 de área total, 60.75 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424836476",
    "tipo": "casa",
    "geo": {
@@ -1647,7 +1542,7 @@
    "desconto": 42.86,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 67.90 de área privativa, 234.12 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426760426",
    "tipo": "casa",
    "geo": {
@@ -1689,7 +1584,7 @@
    "desconto": 42.86,
    "financiamento": "Não",
    "descricao": "Casa, 67.00 de área total, 67.00 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428783571",
    "tipo": "casa",
    "geo": {
@@ -1710,7 +1605,7 @@
    "desconto": 42.86,
    "financiamento": "Não",
    "descricao": "Casa, 66.50 de área total, 66.50 de área privativa, 190.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428819975",
    "tipo": "casa",
    "geo": {
@@ -1731,7 +1626,7 @@
    "desconto": 42.86,
    "financiamento": "Não",
    "descricao": "Casa, 48.63 de área total, 48.63 de área privativa, 222.66 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435864220",
    "tipo": "casa",
    "geo": {
@@ -1752,7 +1647,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 57.25 de área total, 57.25 de área privativa, 200.20 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444420196391",
    "tipo": "casa",
    "geo": {
@@ -1773,7 +1668,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 62.64 de área total, 62.64 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427285730",
    "tipo": "casa",
    "geo": {
@@ -1794,7 +1689,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 60.13 de área total, 60.13 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429728787",
    "tipo": "casa",
    "geo": {
@@ -1878,7 +1773,7 @@
    "desconto": 42.08,
    "financiamento": "Sim",
    "descricao": "Casa, 52.00 de área total, 52.00 de área privativa, 250.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444418966029",
    "tipo": "casa",
    "geo": {
@@ -2025,7 +1920,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 56.43 de área total, 56.43 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426311877",
    "tipo": "casa",
    "geo": {
@@ -2088,7 +1983,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 63.12 de área total, 63.12 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444432817590",
    "tipo": "casa",
    "geo": {
@@ -2109,7 +2004,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 52.21 de área total, 52.21 de área privativa, 164.71 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444432940899",
    "tipo": "casa",
    "geo": {
@@ -2130,7 +2025,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 52.72 de área total, 52.72 de área privativa, 166.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435750489",
    "tipo": "casa",
    "geo": {
@@ -2193,7 +2088,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 54.40 de área total, 54.40 de área privativa, 160.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444438130627",
    "tipo": "casa",
    "geo": {
@@ -2221,6 +2116,132 @@
     "fonte": "google",
     "lat": -5.0354993,
     "lng": -42.4876018
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444402369646",
+   "uf": "PI",
+   "cidade": "ALTOS",
+   "bairro": "CENTRO",
+   "endereco": "RUA OSVALDO CRUZ, N. 306,",
+   "preco": 71400.0,
+   "valor_avaliacao": 119000.0,
+   "desconto": 40.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 79.78 de área total, 79.78 de área privativa, 300.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444402369646",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.0359808,
+    "lng": -42.4526749
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444424817250",
+   "uf": "PI",
+   "cidade": "ALTOS",
+   "bairro": "BAIXÃO DO PAIVA",
+   "endereco": "RUA PETROLINA, N. 406,",
+   "preco": 96703.99,
+   "valor_avaliacao": 156817.22,
+   "desconto": 38.34,
+   "financiamento": "Não",
+   "descricao": "Casa, 62.00 de área total, 62.00 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424817250",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.0398441,
+    "lng": -42.4592478
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444429855240",
+   "uf": "PI",
+   "cidade": "ALTOS",
+   "bairro": "CENTRO",
+   "endereco": "RUA A03, N. 38, LOT RES RECANTO DOS ALT",
+   "preco": 73016.74,
+   "valor_avaliacao": 112000.0,
+   "desconto": 34.81,
+   "financiamento": "Não",
+   "descricao": "Casa, 52.84 de área total, 52.84 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429855240",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.0367882,
+    "lng": -42.431345
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444435703766",
+   "uf": "PI",
+   "cidade": "ALTOS",
+   "bairro": "TRANQUEIRA",
+   "endereco": "PROJETADA VI, N. 16, RESIDENCIAL PINHEIROS II",
+   "preco": 99533.82,
+   "valor_avaliacao": 127000.0,
+   "desconto": 21.63,
+   "financiamento": "Não",
+   "descricao": "Casa, 48.63 de área total, 48.63 de área privativa, 219.09 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435703766",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.032699399999999,
+    "lng": -42.4856379
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444438109059",
+   "uf": "PI",
+   "cidade": "ALTOS",
+   "bairro": "TRANQUEIRA",
+   "endereco": "RUA PROJETADA VI, N. 199,",
+   "preco": 114043.56,
+   "valor_avaliacao": 140000.0,
+   "desconto": 18.55,
+   "financiamento": "Não",
+   "descricao": "Casa, 52.72 de área total, 52.72 de área privativa, 166.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444438109059",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.034015399999999,
+    "lng": -42.4728164
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444438262523",
+   "uf": "PI",
+   "cidade": "ALTOS",
+   "bairro": "TRANQUEIRA",
+   "endereco": "RUA PROJETADA VI, N. 131,",
+   "preco": 107483.8,
+   "valor_avaliacao": 125000.0,
+   "desconto": 14.02,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 52.72 de área privativa, 166.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444438262523",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.034015399999999,
+    "lng": -42.4728164
    },
    "geo_pendente": false
   },
@@ -2330,27 +2351,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444424817250",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "BAIXÃO DO PAIVA",
-   "endereco": "RUA PETROLINA, N. 406,",
-   "preco": 156817.22,
-   "valor_avaliacao": 156817.22,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 62.00 de área total, 62.00 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424817250",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0398441,
-    "lng": -42.4592478
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444424832195",
    "uf": "PI",
    "cidade": "ALTOS",
@@ -2456,27 +2456,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444435703766",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "TRANQUEIRA",
-   "endereco": "PROJETADA VI, N. 16, RESIDENCIAL PINHEIROS II",
-   "preco": 127000.0,
-   "valor_avaliacao": 127000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 48.63 de área total, 48.63 de área privativa, 219.09 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435703766",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.032699399999999,
-    "lng": -42.4856379
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444435842758",
    "uf": "PI",
    "cidade": "ALTOS",
@@ -2515,27 +2494,6 @@
     "fonte": "google",
     "lat": -5.050362499999999,
     "lng": -42.46641520000001
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444402369646",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "CENTRO",
-   "endereco": "RUA OSVALDO CRUZ, N. 306,",
-   "preco": 119000.0,
-   "valor_avaliacao": 119000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 79.78 de área total, 79.78 de área privativa, 300.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444402369646",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0359808,
-    "lng": -42.4526749
    },
    "geo_pendente": false
   },
@@ -2624,48 +2582,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444429855240",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "CENTRO",
-   "endereco": "RUA A03, N. 38, LOT RES RECANTO DOS ALT",
-   "preco": 121280.38,
-   "valor_avaliacao": 112000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 52.84 de área total, 52.84 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429855240",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0367882,
-    "lng": -42.431345
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444438109059",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "TRANQUEIRA",
-   "endereco": "RUA PROJETADA VI, N. 199,",
-   "preco": 153031.28,
-   "valor_avaliacao": 140000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 52.72 de área total, 52.72 de área privativa, 166.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444438109059",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.034015399999999,
-    "lng": -42.4728164
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444434133214",
    "uf": "PI",
    "cidade": "ALTOS",
@@ -2704,27 +2620,6 @@
     "fonte": "google",
     "lat": -5.0359764,
     "lng": -42.43865599999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444438262523",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "TRANQUEIRA",
-   "endereco": "RUA PROJETADA VI, N. 131,",
-   "preco": 142894.67,
-   "valor_avaliacao": 125000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 52.72 de área privativa, 166.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444438262523",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.034015399999999,
-    "lng": -42.4728164
    },
    "geo_pendente": false
   },
@@ -2823,7 +2718,7 @@
    "desconto": 52.18,
    "financiamento": "Não",
    "descricao": "Casa, 73.50 de área total, 73.50 de área privativa, 300.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423036310",
    "tipo": "casa",
    "geo": {
@@ -2844,7 +2739,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 146.07 de área total, 133.37 de área privativa, 360.00 de área do terreno,  4 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555514589194",
    "tipo": "casa",
    "geo": {
@@ -2865,7 +2760,7 @@
    "desconto": 56.56,
    "financiamento": "Não",
    "descricao": "Casa, 85.00 de área total, 85.00 de área privativa, 324.59 de área do terreno,  3 qto(s), WC, 3 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555508953700",
    "tipo": "casa",
    "geo": {
@@ -2907,7 +2802,7 @@
    "desconto": 46.98,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 117.60 de área privativa, 335.40 de área do terreno,  3 qto(s), WC, 2 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555501456255",
    "tipo": "casa",
    "geo": {
@@ -2970,7 +2865,7 @@
    "desconto": 40.18,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 79.12 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444403299406",
    "tipo": "casa",
    "geo": {
@@ -2986,7 +2881,7 @@
    "cidade": "BATALHA",
    "bairro": "BATALHA",
    "endereco": "RUA PROJETADA, N. SN,",
-   "preco": 126653.71,
+   "preco": 144973.45,
    "valor_avaliacao": 126653.71,
    "desconto": 0.0,
    "financiamento": "Não",
@@ -3033,34 +2928,13 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 84.00 de área privativa, 200.00 de área do terreno,  3 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444400610338",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -9.0622283,
     "lng": -44.3614703
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444406711802",
-   "uf": "PI",
-   "cidade": "BOM JESUS",
-   "bairro": "BAIRRO VICENTE",
-   "endereco": "RUA SÃO FRANCISCO, N. SN,",
-   "preco": 107463.17,
-   "valor_avaliacao": 174000.0,
-   "desconto": 38.24,
-   "financiamento": "Sim",
-   "descricao": "Casa, 80.98 de área total, 80.98 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406711802",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -9.071788,
-    "lng": -44.3568068
    },
    "geo_pendente": false
   },
@@ -3096,7 +2970,7 @@
    "desconto": 43.54,
    "financiamento": "Sim",
    "descricao": "Casa, 50.85 de área total, 50.85 de área privativa, 275.00 de área do terreno, WC Emp, 1 sala(s).",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555531473290",
    "tipo": "casa",
    "geo": {
@@ -3138,7 +3012,7 @@
    "desconto": 44.82,
    "financiamento": "Não",
    "descricao": "Casa, 70.00 de área total, 70.00 de área privativa, 225.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411431901",
    "tipo": "casa",
    "geo": {
@@ -3154,7 +3028,7 @@
    "cidade": "CAMPO GRANDE DO PIAUI",
    "bairro": "KM 80",
    "endereco": "AVENIDA PROJETADA, N. KM 80,",
-   "preco": 96698.26,
+   "preco": 134511.22,
    "valor_avaliacao": 91400.0,
    "desconto": 0.0,
    "financiamento": "Não",
@@ -3180,7 +3054,7 @@
    "desconto": 52.34,
    "financiamento": "Não",
    "descricao": "Casa, 63.24 de área total, 63.24 de área privativa, 300.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444418977357",
    "tipo": "casa",
    "geo": {
@@ -3296,27 +3170,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444416014944",
-   "uf": "PI",
-   "cidade": "CANTO DO BURITI",
-   "bairro": "CENTRO",
-   "endereco": "AVENIDA MARTINHO BORGES, N. 184, BAIRRO SANTO ANTONIO",
-   "preco": 144895.21,
-   "valor_avaliacao": 339000.0,
-   "desconto": 57.26,
-   "financiamento": "Não",
-   "descricao": "Casa, 187.00 de área total, 187.00 de área privativa, 552.00 de área do terreno,  4 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444416014944",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -8.1010168,
-    "lng": -42.94769369999999
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444417831910",
    "uf": "PI",
    "cidade": "CASTELO DO PIAUI",
@@ -3327,7 +3180,7 @@
    "desconto": 63.75,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 55.50 de área privativa, 225.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417831910",
    "tipo": "casa",
    "geo": {
@@ -3348,7 +3201,7 @@
    "desconto": 52.18,
    "financiamento": "Não",
    "descricao": "Casa, 54.95 de área total, 54.95 de área privativa, 225.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423122534",
    "tipo": "casa",
    "geo": {
@@ -3369,7 +3222,7 @@
    "desconto": 44.29,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 54.95 de área privativa, 225.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444419665804",
    "tipo": "casa",
    "geo": {
@@ -3385,9 +3238,9 @@
    "cidade": "CASTELO DO PIAUI",
    "bairro": "CASTELO DO PIAUI",
    "endereco": "PROJETADA, N. S/N, LT 13 QD B CS 13",
-   "preco": 85217.65,
+   "preco": 69466.85,
    "valor_avaliacao": 80000.0,
-   "desconto": 0.0,
+   "desconto": 13.17,
    "financiamento": "Não",
    "descricao": "Casa, 63.90 de área total, 63.90 de área privativa, 225.00 de área do terreno,  1 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -3406,9 +3259,9 @@
    "cidade": "COCAL",
    "bairro": "JOSE DA CUNHA FROTA",
    "endereco": "CONJ. HAB. JOSE DA CUNHA FROTA, N. 02, QD 04",
-   "preco": 67515.38,
+   "preco": 66861.44,
    "valor_avaliacao": 201700.0,
-   "desconto": 66.53,
+   "desconto": 66.86,
    "financiamento": "Não",
    "descricao": "Casa, 183.72 de área total, 183.72 de área privativa, 183.72 de área do terreno,  5 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
    "modalidade": "Venda Online",
@@ -3453,7 +3306,7 @@
    "desconto": 37.06,
    "financiamento": "Sim",
    "descricao": "Casa, 97.75 de área total, 97.75 de área privativa, 212.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408283816",
    "tipo": "casa",
    "geo": {
@@ -3532,9 +3385,9 @@
    "cidade": "DEMERVAL LOBAO",
    "bairro": "PIAÇAVA II",
    "endereco": "RUA ZEIS, N. 731,",
-   "preco": 24315.21,
+   "preco": 32324.64,
    "valor_avaliacao": 130000.0,
-   "desconto": 81.3,
+   "desconto": 75.14,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 59.96 de área privativa, 400.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Venda Online",
@@ -3544,90 +3397,6 @@
     "fonte": "google",
     "lat": -5.345373599999999,
     "lng": -42.67911
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444419148389",
-   "uf": "PI",
-   "cidade": "DEMERVAL LOBAO",
-   "bairro": "SAO PEDRO",
-   "endereco": "RUA 27 DE JULHO, N. 1000,",
-   "preco": 25319.76,
-   "valor_avaliacao": 89000.0,
-   "desconto": 71.56,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 52.69 de área privativa, 268.10 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444419148389",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.3605968,
-    "lng": -42.6753446
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444412323703",
-   "uf": "PI",
-   "cidade": "DEMERVAL LOBAO",
-   "bairro": "PIAÇAVA I",
-   "endereco": "RUA RAIMUNDO LAURINDO, N. 191,",
-   "preco": 30166.8,
-   "valor_avaliacao": 72578.01,
-   "desconto": 58.44,
-   "financiamento": "Não",
-   "descricao": "Casa, 53.22 de área total, 53.22 de área privativa, 135.50 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412323703",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.3466434,
-    "lng": -42.6801106
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444416971734",
-   "uf": "PI",
-   "cidade": "DEMERVAL LOBAO",
-   "bairro": "BAIRRO CIDADE NOVA",
-   "endereco": "TRAVESSA GIRASSOL, N. 14, QUADRA C",
-   "preco": 46714.42,
-   "valor_avaliacao": 107200.0,
-   "desconto": 56.43,
-   "financiamento": "Não",
-   "descricao": "Casa, 58.50 de área total, 58.50 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416971734",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.8428584,
-    "lng": -42.1787838
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444417106883",
-   "uf": "PI",
-   "cidade": "DEMERVAL LOBAO",
-   "bairro": "CIDADE NOVA",
-   "endereco": "TRAVESSA VIOLETA, N. 04, QUADRA C",
-   "preco": 48137.7,
-   "valor_avaliacao": 110466.14,
-   "desconto": 56.43,
-   "financiamento": "Não",
-   "descricao": "Casa, 58.50 de área total, 58.50 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417106883",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.8428584,
-    "lng": -42.1787838
    },
    "geo_pendente": false
   },
@@ -3642,7 +3411,7 @@
    "desconto": 55.8,
    "financiamento": "Não",
    "descricao": "Casa, 63.00 de área total, 63.00 de área privativa, 265.00 de área do terreno,  2 qto(s), varanda, WC, WC Emp, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409640272",
    "tipo": "casa",
    "geo": {
@@ -3663,7 +3432,7 @@
    "desconto": 54.18,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 56.52 de área privativa, 200.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411349300",
    "tipo": "casa",
    "geo": {
@@ -3684,76 +3453,13 @@
    "desconto": 52.34,
    "financiamento": "Não",
    "descricao": "Casa, 56.00 de área total, 56.00 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416380213",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.354712999999999,
     "lng": -42.675328
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444424872790",
-   "uf": "PI",
-   "cidade": "DEMERVAL LOBAO",
-   "bairro": "CENTRO",
-   "endereco": "TRAVESSA GARDÊNIA, N. 347,",
-   "preco": 51349.2,
-   "valor_avaliacao": 107735.65,
-   "desconto": 52.34,
-   "financiamento": "Não",
-   "descricao": "Casa, 62.00 de área total, 62.00 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424872790",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.3605968,
-    "lng": -42.6753446
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444424812240",
-   "uf": "PI",
-   "cidade": "DEMERVAL LOBAO",
-   "bairro": "CIDADE NOVA",
-   "endereco": "TRAVESSA GARDENIA, N. 307,",
-   "preco": 55471.58,
-   "valor_avaliacao": 116000.0,
-   "desconto": 52.18,
-   "financiamento": "Não",
-   "descricao": "Casa, 62.00 de área total, 62.00 de área privativa, 280.88 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424812240",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.3665366,
-    "lng": -42.6709474
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444413025986",
-   "uf": "PI",
-   "cidade": "DEMERVAL LOBAO",
-   "bairro": "SAO PEDRO",
-   "endereco": "RUA TRAVESSA VISTA ALEGRE, N. S/N, LOTE 18 QD. 01",
-   "preco": 46019.33,
-   "valor_avaliacao": 95243.12,
-   "desconto": 51.69,
-   "financiamento": "Não",
-   "descricao": "Casa, 64.12 de área total, 64.12 de área privativa, 203.38 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413025986",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.3605968,
-    "lng": -42.6753446
    },
    "geo_pendente": false
   },
@@ -3768,7 +3474,7 @@
    "desconto": 50.13,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 57.00 de área privativa, 175.63 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413053262",
    "tipo": "casa",
    "geo": {
@@ -3873,7 +3579,7 @@
    "desconto": 48.63,
    "financiamento": "Sim",
    "descricao": "Casa, 66.50 de área total, 66.50 de área privativa, 344.62 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428114467",
    "tipo": "casa",
    "geo": {
@@ -3894,7 +3600,7 @@
    "desconto": 48.58,
    "financiamento": "Não",
    "descricao": "Casa, 65.82 de área total, 65.82 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410600831",
    "tipo": "casa",
    "geo": {
@@ -3915,7 +3621,7 @@
    "desconto": 48.15,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 53.22 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410540812",
    "tipo": "casa",
    "geo": {
@@ -4062,7 +3768,7 @@
    "desconto": 47.15,
    "financiamento": "Não",
    "descricao": "Casa, 61.60 de área total, 61.60 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444418583065",
    "tipo": "casa",
    "geo": {
@@ -4083,7 +3789,7 @@
    "desconto": 47.12,
    "financiamento": "Sim",
    "descricao": "Casa, 66.16 de área total, 66.16 de área privativa, 193.80 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409440419",
    "tipo": "casa",
    "geo": {
@@ -4104,7 +3810,7 @@
    "desconto": 47.12,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 66.16 de área privativa, 207.40 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409443914",
    "tipo": "casa",
    "geo": {
@@ -4125,29 +3831,8 @@
    "desconto": 47.12,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 66.16 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409768309",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.3605968,
-    "lng": -42.6753446
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444425331904",
-   "uf": "PI",
-   "cidade": "DEMERVAL LOBAO",
-   "bairro": "CIDADE NOVA",
-   "endereco": "TRAVESSA AZALEIA, N. 30,",
-   "preco": 60447.42,
-   "valor_avaliacao": 114000.0,
-   "desconto": 46.98,
-   "financiamento": "Não",
-   "descricao": "Casa, 62.00 de área total, 62.00 de área privativa, 190.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425331904",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
@@ -4188,7 +3873,7 @@
    "desconto": 46.46,
    "financiamento": "Não",
    "descricao": "Casa, 63.32 de área total, 63.32 de área privativa, 223.18 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s).",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444418339768",
    "tipo": "casa",
    "geo": {
@@ -4251,7 +3936,7 @@
    "desconto": 46.27,
    "financiamento": "Não",
    "descricao": "Casa, 60.26 de área total, 60.26 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444418293008",
    "tipo": "casa",
    "geo": {
@@ -4262,23 +3947,23 @@
    "geo_pendente": false
   },
   {
-   "id": "10279388",
+   "id": "8444419148389",
    "uf": "PI",
    "cidade": "DEMERVAL LOBAO",
-   "bairro": "PARQUE VAQUEJADOR",
-   "endereco": "RUA JOÃO JOSE DOS SANTOS, N. 00, QD 66, LTS 1 A 25",
-   "preco": 357533.32,
-   "valor_avaliacao": 660000.0,
-   "desconto": 45.83,
-   "financiamento": "Sim",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 7860.00 de área do terreno.",
+   "bairro": "SAO PEDRO",
+   "endereco": "RUA 27 DE JULHO, N. 1000,",
+   "preco": 47917.39,
+   "valor_avaliacao": 89000.0,
+   "desconto": 46.17,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 52.69 de área privativa, 268.10 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
    "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10279388",
-   "tipo": "terreno",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444419148389",
+   "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -5.359738,
-    "lng": -42.667798
+    "lat": -5.3605968,
+    "lng": -42.6753446
    },
    "geo_pendente": false
   },
@@ -4461,7 +4146,7 @@
    "desconto": 42.92,
    "financiamento": "Sim",
    "descricao": "Casa, 54.40 de área total, 54.40 de área privativa, 180.40 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434492451",
    "tipo": "casa",
    "geo": {
@@ -4482,7 +4167,7 @@
    "desconto": 42.92,
    "financiamento": "Sim",
    "descricao": "Casa, 54.40 de área total, 54.40 de área privativa, 180.40 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444436585317",
    "tipo": "casa",
    "geo": {
@@ -4503,7 +4188,7 @@
    "desconto": 42.86,
    "financiamento": "Não",
    "descricao": "Casa, 54.00 de área total, 57.00 de área privativa, 240.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412671221",
    "tipo": "casa",
    "geo": {
@@ -4524,7 +4209,7 @@
    "desconto": 42.86,
    "financiamento": "Não",
    "descricao": "Casa, 56.00 de área total, 56.00 de área privativa, 206.25 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415876932",
    "tipo": "casa",
    "geo": {
@@ -4545,7 +4230,7 @@
    "desconto": 42.86,
    "financiamento": "Não",
    "descricao": "Casa, 56.00 de área total, 56.00 de área privativa, 200.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416663355",
    "tipo": "casa",
    "geo": {
@@ -4587,7 +4272,7 @@
    "desconto": 42.86,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 56.00 de área privativa, 200.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417902060",
    "tipo": "casa",
    "geo": {
@@ -4650,7 +4335,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 55.20 de área total, 55.20 de área privativa, 119.43 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408669196",
    "tipo": "casa",
    "geo": {
@@ -4671,7 +4356,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 53.08 de área total, 53.08 de área privativa, 211.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411092864",
    "tipo": "casa",
    "geo": {
@@ -4692,7 +4377,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 52.00 de área total, 52.00 de área privativa, 146.40 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412409586",
    "tipo": "casa",
    "geo": {
@@ -4713,7 +4398,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 55.73 de área total, 55.73 de área privativa, 203.90 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414704720",
    "tipo": "casa",
    "geo": {
@@ -4734,7 +4419,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 58.50 de área total, 58.50 de área privativa, 188.07 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415556628",
    "tipo": "casa",
    "geo": {
@@ -4755,7 +4440,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 58.50 de área total, 58.50 de área privativa, 190.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415764352",
    "tipo": "casa",
    "geo": {
@@ -4776,7 +4461,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 57.00 de área total, 58.50 de área privativa, 190.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416368094",
    "tipo": "casa",
    "geo": {
@@ -4797,7 +4482,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 58.50 de área total, 58.50 de área privativa, 180.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416984186",
    "tipo": "casa",
    "geo": {
@@ -4818,7 +4503,7 @@
    "desconto": 42.68,
    "financiamento": "Sim",
    "descricao": "Casa, 64.06 de área total, 64.06 de área privativa, 201.20 de área do terreno,  3 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424517486",
    "tipo": "casa",
    "geo": {
@@ -4839,7 +4524,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 52.61 de área total, 52.61 de área privativa, 172.07 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426727887",
    "tipo": "casa",
    "geo": {
@@ -4860,7 +4545,7 @@
    "desconto": 42.68,
    "financiamento": "Sim",
    "descricao": "Casa, 54.40 de área total, 54.40 de área privativa, 164.46 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433346338",
    "tipo": "casa",
    "geo": {
@@ -4881,7 +4566,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 67.00 de área total, 67.00 de área privativa, 180.80 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410685080",
    "tipo": "casa",
    "geo": {
@@ -4902,7 +4587,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 64.06 de área total, 64.06 de área privativa, 295.70 de área do terreno,  3 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425370616",
    "tipo": "casa",
    "geo": {
@@ -4944,7 +4629,7 @@
    "desconto": 42.11,
    "financiamento": "Não",
    "descricao": "Casa, 62.00 de área total, 62.00 de área privativa, 300.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444401595480",
    "tipo": "casa",
    "geo": {
@@ -5196,7 +4881,7 @@
    "desconto": 41.91,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 200.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416097317",
    "tipo": "terreno",
    "geo": {
@@ -5259,7 +4944,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 97.51 de área total, 57.51 de área privativa, 150.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411955234",
    "tipo": "casa",
    "geo": {
@@ -5280,7 +4965,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 98.53 de área total, 56.00 de área privativa, 200.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416370927",
    "tipo": "casa",
    "geo": {
@@ -5301,7 +4986,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 62.00 de área total, 62.00 de área privativa, 190.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425982646",
    "tipo": "casa",
    "geo": {
@@ -5322,7 +5007,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 56.43 de área total, 56.43 de área privativa, 210.42 de área do terreno,  2 qto(s), a.serv, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428575022",
    "tipo": "casa",
    "geo": {
@@ -5364,7 +5049,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 55.00 de área total, 55.00 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435713982",
    "tipo": "casa",
    "geo": {
@@ -5406,7 +5091,7 @@
    "desconto": 38.77,
    "financiamento": "Sim",
    "descricao": "Casa, 80.03 de área total, 80.03 de área privativa, 300.00 de área do terreno,  3 qto(s), a.serv, WC, WC Emp, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410314251",
    "tipo": "casa",
    "geo": {
@@ -5700,7 +5385,7 @@
    "desconto": 59.14,
    "financiamento": "Não",
    "descricao": "Casa, 154.45 de área total, 154.45 de área privativa, 338.00 de área do terreno,  4 qto(s), varanda, WC, 2 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555524664786",
    "tipo": "casa",
    "geo": {
@@ -5742,7 +5427,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 83.89 de área total, 83.89 de área privativa, 300.00 de área do terreno,  2 qto(s), WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444403204306",
    "tipo": "casa",
    "geo": {
@@ -5763,7 +5448,7 @@
    "desconto": 46.57,
    "financiamento": "Sim",
    "descricao": "Casa, 98.90 de área total, 98.90 de área privativa, 174.55 de área do terreno,  3 qto(s), a.serv, WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411313356",
    "tipo": "casa",
    "geo": {
@@ -5805,13 +5490,34 @@
    "desconto": 47.9,
    "financiamento": "Não",
    "descricao": "Casa, 64.68 de área total, 64.68 de área privativa, 250.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416221409",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.769739,
     "lng": -42.566664
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444415716951",
+   "uf": "PI",
+   "cidade": "JOSE DE FREITAS",
+   "bairro": "JOSE DE FREITAS",
+   "endereco": "RUA CHICO VAQUEIRO, N. 861,",
+   "preco": 65541.18,
+   "valor_avaliacao": 123000.0,
+   "desconto": 46.72,
+   "financiamento": "Não",
+   "descricao": "Casa, 69.30 de área total, 69.30 de área privativa, 281.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415716951",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.8711435,
+    "lng": -42.5737157
    },
    "geo_pendente": false
   },
@@ -5900,6 +5606,27 @@
    "geo_pendente": false
   },
   {
+   "id": "1444417475627",
+   "uf": "PI",
+   "cidade": "JOSE DE FREITAS",
+   "bairro": "CENTRO",
+   "endereco": "RUA  ANTONIO FRANCISCO GOMES DE OLIVEIRA, N. 406,",
+   "preco": 73206.73,
+   "valor_avaliacao": 130000.0,
+   "desconto": 43.69,
+   "financiamento": "Não",
+   "descricao": "Casa, 67.66 de área total, 67.66 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444417475627",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.7329688,
+    "lng": -38.5264661
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444416292462",
    "uf": "PI",
    "cidade": "JOSE DE FREITAS",
@@ -5973,7 +5700,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 66.50 de área total, 66.50 de área privativa, 300.00 de área do terreno,  2 qto(s), a.serv, WC Emp, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433712300",
    "tipo": "casa",
    "geo": {
@@ -5994,7 +5721,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 147.95 de área total, 147.95 de área privativa, 1200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444403808589",
    "tipo": "casa",
    "geo": {
@@ -6120,7 +5847,7 @@
    "desconto": 50.13,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 51.57 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410343197",
    "tipo": "casa",
    "geo": {
@@ -6211,27 +5938,6 @@
     "fonte": "google",
     "lat": -5.4159418,
     "lng": -42.6448614
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444412596106",
-   "uf": "PI",
-   "cidade": "LAGOA DO PIAUI",
-   "bairro": "ALTO DA BOA VISTA",
-   "endereco": "RUA BOA VISTA, N. 467,",
-   "preco": 80000.0,
-   "valor_avaliacao": 80000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 53.54 de área total, 53.54 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412596106",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.9726463,
-    "lng": -43.2841586
    },
    "geo_pendente": false
   },
@@ -6425,6 +6131,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444412596106",
+   "uf": "PI",
+   "cidade": "LAGOA DO PIAUI",
+   "bairro": "ALTO DA BOA VISTA",
+   "endereco": "RUA BOA VISTA, N. 467,",
+   "preco": 98236.28,
+   "valor_avaliacao": 80000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 53.54 de área total, 53.54 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412596106",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -22.9726463,
+    "lng": -43.2841586
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "10147349",
    "uf": "PI",
    "cidade": "MONSENHOR GIL",
@@ -6435,7 +6162,7 @@
    "desconto": 71.09,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 1500.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10147349",
    "tipo": "terreno",
    "geo": {
@@ -6477,7 +6204,7 @@
    "desconto": 45.72,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 50.43 de área privativa, 141.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404585001",
    "tipo": "casa",
    "geo": {
@@ -6519,7 +6246,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 69.14 de área total, 69.14 de área privativa, 400.00 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha, Terraco, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425356222",
    "tipo": "casa",
    "geo": {
@@ -6540,7 +6267,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 85.14 de área total, 85.14 de área privativa, 187.50 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408259745",
    "tipo": "casa",
    "geo": {
@@ -6603,34 +6330,13 @@
    "desconto": 52.34,
    "financiamento": "Não",
    "descricao": "Casa, 53.14 de área total, 53.14 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711923233",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -2.9513816,
     "lng": -41.7898376
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787710665613",
-   "uf": "PI",
-   "cidade": "PARNAIBA",
-   "bairro": "DOM RUFINO",
-   "endereco": "RUA 8, N. 05, LT 05 F2",
-   "preco": 57681.58,
-   "valor_avaliacao": 115000.0,
-   "desconto": 49.85,
-   "financiamento": "Não",
-   "descricao": "Casa, 53.14 de área total, 53.14 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710665613",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.925304,
-    "lng": -41.7561267
    },
    "geo_pendente": false
   },
@@ -6687,7 +6393,7 @@
    "desconto": 47.9,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 200.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787707211755",
    "tipo": "terreno",
    "geo": {
@@ -6708,13 +6414,34 @@
    "desconto": 47.12,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 68.56 de área privativa, 68.56 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411822579",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -2.9215259,
     "lng": -41.7370166
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787710665613",
+   "uf": "PI",
+   "cidade": "PARNAIBA",
+   "bairro": "DOM RUFINO",
+   "endereco": "RUA 8, N. 05, LT 05 F2",
+   "preco": 61278.34,
+   "valor_avaliacao": 115000.0,
+   "desconto": 46.72,
+   "financiamento": "Não",
+   "descricao": "Casa, 53.14 de área total, 53.14 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710665613",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -2.925304,
+    "lng": -41.7561267
    },
    "geo_pendente": false
   },
@@ -6729,7 +6456,7 @@
    "desconto": 46.42,
    "financiamento": "Sim",
    "descricao": "Casa, 53.14 de área total, 45.53 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712750820",
    "tipo": "casa",
    "geo": {
@@ -6750,7 +6477,7 @@
    "desconto": 45.85,
    "financiamento": "Sim",
    "descricao": "Casa, 53.14 de área total, 53.14 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711438416",
    "tipo": "casa",
    "geo": {
@@ -6771,7 +6498,7 @@
    "desconto": 44.24,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 127.75 de área privativa, 360.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 2 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444406908993",
    "tipo": "casa",
    "geo": {
@@ -6792,7 +6519,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 59.81 de área privativa, 220.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555533303144",
    "tipo": "casa",
    "geo": {
@@ -6876,7 +6603,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 72.83 de área total, 72.83 de área privativa, 292.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416399283",
    "tipo": "casa",
    "geo": {
@@ -6929,69 +6656,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444409419950",
-   "uf": "PI",
-   "cidade": "PIO IX",
-   "bairro": "BOM PRINCIPIO",
-   "endereco": "RUA MARIA DARICA DO NASCIMENTO, N. 828, QD X E LT 3 E 4",
-   "preco": 116518.57,
-   "valor_avaliacao": 209000.0,
-   "desconto": 44.25,
-   "financiamento": "Sim",
-   "descricao": "Casa, 129.00 de área total, 129.00 de área privativa, 220.00 de área do terreno,  3 qto(s), varanda, a.serv, WC, 2 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444409419950",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -6.835730499999999,
-    "lng": -40.6143296
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444412964881",
-   "uf": "PI",
-   "cidade": "PIO IX",
-   "bairro": "PIO IX",
-   "endereco": "RUA PROJETADA, N. 124, QD E LT 44",
-   "preco": 96310.62,
-   "valor_avaliacao": 162523.62,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Casa, 125.99 de área total, 125.99 de área privativa, 450.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412964881",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.4901248,
-    "lng": -54.2208215
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444405624132",
-   "uf": "PI",
-   "cidade": "PIRACURUCA",
-   "bairro": "NOVA PIRACURUCA",
-   "endereco": "RUA XXXI, N. 132, QD 39 LT 05",
-   "preco": 13454.64,
-   "valor_avaliacao": 80926.0,
-   "desconto": 83.38,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 69.80 de área privativa, 250.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405624132",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.9312512,
-    "lng": -41.7088546
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444405632801",
    "uf": "PI",
    "cidade": "PIRACURUCA",
@@ -7002,55 +6666,13 @@
    "desconto": 61.21,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 70.00 de área privativa, 260.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405632801",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -3.9312512,
     "lng": -41.7088546
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444408619652",
-   "uf": "PI",
-   "cidade": "PIRACURUCA",
-   "bairro": "BAIXA DA EMA",
-   "endereco": "RUA VEREADOR FRANCISCO MACHADO DE SOUSA, N. 1419",
-   "preco": 38080.85,
-   "valor_avaliacao": 78530.0,
-   "desconto": 51.51,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 77.00 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408619652",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.9184797,
-    "lng": -41.706235
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444417927666",
-   "uf": "PI",
-   "cidade": "PIRACURUCA",
-   "bairro": "BAIXA DA EMA",
-   "endereco": "RUA JOSÉ VILARINHO DE SOUSA, N. 2004,",
-   "preco": 77009.44,
-   "valor_avaliacao": 149000.0,
-   "desconto": 48.32,
-   "financiamento": "Sim",
-   "descricao": "Casa, 68.40 de área total, 68.40 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417927666",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.9291609,
-    "lng": -41.7208707
    },
    "geo_pendente": false
   },
@@ -7065,7 +6687,7 @@
    "desconto": 47.87,
    "financiamento": "Não",
    "descricao": "Casa, 70.00 de área total, 56.00 de área privativa, 280.62 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414360142",
    "tipo": "casa",
    "geo": {
@@ -7128,7 +6750,7 @@
    "desconto": 42.86,
    "financiamento": "Não",
    "descricao": "Casa, 69.00 de área total, 69.00 de área privativa, 141.08 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409931706",
    "tipo": "casa",
    "geo": {
@@ -7254,7 +6876,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 70.00 de área total, 70.00 de área privativa, 209.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414562390",
    "tipo": "casa",
    "geo": {
@@ -7291,7 +6913,7 @@
    "cidade": "SAO MIGUEL DA BAIXA GRANDE",
    "bairro": "CENTRO",
    "endereco": "RUA VEREADOR FRANCISCO MENDES DA SILVA, N. 73,",
-   "preco": 170000.0,
+   "preco": 187622.05,
    "valor_avaliacao": 80000.0,
    "desconto": 0.0,
    "financiamento": "Não",
@@ -7317,7 +6939,7 @@
    "desconto": 59.14,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 91.43 de área privativa, 125.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406435856",
    "tipo": "casa",
    "geo": {
@@ -7338,7 +6960,7 @@
    "desconto": 37.06,
    "financiamento": "Sim",
    "descricao": "Casa, 80.00 de área total, 80.00 de área privativa, 243.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418813224",
    "tipo": "casa",
    "geo": {
@@ -7359,34 +6981,13 @@
    "desconto": 76.58,
    "financiamento": "Não",
    "descricao": "Apartamento, 0.00 de área total, 45.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555537713860",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -4.993839299999999,
     "lng": -42.8395658
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787713416231",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "VERDECAP",
-   "endereco": "RUA FLOR DO TEMPO, N. 8505, Apto 301, BL 26",
-   "preco": 100351.7,
-   "valor_avaliacao": 221375.39,
-   "desconto": 54.67,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 74.81 de área total, 45.45 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713416231",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.105403799999999,
-    "lng": -42.718168
    },
    "geo_pendente": false
   },
@@ -7401,7 +7002,7 @@
    "desconto": 51.69,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 257.10 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444422986268",
    "tipo": "terreno",
    "geo": {
@@ -7464,55 +7065,13 @@
    "desconto": 49.46,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 60.20 de área privativa, 250.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410556719",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.137866,
     "lng": -42.7803203
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787707300383",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "VERDE LAR",
-   "endereco": "RUA FRANCISCO JOSE BARRETO, N. 8081, Apto 303, BL 07 PAV 03 VG 60",
-   "preco": 71719.21,
-   "valor_avaliacao": 140000.0,
-   "desconto": 48.78,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 57.59 de área total, 50.16 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787707300383",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0373472,
-    "lng": -42.7344873
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787716745406",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "VERDECAP",
-   "endereco": "RUA FLOR DO TEMPO, N. 8505, Apto 202, BL 04 PAV 02",
-   "preco": 114244.26,
-   "valor_avaliacao": 222372.63,
-   "desconto": 48.63,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 71.56 de área total, 47.06 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716745406",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.105403799999999,
-    "lng": -42.718168
    },
    "geo_pendente": false
   },
@@ -7548,7 +7107,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Apartamento, 50.20 de área total, 47.16 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555519403099",
    "tipo": "apartamento",
    "geo": {
@@ -7685,23 +7244,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8444414669984",
+   "id": "8787707300383",
    "uf": "PI",
    "cidade": "TERESINA",
-   "bairro": "PARQUE SUL",
-   "endereco": "RUA 15, N. 3648, LT 15 QD 02",
-   "preco": 82678.08,
-   "valor_avaliacao": 152668.42,
-   "desconto": 45.85,
-   "financiamento": "Sim",
-   "descricao": "Casa, 60.19 de área total, 60.19 de área privativa, 300.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "bairro": "VERDE LAR",
+   "endereco": "RUA FRANCISCO JOSE BARRETO, N. 8081, Apto 303, BL 07 PAV 03 VG 60",
+   "preco": 76269.1,
+   "valor_avaliacao": 140000.0,
+   "desconto": 45.53,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 57.59 de área total, 50.16 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414669984",
-   "tipo": "casa",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787707300383",
+   "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -5.1425727,
-    "lng": -42.77156189999999
+    "lat": -5.0373472,
+    "lng": -42.7344873
    },
    "geo_pendente": false
   },
@@ -7716,7 +7275,7 @@
    "desconto": 45.19,
    "financiamento": "Sim",
    "descricao": "Apartamento, 46.63 de área total, 46.63 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555526561877",
    "tipo": "apartamento",
    "geo": {
@@ -7737,7 +7296,7 @@
    "desconto": 45.19,
    "financiamento": "Sim",
    "descricao": "Casa, 216.80 de área total, 65.88 de área privativa, 139.01 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555527608745",
    "tipo": "casa",
    "geo": {
@@ -7758,7 +7317,7 @@
    "desconto": 45.19,
    "financiamento": "Sim",
    "descricao": "Casa, 53.20 de área total, 53.20 de área privativa, 200.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423734262",
    "tipo": "casa",
    "geo": {
@@ -7779,7 +7338,7 @@
    "desconto": 44.54,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 240.00 de área privativa, 390.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10200850",
    "tipo": "casa",
    "geo": {
@@ -7842,13 +7401,76 @@
    "desconto": 43.71,
    "financiamento": "Sim",
    "descricao": "Casa, 50.13 de área total, 50.13 de área privativa, 176.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787706830311",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.1624377,
     "lng": -42.7772664
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787713267333",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "VERDECAP",
+   "endereco": "RUA FLOR DO TEMPO, N. 8505, Apto 204, BL 15",
+   "preco": 124691.02,
+   "valor_avaliacao": 221375.39,
+   "desconto": 43.68,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 45.45 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713267333",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.105403799999999,
+    "lng": -42.718168
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787713416231",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "VERDECAP",
+   "endereco": "RUA FLOR DO TEMPO, N. 8505, Apto 301, BL 26",
+   "preco": 124691.02,
+   "valor_avaliacao": 221375.39,
+   "desconto": 43.68,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 74.81 de área total, 45.45 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713416231",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.105403799999999,
+    "lng": -42.718168
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787716745406",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "VERDECAP",
+   "endereco": "RUA FLOR DO TEMPO, N. 8505, Apto 202, BL 04 PAV 02",
+   "preco": 125252.72,
+   "valor_avaliacao": 222372.63,
+   "desconto": 43.68,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 71.56 de área total, 47.06 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716745406",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.105403799999999,
+    "lng": -42.718168
    },
    "geo_pendente": false
   },
@@ -7863,34 +7485,13 @@
    "desconto": 43.54,
    "financiamento": "Sim",
    "descricao": "Casa, 60.70 de área total, 60.70 de área privativa, 200.00 de área do terreno,  3 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410814521",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.1056627,
     "lng": -42.7323526
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787706694205",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "SANTA MARIA",
-   "endereco": "AVENIDA POTY VELHO, N. 5206, Apto 303, LT IA, BL 02, VAGA DE GARAGEM SORTIDA",
-   "preco": 73987.66,
-   "valor_avaliacao": 131000.0,
-   "desconto": 43.53,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 56.47 de área total, 48.68 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787706694205",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.9873352,
-    "lng": -42.83941610000001
    },
    "geo_pendente": false
   },
@@ -7916,6 +7517,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444410112136",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "ESPLANADA",
+   "endereco": "RUA LIZETE SALES RIBEIRO, N. 15, LT 15 QD Q11",
+   "preco": 85374.57,
+   "valor_avaliacao": 150000.0,
+   "desconto": 43.09,
+   "financiamento": "Não",
+   "descricao": "Casa, 60.70 de área total, 60.70 de área privativa, 300.00 de área do terreno,  3 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410112136",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.190374,
+    "lng": -42.74424399999999
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8555537332157",
    "uf": "PI",
    "cidade": "TERESINA",
@@ -7933,27 +7555,6 @@
     "fonte": "google",
     "lat": -5.1618165,
     "lng": -42.7732867
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555533981053",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "SANTA MARIA",
-   "endereco": "RUA PROJETADA - 03, N. 4671, Apto 103, BL F",
-   "preco": 62856.87,
-   "valor_avaliacao": 110000.0,
-   "desconto": 42.86,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 46.49 de área total, 45.00 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555533981053",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0217034,
-    "lng": -42.7871738
    },
    "geo_pendente": false
   },
@@ -8031,7 +7632,7 @@
    "desconto": 42.59,
    "financiamento": "Sim",
    "descricao": "Apartamento, 74.81 de área total, 45.45 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712911484",
    "tipo": "apartamento",
    "geo": {
@@ -8052,7 +7653,7 @@
    "desconto": 42.59,
    "financiamento": "Sim",
    "descricao": "Apartamento, 74.81 de área total, 57.70 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714031155",
    "tipo": "apartamento",
    "geo": {
@@ -8073,7 +7674,7 @@
    "desconto": 42.23,
    "financiamento": "Sim",
    "descricao": "Casa, 69.82 de área total, 69.82 de área privativa, 250.00 de área do terreno,  2 qto(s), a.serv, WC, WC Emp, 2 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444420638084",
    "tipo": "casa",
    "geo": {
@@ -8262,7 +7863,7 @@
    "desconto": 42.0,
    "financiamento": "Sim",
    "descricao": "Casa, 152.51 de área total, 152.51 de área privativa, 366.60 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419761643",
    "tipo": "casa",
    "geo": {
@@ -8283,7 +7884,7 @@
    "desconto": 41.84,
    "financiamento": "Sim",
    "descricao": "Casa, 60.86 de área total, 60.86 de área privativa, 73.48 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711735437",
    "tipo": "casa",
    "geo": {
@@ -8336,27 +7937,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787719301274",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "BOM PRINCIPIO",
-   "endereco": "RUA SEM DENOMINACAO, N. 8000, Apto 306, QD 01 BL D ANDAR 3",
-   "preco": 81964.82,
-   "valor_avaliacao": 140000.0,
-   "desconto": 41.46,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 53.90 de área total, 48.25 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719301274",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.1414085,
-    "lng": -42.7758394
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8555532490161",
    "uf": "PI",
    "cidade": "TERESINA",
@@ -8367,7 +7947,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Apartamento, 50.62 de área total, 46.19 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555532490161",
    "tipo": "apartamento",
    "geo": {
@@ -8388,7 +7968,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 61.75 de área total, 61.75 de área privativa, 331.61 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406770396",
    "tipo": "casa",
    "geo": {
@@ -8409,7 +7989,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 60.04 de área total, 60.04 de área privativa, 210.42 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425965393",
    "tipo": "casa",
    "geo": {
@@ -8451,7 +8031,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Apartamento, 45.97 de área total, 45.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555533319849",
    "tipo": "apartamento",
    "geo": {
@@ -8472,7 +8052,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Apartamento, 45.00 de área total, 45.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555535532833",
    "tipo": "apartamento",
    "geo": {
@@ -8556,7 +8136,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Apartamento, 48.69 de área total, 48.69 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705945441",
    "tipo": "apartamento",
    "geo": {
@@ -8619,7 +8199,7 @@
    "desconto": 41.33,
    "financiamento": "Sim",
    "descricao": "Casa, 213.33 de área total, 65.88 de área privativa, 215.88 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555527661346",
    "tipo": "casa",
    "geo": {
@@ -8640,7 +8220,7 @@
    "desconto": 41.07,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 102.79 de área privativa, 146.96 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712047380",
    "tipo": "casa",
    "geo": {
@@ -8661,7 +8241,7 @@
    "desconto": 41.07,
    "financiamento": "Sim",
    "descricao": "Casa, 103.88 de área total, 60.86 de área privativa, 74.24 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715449099",
    "tipo": "casa",
    "geo": {
@@ -8682,7 +8262,7 @@
    "desconto": 41.07,
    "financiamento": "Sim",
    "descricao": "Casa, 60.04 de área total, 60.04 de área privativa, 135.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714694871",
    "tipo": "casa",
    "geo": {
@@ -8703,7 +8283,7 @@
    "desconto": 41.07,
    "financiamento": "Sim",
    "descricao": "Apartamento, 54.63 de área total, 54.63 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787701004359",
    "tipo": "apartamento",
    "geo": {
@@ -8724,7 +8304,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 67.02 de área total, 67.02 de área privativa, 116.30 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444403979456",
    "tipo": "casa",
    "geo": {
@@ -8745,7 +8325,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 53.00 de área total, 53.00 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430123060",
    "tipo": "casa",
    "geo": {
@@ -8777,27 +8357,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787713579912",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "VERDECAP",
-   "endereco": "RUA FLOR DO TEMPO, N. 8505, Apto 03, BL18 PAV01",
-   "preco": 106667.03,
-   "valor_avaliacao": 180000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 62.56 de área total, 45.45 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713579912",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.105403799999999,
-    "lng": -42.718168
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787713832219",
    "uf": "PI",
    "cidade": "TERESINA",
@@ -8808,29 +8367,8 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 74.81 de área total, 45.45 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713832219",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.105403799999999,
-    "lng": -42.718168
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787716355284",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "VERDECAP",
-   "endereco": "RUA FLOR DO TEMPO, N. 8505, Apto 101, PV 1 2 BL 28",
-   "preco": 102815.16,
-   "valor_avaliacao": 173500.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 115.40 de área total, 45.45 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716355284",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -8850,7 +8388,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 51.90 de área privativa, 216.47 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427731365",
    "tipo": "casa",
    "geo": {
@@ -8871,7 +8409,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 56.82 de área total, 46.74 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555533767655",
    "tipo": "apartamento",
    "geo": {
@@ -8892,7 +8430,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 53.74 de área total, 45.00 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555533320685",
    "tipo": "apartamento",
    "geo": {
@@ -8934,7 +8472,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 113.73 de área total, 113.19 de área privativa, 84.08 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708425953",
    "tipo": "casa",
    "geo": {
@@ -8955,7 +8493,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 60.86 de área total, 60.86 de área privativa, 84.08 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709081000",
    "tipo": "casa",
    "geo": {
@@ -8976,7 +8514,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 52.74 de área total, 46.37 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715130718",
    "tipo": "apartamento",
    "geo": {
@@ -8997,7 +8535,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 53.21 de área total, 46.02 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717288580",
    "tipo": "apartamento",
    "geo": {
@@ -9060,7 +8598,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 77.01 de área total, 47.06 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714549863",
    "tipo": "apartamento",
    "geo": {
@@ -9081,7 +8619,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 62.56 de área total, 57.70 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715747642",
    "tipo": "apartamento",
    "geo": {
@@ -9144,7 +8682,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 178.29 de área total, 60.04 de área privativa, 150.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715445212",
    "tipo": "casa",
    "geo": {
@@ -9165,7 +8703,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 61.91 de área total, 61.91 de área privativa, 250.94 de área do terreno,  3 qto(s), varanda, WC, 2 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407618504",
    "tipo": "casa",
    "geo": {
@@ -9228,7 +8766,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 56.48 de área total, 48.69 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705723910",
    "tipo": "apartamento",
    "geo": {
@@ -9281,27 +8819,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444406984495",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "SANTO ANTONIO",
-   "endereco": "RUA JOAO RENOR DE CARVALHO, N. 6418, LT 14 QD CD",
-   "preco": 94623.28,
-   "valor_avaliacao": 155000.0,
-   "desconto": 38.96,
-   "financiamento": "Sim",
-   "descricao": "Casa, 0.00 de área total, 87.35 de área privativa, 253.00 de área do terreno.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444406984495",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.137792699999999,
-    "lng": -42.7509183
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444410332748",
    "uf": "PI",
    "cidade": "TERESINA",
@@ -9312,34 +8829,13 @@
    "desconto": 38.96,
    "financiamento": "Sim",
    "descricao": "Casa, 65.10 de área total, 65.10 de área privativa, 300.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410332748",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.2077486,
     "lng": -42.7591946
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555530908924",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "NOVO HORIZONTE",
-   "endereco": "RUA ADAO MEDEIROS SOARES, N. 405, Apto 106, BL 02",
-   "preco": 155572.73,
-   "valor_avaliacao": 254077.39,
-   "desconto": 38.77,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 61.62 de área privativa, 0.00 de área do terreno,  3 qto(s), varanda, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555530908924",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.1124436,
-    "lng": -42.7476192
    },
    "geo_pendente": false
   },
@@ -9354,55 +8850,13 @@
    "desconto": 38.64,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 86.40 de área privativa, 330.00 de área do terreno,  3 qto(s), varanda, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444401088050",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.1968794,
     "lng": -42.7376055
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444415696618",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "SANTO ANTONIO",
-   "endereco": "RUA 14, N. SN, LOTE 19, CASA RESIDENCIAL TIPO 1",
-   "preco": 96346.29,
-   "valor_avaliacao": 156000.0,
-   "desconto": 38.24,
-   "financiamento": "Sim",
-   "descricao": "Casa, 60.00 de área total, 60.00 de área privativa, 250.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444415696618",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.1754947,
-    "lng": -42.7605541
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1555533496181",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "MORROS",
-   "endereco": "RUA DOMINGOS DE PADUA REGO, N. 3700, CS 08 TIPO 02",
-   "preco": 342875.09,
-   "valor_avaliacao": 538000.0,
-   "desconto": 36.27,
-   "financiamento": "Sim",
-   "descricao": "Casa, 155.98 de área total, 155.98 de área privativa, 196.72 de área do terreno,  4 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555533496181",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.027142599999999,
-    "lng": -42.7660135
    },
    "geo_pendente": false
   },
@@ -9445,6 +8899,27 @@
     "fonte": "google",
     "lat": -5.0468091,
     "lng": -42.7443862
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444425803768",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "BELA VISTA",
+   "endereco": "RUA FRANCISCO HERBERT DE SAMPAIO, N. 29, QUADRA 27",
+   "preco": 111476.84,
+   "valor_avaliacao": 150000.0,
+   "desconto": 25.69,
+   "financiamento": "Não",
+   "descricao": "Casa, 69.27 de área total, 69.27 de área privativa, 250.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425803768",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.1398379,
+    "lng": -42.7777166
    },
    "geo_pendente": false
   },
@@ -9781,27 +9256,6 @@
     "fonte": "google",
     "lat": -5.1048555,
     "lng": -42.7328507
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444425803768",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "BELA VISTA",
-   "endereco": "RUA FRANCISCO HERBERT DE SAMPAIO, N. 29, QUADRA 27",
-   "preco": 159557.7,
-   "valor_avaliacao": 150000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 69.27 de área total, 69.27 de área privativa, 250.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425803768",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.1398379,
-    "lng": -42.7777166
    },
    "geo_pendente": false
   },
@@ -10236,7 +9690,7 @@
    "desconto": 51.66,
    "financiamento": "Não",
    "descricao": "Casa, 62.45 de área total, 62.45 de área privativa, 180.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425523730",
    "tipo": "casa",
    "geo": {

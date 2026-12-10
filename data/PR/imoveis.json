@@ -1,9 +1,9 @@
 {
  "uf": "PR",
- "data_geracao_caixa": "08/12/2026",
- "coletado_em": "09/12/2026 03:17",
+ "data_geracao_caixa": "09/12/2026",
+ "coletado_em": "10/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_PR.csv",
- "total": 439,
+ "total": 406,
  "colunas": [
   "id",
   "uf",
@@ -30,13 +30,34 @@
    "desconto": 52.15,
    "financiamento": "Não",
    "descricao": "Gleba, 0.00 de área total, 0.00 de área privativa, 72600.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10139954",
    "tipo": "gleba",
    "geo": {
     "fonte": "google",
     "lat": -25.2662484,
     "lng": -49.303174
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555533680274",
+   "uf": "PR",
+   "cidade": "ALMIRANTE TAMANDARE",
+   "bairro": "TANGUA",
+   "endereco": "RUA RUI BARBOSA, N. 11, Apto 721, BL 07 VAGA 66",
+   "preco": 126000.0,
+   "valor_avaliacao": 210000.0,
+   "desconto": 40.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 51.02 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555533680274",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -25.3776557,
+    "lng": -49.3017311
    },
    "geo_pendente": false
   },
@@ -121,27 +142,6 @@
     "fonte": "google",
     "lat": -25.3186654,
     "lng": -49.297705
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555533680274",
-   "uf": "PR",
-   "cidade": "ALMIRANTE TAMANDARE",
-   "bairro": "TANGUA",
-   "endereco": "RUA RUI BARBOSA, N. 11, Apto 721, BL 07 VAGA 66",
-   "preco": 210000.0,
-   "valor_avaliacao": 210000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 51.02 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555533680274",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.3776557,
-    "lng": -49.3017311
    },
    "geo_pendente": false
   },
@@ -429,7 +429,7 @@
    "desconto": 45.19,
    "financiamento": "Não",
    "descricao": "Casa, 51.28 de área total, 51.28 de área privativa, 315.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444420180185",
    "tipo": "casa",
    "geo": {
@@ -471,7 +471,7 @@
    "desconto": 51.26,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 449.32 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444406719252",
    "tipo": "terreno",
    "geo": {
@@ -524,6 +524,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444420600893",
+   "uf": "PR",
+   "cidade": "APUCARANA",
+   "bairro": "NUCLEO HABITACIONAL MATHIAS HOFFMAN",
+   "endereco": "RUA RAUL MILANO, N. 70, QD 05",
+   "preco": 127359.05,
+   "valor_avaliacao": 173000.0,
+   "desconto": 26.39,
+   "financiamento": "Não",
+   "descricao": "Casa, 59.95 de área total, 59.95 de área privativa, 157.18 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444420600893",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.5354533,
+    "lng": -51.4367514
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787703301580",
    "uf": "PR",
    "cidade": "APUCARANA",
@@ -541,48 +562,6 @@
     "fonte": "google",
     "lat": -23.5619597,
     "lng": -51.4957966
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444420600893",
-   "uf": "PR",
-   "cidade": "APUCARANA",
-   "bairro": "NUCLEO HABITACIONAL MATHIAS HOFFMAN",
-   "endereco": "RUA RAUL MILANO, N. 70, QD 05",
-   "preco": 173000.0,
-   "valor_avaliacao": 173000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 59.95 de área total, 59.95 de área privativa, 157.18 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444420600893",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.5354533,
-    "lng": -51.4367514
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555514039780",
-   "uf": "PR",
-   "cidade": "ARAPONGAS",
-   "bairro": "CONJUNTO AGUIAS",
-   "endereco": "RUA ARIRAMBA DA MATA, N. 48, QD 04",
-   "preco": 115000.0,
-   "valor_avaliacao": 115000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 139.49 de área total, 139.49 de área privativa, 240.00 de área do terreno, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555514039780",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.3782258,
-    "lng": -51.4149238
    },
    "geo_pendente": false
   },
@@ -650,27 +629,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444407226401",
-   "uf": "PR",
-   "cidade": "ARAUCARIA",
-   "bairro": "CAMPINA DA BARRA",
-   "endereco": "RUA DOS GERANIOS, N. 1783, CASA 3",
-   "preco": 99013.15,
-   "valor_avaliacao": 220000.0,
-   "desconto": 55.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 53.43 de área privativa, 112.48 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407226401",
-   "tipo": "casa",
-   "geo": {
-    "lat": -25.6254584,
-    "lng": -49.3689349,
-    "fonte": "google"
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8555527547843",
    "uf": "PR",
    "cidade": "ARAUCARIA",
@@ -734,27 +692,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555524044050",
-   "uf": "PR",
-   "cidade": "ARAUCARIA",
-   "bairro": "COSTEIRA",
-   "endereco": "RUA MINAS GERAIS, N. 985, Apto 204, BLOCO 11 4º PAVIVEMNTO VAGA 318",
-   "preco": 153076.13,
-   "valor_avaliacao": 250000.0,
-   "desconto": 38.77,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 53.13 de área total, 47.43 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555524044050",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.6023617,
-    "lng": -49.3685584
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787703546892",
    "uf": "PR",
    "cidade": "ARAUCARIA",
@@ -814,6 +751,27 @@
     "fonte": "google",
     "lat": -25.6183204,
     "lng": -49.3755294
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555532380269",
+   "uf": "PR",
+   "cidade": "ARAUCARIA",
+   "bairro": "COSTEIRA",
+   "endereco": "RUA JOSE GONDEK, N. 133, Apto 48, BL A VAGA 03",
+   "preco": 225362.42,
+   "valor_avaliacao": 257000.0,
+   "desconto": 12.32,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 52.52 de área total, 46.43 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555532380269",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -25.5965911,
+    "lng": -49.3790212
    },
    "geo_pendente": false
   },
@@ -961,27 +919,6 @@
     "fonte": "google",
     "lat": -25.6023617,
     "lng": -49.3685584
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555532380269",
-   "uf": "PR",
-   "cidade": "ARAUCARIA",
-   "bairro": "COSTEIRA",
-   "endereco": "RUA JOSE GONDEK, N. 133, Apto 48, BL A VAGA 03",
-   "preco": 257000.0,
-   "valor_avaliacao": 257000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 52.52 de área total, 46.43 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555532380269",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.5965911,
-    "lng": -49.3790212
    },
    "geo_pendente": false
   },
@@ -1479,7 +1416,7 @@
    "desconto": 36.27,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 179.70 de área privativa, 300.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10289417",
    "tipo": "casa",
    "geo": {
@@ -1507,48 +1444,6 @@
     "fonte": "google",
     "lat": -23.1087262,
     "lng": -50.3675124
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555515217517",
-   "uf": "PR",
-   "cidade": "CAFEARA",
-   "bairro": "CENTRO",
-   "endereco": "RUA SILVIO PICININI, N. SN, LT 3 QD A",
-   "preco": 105175.72,
-   "valor_avaliacao": 265000.0,
-   "desconto": 60.32,
-   "financiamento": "Não",
-   "descricao": "Casa, 167.85 de área total, 117.85 de área privativa, 220.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555515217517",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.7880189,
-    "lng": -51.7105082
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787702771370",
-   "uf": "PR",
-   "cidade": "CAMBE",
-   "bairro": "GLEBA RIBEIRAO CAFES",
-   "endereco": "RUA OCEANO PACIFICO, N. 965, Apto 101, BL A VG 152",
-   "preco": 87822.52,
-   "valor_avaliacao": 156000.0,
-   "desconto": 43.71,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 50.33 de área total, 44.95 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787702771370",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.310764,
-    "lng": -51.2376711
    },
    "geo_pendente": false
   },
@@ -1763,27 +1658,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1787701168213",
-   "uf": "PR",
-   "cidade": "CAMPO LARGO",
-   "bairro": "JARDIM ITAQUI",
-   "endereco": "RUA MARIA JOAQUINA VAZ, N. 721, Apto 302, BL 26",
-   "preco": 127563.91,
-   "valor_avaliacao": 241000.0,
-   "desconto": 47.07,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 46.27 de área total, 40.31 de área privativa, 137040.97 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701168213",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4770264,
-    "lng": -49.5791638
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787702208306",
    "uf": "PR",
    "cidade": "CAMPO LARGO",
@@ -1794,7 +1668,7 @@
    "desconto": 44.37,
    "financiamento": "Não",
    "descricao": "Apartamento, 45.91 de área total, 40.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787702208306",
    "tipo": "apartamento",
    "geo": {
@@ -1836,7 +1710,7 @@
    "desconto": 44.1,
    "financiamento": "Sim",
    "descricao": "Apartamento, 45.82 de área total, 40.00 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705691571",
    "tipo": "apartamento",
    "geo": {
@@ -1878,7 +1752,7 @@
    "desconto": 42.65,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 547.75 de área privativa, 1468.00 de área do terreno,  5 qto(s), varanda, a.serv, WC, WC Emp, 2 sala(s), 1 lavabo(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10284141",
    "tipo": "casa",
    "geo": {
@@ -1931,27 +1805,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787714096222",
-   "uf": "PR",
-   "cidade": "CAMPO LARGO",
-   "bairro": "BOTIATUVA",
-   "endereco": "RUA MANOEL LOPES VIEIRA, N. 143, Apto 307, BL  11 VG 249",
-   "preco": 103704.06,
-   "valor_avaliacao": 175000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 46.12 de área total, 40.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714096222",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4825812,
-    "lng": -49.541076
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787714159712",
    "uf": "PR",
    "cidade": "CAMPO LARGO",
@@ -1962,7 +1815,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 46.48 de área total, 40.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714159712",
    "tipo": "apartamento",
    "geo": {
@@ -1983,71 +1836,8 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 46.12 de área total, 40.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714169181",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4825812,
-    "lng": -49.541076
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714424378",
-   "uf": "PR",
-   "cidade": "CAMPO LARGO",
-   "bairro": "BOTIATUVA",
-   "endereco": "RUA MANOEL LOPES VIEIRA, N. 143, Apto 203, BL 2 - VAGA 356",
-   "preco": 103704.06,
-   "valor_avaliacao": 175000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 46.12 de área total, 40.00 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714424378",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4825812,
-    "lng": -49.541076
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714553186",
-   "uf": "PR",
-   "cidade": "CAMPO LARGO",
-   "bairro": "BOTIATUVA",
-   "endereco": "RUA MANOEL LOPES VIEIRA, N. SN, Apto 401, TP G 3º  ANDAR BL 05 VG 268",
-   "preco": 100741.08,
-   "valor_avaliacao": 170000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 46.48 de área total, 52.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714553186",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4782106,
-    "lng": -49.5425616
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787720290876",
-   "uf": "PR",
-   "cidade": "CAMPO LARGO",
-   "bairro": "BOTIATUVA",
-   "endereco": "RUA MANOEL LOPES VIEIRA, N. 143, Apto 106, BL 08 VG 122",
-   "preco": 108444.81,
-   "valor_avaliacao": 183000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 66.14 de área total, 40.00 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787720290876",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -2141,6 +1931,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787706366283",
+   "uf": "PR",
+   "cidade": "CAMPO LARGO",
+   "bairro": "CAMPO DO MEIO",
+   "endereco": "RUA MARIA JOAQUINA VAZ, N. SN, Apto 206, TP 01 2º PAV BL 31 VG 774",
+   "preco": 102518.87,
+   "valor_avaliacao": 173000.0,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 45.90 de área total, 51.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787706366283",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -25.4755869,
+    "lng": -49.5767014
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787702354132",
    "uf": "PR",
    "cidade": "CAMPO LARGO",
@@ -2151,7 +1962,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 45.91 de área total, 40.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787702354132",
    "tipo": "apartamento",
    "geo": {
@@ -2183,27 +1994,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787703259761",
-   "uf": "PR",
-   "cidade": "CAMPO LARGO",
-   "bairro": "JARDIM ITAQUI",
-   "endereco": "RUA MARIA JOAQUINA VAZ, N. 721, Apto 202, BLOCO 01,  2° PAVIMENTO,",
-   "preco": 111212.08,
-   "valor_avaliacao": 184000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 45.92 de área total, 40.00 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703259761",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4770264,
-    "lng": -49.5791638
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787703728761",
    "uf": "PR",
    "cidade": "CAMPO LARGO",
@@ -2221,111 +2011,6 @@
     "fonte": "google",
     "lat": -25.4770264,
     "lng": -49.5791638
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787715790661",
-   "uf": "PR",
-   "cidade": "CAMPO LARGO",
-   "bairro": "OURO VERDE",
-   "endereco": "RUA CAETANO MUNHOZ DA ROCHA, N. 1080, Apto 405, BLOCO 23, VAGA 739",
-   "preco": 125718.01,
-   "valor_avaliacao": 208000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 40.31 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715790661",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4398549,
-    "lng": -49.5313413
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787716261387",
-   "uf": "PR",
-   "cidade": "CAMPO LARGO",
-   "bairro": "OURO VERDE",
-   "endereco": "RUA CAETANO MUNHOZ DA ROCHA, N. 1080, Apto 405, 4º PAVIMENTO BLOCO 05 VAGA 175",
-   "preco": 120882.7,
-   "valor_avaliacao": 200000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 40.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716261387",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4398549,
-    "lng": -49.5313413
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787716320006",
-   "uf": "PR",
-   "cidade": "CAMPO LARGO",
-   "bairro": "OURO VERDE",
-   "endereco": "RUA CAETANO MUNHOZ DA ROCHA, N. 1080, Apto 403, BLOCO 10",
-   "preco": 132970.97,
-   "valor_avaliacao": 220000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 45.67 de área total, 40.00 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716320006",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4398549,
-    "lng": -49.5313413
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787716326640",
-   "uf": "PR",
-   "cidade": "CAMPO LARGO",
-   "bairro": "OURO VERDE",
-   "endereco": "RUA CAETANO MUNHOZ DA ROCHA, N. 1080, Apto 205, 2º PAVIMENTO BLOCO 13 VAGA 286",
-   "preco": 125718.01,
-   "valor_avaliacao": 208000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 46.01 de área total, 40.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716326640",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4398549,
-    "lng": -49.5313413
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787719047270",
-   "uf": "PR",
-   "cidade": "CAMPO LARGO",
-   "bairro": "OURO VERDE",
-   "endereco": "RUA CAETANO MUNHOZ DA ROCHA, N. 1080, Apto 406, BLOCO 22, VAGA 804",
-   "preco": 132970.97,
-   "valor_avaliacao": 220000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 45.66 de área total, 40.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719047270",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4398549,
-    "lng": -49.5313413
    },
    "geo_pendente": false
   },
@@ -2361,7 +2046,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 0.00 de área total, 40.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714176617",
    "tipo": "apartamento",
    "geo": {
@@ -2382,7 +2067,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 0.00 de área total, 40.31 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714200887",
    "tipo": "apartamento",
    "geo": {
@@ -2403,7 +2088,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 0.00 de área total, 40.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714595962",
    "tipo": "apartamento",
    "geo": {
@@ -2424,7 +2109,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 0.00 de área total, 40.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714703951",
    "tipo": "apartamento",
    "geo": {
@@ -2466,7 +2151,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 58.68 de área total, 40.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717029607",
    "tipo": "apartamento",
    "geo": {
@@ -2645,48 +2330,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787718488990",
-   "uf": "PR",
-   "cidade": "CAMPO LARGO",
-   "bairro": "SALGADINHO",
-   "endereco": "RUA CAETANO MUNHOZ DA ROCHA, N. 1080, Apto 407, 4º PAVIMENTO BLOCO 03  VAGA 112",
-   "preco": 132970.97,
-   "valor_avaliacao": 220000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 45.67 de área total, 40.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718488990",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4398549,
-    "lng": -49.5313413
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787715985985",
-   "uf": "PR",
-   "cidade": "CAMPO LARGO",
-   "bairro": "OURO VERDE",
-   "endereco": "RUA CAETANO MUNHOZ DA ROCHA, N. 1080, Apto 304, TIPO 15 PV 03 BL 15 VG 412",
-   "preco": 145103.22,
-   "valor_avaliacao": 236978.86,
-   "desconto": 38.77,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 46.02 de área total, 40.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715985985",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4463652,
-    "lng": -49.5295697
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787716933091",
    "uf": "PR",
    "cidade": "CAMPO LARGO",
@@ -2697,7 +2340,7 @@
    "desconto": 38.77,
    "financiamento": "Sim",
    "descricao": "Apartamento, 45.67 de área total, 40.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716933091",
    "tipo": "apartamento",
    "geo": {
@@ -2718,7 +2361,7 @@
    "desconto": 38.24,
    "financiamento": "Sim",
    "descricao": "Apartamento, 50.07 de área total, 43.61 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787700125928",
    "tipo": "apartamento",
    "geo": {
@@ -2739,13 +2382,55 @@
    "desconto": 38.24,
    "financiamento": "Sim",
    "descricao": "Apartamento, 46.17 de área total, 40.31 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787700268214",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -25.4623449,
     "lng": -49.5592064
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787705113080",
+   "uf": "PR",
+   "cidade": "CAMPO LARGO",
+   "bairro": "BOM JESUS",
+   "endereco": "R DOS EXPEDICIONARIOS, N. 1145, 1225, APTO 1225 - BLOCO 12 - VG 155 de",
+   "preco": 124502.93,
+   "valor_avaliacao": 180000.0,
+   "desconto": 30.84,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 40.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705113080",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -25.4623449,
+    "lng": -49.5592064
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787715761530",
+   "uf": "PR",
+   "cidade": "CAMPO LARGO",
+   "bairro": "OURO VERDE",
+   "endereco": "RUA CAETANO MUNHOZ DA ROCHA, N. 1080, Apto 201, TP 15 BL 19 VAGA 660",
+   "preco": 152007.93,
+   "valor_avaliacao": 210100.0,
+   "desconto": 27.65,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 46.02 de área total, 40.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715761530",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -25.4463652,
+    "lng": -49.5295697
    },
    "geo_pendente": false
   },
@@ -2792,27 +2477,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787715761530",
-   "uf": "PR",
-   "cidade": "CAMPO LARGO",
-   "bairro": "OURO VERDE",
-   "endereco": "RUA CAETANO MUNHOZ DA ROCHA, N. 1080, Apto 201, TP 15 BL 19 VAGA 660",
-   "preco": 210100.0,
-   "valor_avaliacao": 210100.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 46.02 de área total, 40.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715761530",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4463652,
-    "lng": -49.5295697
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444414901110",
    "uf": "PR",
    "cidade": "CAMPO LARGO",
@@ -2830,27 +2494,6 @@
     "fonte": "google",
     "lat": -25.5038792,
     "lng": -49.5374073
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787705113080",
-   "uf": "PR",
-   "cidade": "CAMPO LARGO",
-   "bairro": "BOM JESUS",
-   "endereco": "R DOS EXPEDICIONARIOS, N. 1145, 1225, APTO 1225 - BLOCO 12 - VG 155 de",
-   "preco": 180000.0,
-   "valor_avaliacao": 180000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 40.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705113080",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4623449,
-    "lng": -49.5592064
    },
    "geo_pendente": false
   },
@@ -3138,7 +2781,7 @@
    "desconto": 46.58,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 237.83 de área privativa, 245.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10217331",
    "tipo": "casa",
    "geo": {
@@ -3159,7 +2802,7 @@
    "desconto": 45.76,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 730.80 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10218088",
    "tipo": "terreno",
    "geo": {
@@ -3208,6 +2851,27 @@
     "fonte": "google",
     "lat": -25.3724549,
     "lng": -52.1241642
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787715984946",
+   "uf": "PR",
+   "cidade": "CASCAVEL",
+   "bairro": "FLORESTA",
+   "endereco": "RUA JACAMINA TRICHES, N. 1916, Apto 305, BL 04 VAGA 6",
+   "preco": 124800.0,
+   "valor_avaliacao": 208000.0,
+   "desconto": 40.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 54.04 de área total, 46.78 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715984946",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -24.9120451,
+    "lng": -53.4150425
    },
    "geo_pendente": false
   },
@@ -3296,27 +2960,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787715984946",
-   "uf": "PR",
-   "cidade": "CASCAVEL",
-   "bairro": "FLORESTA",
-   "endereco": "RUA JACAMINA TRICHES, N. 1916, Apto 305, BL 04 VAGA 6",
-   "preco": 208000.0,
-   "valor_avaliacao": 208000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 54.04 de área total, 46.78 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715984946",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -24.9120451,
-    "lng": -53.4150425
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444439845042",
    "uf": "PR",
    "cidade": "CASCAVEL",
@@ -3334,6 +2977,27 @@
     "fonte": "google",
     "lat": -24.9255439,
     "lng": -53.4288289
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787700728213",
+   "uf": "PR",
+   "cidade": "CENTENARIO DO SUL",
+   "bairro": "JARDIM BELA ITALIA",
+   "endereco": "RUA B, N. 260, LT 07 QD 03",
+   "preco": 107018.65,
+   "valor_avaliacao": 190000.0,
+   "desconto": 43.68,
+   "financiamento": "Não",
+   "descricao": "Casa, 57.18 de área total, 57.18 de área privativa, 216.00 de área do terreno, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787700728213",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -22.8120131,
+    "lng": -51.5940157
    },
    "geo_pendente": false
   },
@@ -3369,7 +3033,7 @@
    "desconto": 46.58,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 459.39 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444415736636",
    "tipo": "casa",
    "geo": {
@@ -3464,48 +3128,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555515362061",
-   "uf": "PR",
-   "cidade": "CONTENDA",
-   "bairro": "JARDIM DAS AMERICAS",
-   "endereco": "RUA JAIME GOOD, N. 86, 15,",
-   "preco": 91200.31,
-   "valor_avaliacao": 162000.0,
-   "desconto": 43.71,
-   "financiamento": "Sim",
-   "descricao": "Casa, 47.30 de área total, 47.30 de área privativa, 127.91 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555515362061",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.6825291,
-    "lng": -49.5468935
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444404798498",
-   "uf": "PR",
-   "cidade": "CONTENDA",
-   "bairro": "PLANALTO",
-   "endereco": "R VALERIA BAUMEL PADILHA 483, N. 483, CASA 04 COND ROMA XXXIV",
-   "preco": 114838.56,
-   "valor_avaliacao": 200000.0,
-   "desconto": 42.59,
-   "financiamento": "Sim",
-   "descricao": "Casa, 0.00 de área total, 51.43 de área privativa, 0.00 de área do terreno,  3 qto(s), 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404798498",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.6744439,
-    "lng": -49.523945
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444406189855",
    "uf": "PR",
    "cidade": "CONTENDA",
@@ -3516,7 +3138,7 @@
    "desconto": 42.59,
    "financiamento": "Não",
    "descricao": "Casa, 43.65 de área total, 43.65 de área privativa, 71.60 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406189855",
    "tipo": "casa",
    "geo": {
@@ -3537,7 +3159,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 47.30 de área total, 47.30 de área privativa, 216.47 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555517143103",
    "tipo": "casa",
    "geo": {
@@ -3600,7 +3222,7 @@
    "desconto": 45.83,
    "financiamento": "Sim",
    "descricao": "Casa, 410.32 de área total, 410.32 de área privativa, 528.00 de área do terreno,  3 qto(s), a.serv, WC, 4 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555528553075",
    "tipo": "casa",
    "geo": {
@@ -3670,27 +3292,6 @@
     "fonte": "google",
     "lat": -25.3495544,
     "lng": -49.2513578
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444417712449",
-   "uf": "PR",
-   "cidade": "CURITIBA",
-   "bairro": "CAMPO DE SANTANA",
-   "endereco": "RUA TEREZINHA OLOSZ SAMILA, N. 92, RESIDÊNCIA 02",
-   "preco": 139015.11,
-   "valor_avaliacao": 230000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Casa, 77.84 de área total, 38.92 de área privativa, 70.00 de área do terreno, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417712449",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.5855492,
-    "lng": -49.3429097
    },
    "geo_pendente": false
   },
@@ -3775,6 +3376,90 @@
     "fonte": "google",
     "lat": -25.431491,
     "lng": -49.2669863
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1555527191021",
+   "uf": "PR",
+   "cidade": "CURITIBA",
+   "bairro": "SANTA QUITERIA",
+   "endereco": "RUA PROFESSOR ULISSES VIEIRA, N. 1763, LT 3 QD 41",
+   "preco": 1056800.98,
+   "valor_avaliacao": 1320000.0,
+   "desconto": 19.94,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 317.64 de área privativa, 853.18 de área do terreno,  3 qto(s), varanda, a.serv, WC, 3 sala(s), 1 lavabo(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555527191021",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -25.461695,
+    "lng": -49.3075554
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555538818762",
+   "uf": "PR",
+   "cidade": "CURITIBA",
+   "bairro": "CIDADE INDUSTRIAL",
+   "endereco": "RUA DESEMBARGADOR CID CAMPELO, N. 6597, Apto 102, TIPO A BL 01 VAGA 125",
+   "preco": 156152.82,
+   "valor_avaliacao": 180000.0,
+   "desconto": 13.25,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 42.23 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555538818762",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -25.4929327,
+    "lng": -49.3386666
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1444418505937",
+   "uf": "PR",
+   "cidade": "CURITIBA",
+   "bairro": "BOA VISTA",
+   "endereco": "RUA JOVINO DO ROSARIO, N. 535, LT 21 QD E",
+   "preco": 973769.83,
+   "valor_avaliacao": 1050000.0,
+   "desconto": 7.27,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 257.56 de área privativa, 375.00 de área do terreno.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418505937",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -25.3964878,
+    "lng": -49.2450474
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787719653081",
+   "uf": "PR",
+   "cidade": "CURITIBA",
+   "bairro": "FANNY",
+   "endereco": "RODOVIA BR116, N. 15700, Apto 205, TR 04 VAGA 136",
+   "preco": 267852.9,
+   "valor_avaliacao": 280000.0,
+   "desconto": 4.34,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 56.30 de área total, 43.99 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719653081",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -25.4936569,
+    "lng": -49.2743952
    },
    "geo_pendente": false
   },
@@ -3880,27 +3565,6 @@
     "fonte": "google",
     "lat": -25.4971013,
     "lng": -49.32336069999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555538818762",
-   "uf": "PR",
-   "cidade": "CURITIBA",
-   "bairro": "CIDADE INDUSTRIAL",
-   "endereco": "RUA DESEMBARGADOR CID CAMPELO, N. 6597, Apto 102, TIPO A BL 01 VAGA 125",
-   "preco": 180000.0,
-   "valor_avaliacao": 180000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 42.23 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555538818762",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4929327,
-    "lng": -49.3386666
    },
    "geo_pendente": false
   },
@@ -4052,27 +3716,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1555527191021",
-   "uf": "PR",
-   "cidade": "CURITIBA",
-   "bairro": "SANTA QUITERIA",
-   "endereco": "RUA PROFESSOR ULISSES VIEIRA, N. 1763, LT 3 QD 41",
-   "preco": 1320000.0,
-   "valor_avaliacao": 1320000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 317.64 de área privativa, 853.18 de área do terreno,  3 qto(s), varanda, a.serv, WC, 3 sala(s), 1 lavabo(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555527191021",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.461695,
-    "lng": -49.3075554
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444411904680",
    "uf": "PR",
    "cidade": "CURITIBA",
@@ -4174,27 +3817,6 @@
     "fonte": "google",
     "lat": -25.4008878,
     "lng": -49.21801929999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444418505937",
-   "uf": "PR",
-   "cidade": "CURITIBA",
-   "bairro": "BOA VISTA",
-   "endereco": "RUA JOVINO DO ROSARIO, N. 535, LT 21 QD E",
-   "preco": 1050000.0,
-   "valor_avaliacao": 1050000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 257.56 de área privativa, 375.00 de área do terreno.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418505937",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.3964878,
-    "lng": -49.2450474
    },
    "geo_pendente": false
   },
@@ -4325,27 +3947,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787719653081",
-   "uf": "PR",
-   "cidade": "CURITIBA",
-   "bairro": "FANNY",
-   "endereco": "RODOVIA BR116, N. 15700, Apto 205, TR 04 VAGA 136",
-   "preco": 320785.28,
-   "valor_avaliacao": 280000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 56.30 de área total, 43.99 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719653081",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4936569,
-    "lng": -49.2743952
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "10314519",
    "uf": "PR",
    "cidade": "CURITIBA",
@@ -4426,6 +4027,27 @@
     "fonte": "google",
     "lat": -25.673537,
     "lng": -49.2921199
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444403150524",
+   "uf": "PR",
+   "cidade": "FAZENDA RIO GRANDE",
+   "bairro": "VENEZA",
+   "endereco": "RUA MACHADO DE ASSIS, N. 161, CS 01",
+   "preco": 142200.0,
+   "valor_avaliacao": 237000.0,
+   "desconto": 40.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 41.71 de área total, 41.71 de área privativa, 126.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444403150524",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -25.6973055,
+    "lng": -49.3060282
    },
    "geo_pendente": false
   },
@@ -4745,27 +4367,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444403150524",
-   "uf": "PR",
-   "cidade": "FAZENDA RIO GRANDE",
-   "bairro": "VENEZA",
-   "endereco": "RUA MACHADO DE ASSIS, N. 161, CS 01",
-   "preco": 237000.0,
-   "valor_avaliacao": 237000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 41.71 de área total, 41.71 de área privativa, 126.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444403150524",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.6973055,
-    "lng": -49.3060282
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8555537546823",
    "uf": "PR",
    "cidade": "FAZENDA RIO GRANDE",
@@ -4876,7 +4477,7 @@
    "cidade": "FAZENDA RIO GRANDE",
    "bairro": "ESTADOS",
    "endereco": "TRAVESSA PINHAO, N. 55, CS 01 T 1B",
-   "preco": 729701.74,
+   "preco": 913622.75,
    "valor_avaliacao": 570000.0,
    "desconto": 0.0,
    "financiamento": "Não",
@@ -4986,34 +4587,13 @@
    "desconto": 45.19,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 540.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424621569",
    "tipo": "terreno",
    "geo": {
     "fonte": "google",
     "lat": -25.2468068,
     "lng": -51.55036399999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10316023",
-   "uf": "PR",
-   "cidade": "GUARAPUAVA",
-   "bairro": "BOQUEIRAO",
-   "endereco": "RUA RIBEIRÃO PRETO, N. 1899, LT 06",
-   "preco": 448399.87,
-   "valor_avaliacao": 448399.87,
-   "desconto": 0.0,
-   "financiamento": "Sim",
-   "descricao": "Casa, 0.00 de área total, 93.08 de área privativa, 201.90 de área do terreno.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10316023",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.4158264,
-    "lng": -51.4697483
    },
    "geo_pendente": false
   },
@@ -5060,6 +4640,27 @@
    "geo_pendente": false
   },
   {
+   "id": "10316023",
+   "uf": "PR",
+   "cidade": "GUARAPUAVA",
+   "bairro": "BOQUEIRAO",
+   "endereco": "RUA RIBEIRÃO PRETO, N. 1899, LT 06",
+   "preco": 640971.71,
+   "valor_avaliacao": 448399.87,
+   "desconto": 0.0,
+   "financiamento": "Sim",
+   "descricao": "Casa, 0.00 de área total, 93.08 de área privativa, 201.90 de área do terreno.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10316023",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -25.4158264,
+    "lng": -51.4697483
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1555520929360",
    "uf": "PR",
    "cidade": "IBAITI",
@@ -5070,7 +4671,7 @@
    "desconto": 46.58,
    "financiamento": "Sim",
    "descricao": "Casa, 179.26 de área total, 178.26 de área privativa, 275.00 de área do terreno,  4 qto(s), WC, 3 sala(s), 1 lavabo(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555520929360",
    "tipo": "casa",
    "geo": {
@@ -5119,6 +4720,27 @@
     "fonte": "google",
     "lat": -23.0168542,
     "lng": -50.4019811
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444422939170",
+   "uf": "PR",
+   "cidade": "JAGUAPITA",
+   "bairro": "RES JARDIM OLIVEIRA",
+   "endereco": "RUA IÇARA, N. 221, LT 09 A QD 01",
+   "preco": 94815.14,
+   "valor_avaliacao": 160000.0,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Casa, 69.99 de área total, 69.99 de área privativa, 129.40 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444422939170",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.1157052,
+    "lng": -51.54131599999999
    },
    "geo_pendente": false
   },
@@ -5175,34 +4797,13 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 77.99 de área total, 52.99 de área privativa, 294.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444403515042",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -25.3748316,
     "lng": -52.39403120000001
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787712778865",
-   "uf": "PR",
-   "cidade": "LONDRINA",
-   "bairro": "CONJUNTO HABITACIONAL VIOLIM",
-   "endereco": "RUA ELZIRA BITTENCOURT GUIDES, N. 55, Apto 402, BL 11 TÉRREO VG 177",
-   "preco": 108794.43,
-   "valor_avaliacao": 225000.0,
-   "desconto": 51.65,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 43.31 de área total, 43.31 de área privativa, 0.00 de área do terreno,  2 qto(s), 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712778865",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.2659202,
-    "lng": -51.14358590000001
    },
    "geo_pendente": false
   },
@@ -5224,27 +4825,6 @@
     "fonte": "google",
     "lat": -23.264604,
     "lng": -51.1997146
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444416698540",
-   "uf": "PR",
-   "cidade": "LONDRINA",
-   "bairro": "JARDIM MARIA LUIZA",
-   "endereco": "RUA OMAR MAZZEI GUIMARAES, N. 74, Apto 101, BL 4",
-   "preco": 97839.43,
-   "valor_avaliacao": 185000.0,
-   "desconto": 47.12,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 76.03 de área total, 42.69 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416698540",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.2790594,
-    "lng": -51.18625950000001
    },
    "geo_pendente": false
   },
@@ -5291,27 +4871,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787712986263",
-   "uf": "PR",
-   "cidade": "LONDRINA",
-   "bairro": "JARDIM MARIA CELINA",
-   "endereco": "AVENIDA ROSALVO MARQUES BONFIM, N. 1550, Apto 304, BL 06",
-   "preco": 99955.89,
-   "valor_avaliacao": 179884.43,
-   "desconto": 44.44,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 55.66 de área total, 48.96 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712986263",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.2620119,
-    "lng": -51.2060963
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787716449327",
    "uf": "PR",
    "cidade": "LONDRINA",
@@ -5322,7 +4881,7 @@
    "desconto": 43.71,
    "financiamento": "Sim",
    "descricao": "Apartamento, 63.41 de área total, 43.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716449327",
    "tipo": "apartamento",
    "geo": {
@@ -5350,6 +4909,27 @@
     "fonte": "google",
     "lat": -23.2727644,
     "lng": -51.18647430000001
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787712778865",
+   "uf": "PR",
+   "cidade": "LONDRINA",
+   "bairro": "CONJUNTO HABITACIONAL VIOLIM",
+   "endereco": "RUA ELZIRA BITTENCOURT GUIDES, N. 55, Apto 402, BL 11 TÉRREO VG 177",
+   "preco": 126732.6,
+   "valor_avaliacao": 225000.0,
+   "desconto": 43.68,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 43.31 de área total, 43.31 de área privativa, 0.00 de área do terreno,  2 qto(s), 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712778865",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.2659202,
+    "lng": -51.14358590000001
    },
    "geo_pendente": false
   },
@@ -5385,7 +4965,7 @@
    "desconto": 42.59,
    "financiamento": "Sim",
    "descricao": "Apartamento, 44.70 de área total, 40.34 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714972286",
    "tipo": "apartamento",
    "geo": {
@@ -5427,7 +5007,7 @@
    "desconto": 42.23,
    "financiamento": "Sim",
    "descricao": "Apartamento, 48.61 de área total, 43.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714625772",
    "tipo": "apartamento",
    "geo": {
@@ -5448,7 +5028,7 @@
    "desconto": 42.08,
    "financiamento": "Sim",
    "descricao": "Apartamento, 45.88 de área total, 44.22 de área privativa, 0.00 de área do terreno, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716789039",
    "tipo": "apartamento",
    "geo": {
@@ -5511,7 +5091,7 @@
    "desconto": 41.07,
    "financiamento": "Sim",
    "descricao": "Apartamento, 0.00 de área total, 47.71 de área privativa, 0.00 de área do terreno, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713115860",
    "tipo": "apartamento",
    "geo": {
@@ -5532,7 +5112,7 @@
    "desconto": 41.07,
    "financiamento": "Sim",
    "descricao": "Apartamento, 51.07 de área total, 42.38 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713765210",
    "tipo": "apartamento",
    "geo": {
@@ -5553,29 +5133,8 @@
    "desconto": 41.07,
    "financiamento": "Sim",
    "descricao": "Apartamento, 51.07 de área total, 42.38 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713918121",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.2651513,
-    "lng": -51.2053222
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787719532462",
-   "uf": "PR",
-   "cidade": "LONDRINA",
-   "bairro": "JARDIM MARIA CELINA",
-   "endereco": "AVENIDA GIOCONDO MATURI, N. 1500, Apto 702, BL 8",
-   "preco": 117860.63,
-   "valor_avaliacao": 200000.0,
-   "desconto": 41.07,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 82.54 de área total, 42.38 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719532462",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -5616,7 +5175,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 48.61 de área total, 43.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715645785",
    "tipo": "apartamento",
    "geo": {
@@ -5637,7 +5196,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 52.81 de área total, 43.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715762030",
    "tipo": "apartamento",
    "geo": {
@@ -5665,27 +5224,6 @@
     "fonte": "google",
     "lat": -23.2636151,
     "lng": -51.20083349999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787713717339",
-   "uf": "PR",
-   "cidade": "LONDRINA",
-   "bairro": "JARDIM MARIA CELINA",
-   "endereco": "AVENIDA ROSALVO MARQUES BONFIM, N. 1650, Apto 302, BL 03, VAGA DESCOBERTA N 89",
-   "preco": 98963.3,
-   "valor_avaliacao": 167000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 94.83 de área total, 48.96 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713717339",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.2612098,
-    "lng": -51.2063517
    },
    "geo_pendente": false
   },
@@ -5728,6 +5266,48 @@
     "fonte": "google",
     "lat": -23.2721263,
     "lng": -51.187709
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787710689091",
+   "uf": "PR",
+   "cidade": "LONDRINA",
+   "bairro": "JARDIM MARIA CELINA",
+   "endereco": "AVENIDA ROSALVO MARQUES BONFIM, N. 955, Apto 102,",
+   "preco": 109200.0,
+   "valor_avaliacao": 182000.0,
+   "desconto": 40.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 90.58 de área total, 47.71 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710689091",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.264604,
+    "lng": -51.1997146
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787714017926",
+   "uf": "PR",
+   "cidade": "LONDRINA",
+   "bairro": "JARDIM MARIA CELINA",
+   "endereco": "AVENIDA ROSALVO MARQUES BONFIM, N. 955, Apto 602, BL 09",
+   "preco": 127200.0,
+   "valor_avaliacao": 212000.0,
+   "desconto": 40.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 80.00 de área total, 47.71 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714017926",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.264604,
+    "lng": -51.1997146
    },
    "geo_pendente": false
   },
@@ -5889,7 +5469,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 90.58 de área total, 47.71 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713408999",
    "tipo": "apartamento",
    "geo": {
@@ -5910,7 +5490,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 42.38 de área total, 42.38 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715675005",
    "tipo": "apartamento",
    "geo": {
@@ -5931,7 +5511,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 82.54 de área total, 42.38 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716835731",
    "tipo": "apartamento",
    "geo": {
@@ -5952,7 +5532,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 42.38 de área total, 42.38 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718461316",
    "tipo": "apartamento",
    "geo": {
@@ -6022,6 +5602,48 @@
     "fonte": "google",
     "lat": -23.303008,
     "lng": -51.17576589999999
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787716649288",
+   "uf": "PR",
+   "cidade": "LONDRINA",
+   "bairro": "CONJUNTO HABITACIONAL ALEXANDRE URBANAS",
+   "endereco": "AVENIDA JAMIL SCAFF, N. 500, Apto 104, BL 14 VAGA 198",
+   "preco": 139267.63,
+   "valor_avaliacao": 180000.0,
+   "desconto": 22.63,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 79.02 de área total, 34.36 de área privativa, 0.00 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716649288",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.3142941,
+    "lng": -51.1164244
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787714259296",
+   "uf": "PR",
+   "cidade": "LONDRINA",
+   "bairro": "COLINAS",
+   "endereco": "RUA OLYMPIO THEODORO, N. 789, Apto 303, BL 13 VAGA 105",
+   "preco": 173833.84,
+   "valor_avaliacao": 185000.0,
+   "desconto": 6.04,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 76.82 de área total, 44.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714259296",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.3301567,
+    "lng": -51.2209325
    },
    "geo_pendente": false
   },
@@ -6320,27 +5942,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787710689091",
-   "uf": "PR",
-   "cidade": "LONDRINA",
-   "bairro": "JARDIM MARIA CELINA",
-   "endereco": "AVENIDA ROSALVO MARQUES BONFIM, N. 955, Apto 102,",
-   "preco": 182000.0,
-   "valor_avaliacao": 182000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 90.58 de área total, 47.71 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710689091",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.264604,
-    "lng": -51.1997146
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787711746927",
    "uf": "PR",
    "cidade": "LONDRINA",
@@ -6358,27 +5959,6 @@
     "fonte": "google",
     "lat": -23.2620119,
     "lng": -51.2060963
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714017926",
-   "uf": "PR",
-   "cidade": "LONDRINA",
-   "bairro": "JARDIM MARIA CELINA",
-   "endereco": "AVENIDA ROSALVO MARQUES BONFIM, N. 955, Apto 602, BL 09",
-   "preco": 212000.0,
-   "valor_avaliacao": 212000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 80.00 de área total, 47.71 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714017926",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.264604,
-    "lng": -51.1997146
    },
    "geo_pendente": false
   },
@@ -6526,27 +6106,6 @@
     "fonte": "google",
     "lat": -23.3061158,
     "lng": -51.1079067
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787708391366",
-   "uf": "PR",
-   "cidade": "LONDRINA",
-   "bairro": "PIONEIROS",
-   "endereco": "ESTRADA DOS PIONEIROS, N. 1075, Apto 504, BL 03 VG 42",
-   "preco": 290000.0,
-   "valor_avaliacao": 290000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 57.38 de área total, 46.93 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708391366",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.3088799,
-    "lng": -51.10288629999999
    },
    "geo_pendente": false
   },
@@ -6761,27 +6320,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787714259296",
-   "uf": "PR",
-   "cidade": "LONDRINA",
-   "bairro": "COLINAS",
-   "endereco": "RUA OLYMPIO THEODORO, N. 789, Apto 303, BL 13 VAGA 105",
-   "preco": 204729.94,
-   "valor_avaliacao": 185000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 76.82 de área total, 44.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714259296",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.3301567,
-    "lng": -51.2209325
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787716478521",
    "uf": "PR",
    "cidade": "LONDRINA",
@@ -6887,27 +6425,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787716649288",
-   "uf": "PR",
-   "cidade": "LONDRINA",
-   "bairro": "CONJUNTO HABITACIONAL ALEXANDRE URBANAS",
-   "endereco": "AVENIDA JAMIL SCAFF, N. 500, Apto 104, BL 14 VAGA 198",
-   "preco": 240960.2,
-   "valor_avaliacao": 180000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 79.02 de área total, 34.36 de área privativa, 0.00 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716649288",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.3142941,
-    "lng": -51.1164244
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787718131472",
    "uf": "PR",
    "cidade": "LONDRINA",
@@ -6981,7 +6498,7 @@
    "desconto": 51.16,
    "financiamento": "Sim",
    "descricao": "Casa, 243.11 de área total, 243.11 de área privativa, 825.00 de área do terreno,  3 qto(s).",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444421293384",
    "tipo": "casa",
    "geo": {
@@ -6997,9 +6514,9 @@
    "cidade": "MANDIRITUBA",
    "bairro": "VILA BRASILIA",
    "endereco": "RUA RENATO PALU, N. 77, UNIDADE 01",
-   "preco": 164000.0,
+   "preco": 131604.62,
    "valor_avaliacao": 164000.0,
-   "desconto": 0.0,
+   "desconto": 19.76,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 42.36 de área privativa, 109.80 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -7097,44 +6614,23 @@
    "geo_pendente": false
   },
   {
-   "id": "1155533600021",
+   "id": "10316022",
    "uf": "PR",
    "cidade": "MARINGA",
-   "bairro": "PARQUE INDUSTRIAL",
-   "endereco": "RUA RUBENS SEBASTIAO MARIN, N. 1076, Apto 204, BL-A, VG236, VG237",
-   "preco": 328360.26,
-   "valor_avaliacao": 557000.0,
-   "desconto": 41.05,
+   "bairro": "PARQUE RESIDENCIAL QUEBEC",
+   "endereco": "RUA KIRI, N. 00, QD 112, LT 11",
+   "preco": 214800.0,
+   "valor_avaliacao": 358000.0,
+   "desconto": 40.0,
    "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 79.98 de área privativa, 0.00 de área do terreno, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1155533600021",
-   "tipo": "apartamento",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 360.57 de área do terreno.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10316022",
+   "tipo": "terreno",
    "geo": {
     "fonte": "google",
-    "lat": -23.4274939,
-    "lng": -51.8942305
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1155533600072",
-   "uf": "PR",
-   "cidade": "MARINGA",
-   "bairro": "PARQUE INDUSTRIAL",
-   "endereco": "RUA RUBENS SEBASTIAO MARIN, N. 1076, Apto 1704, BL-A, VG258. VG285",
-   "preco": 396568.82,
-   "valor_avaliacao": 655000.0,
-   "desconto": 39.46,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 79.98 de área privativa, 0.00 de área do terreno, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1155533600072",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.4274939,
-    "lng": -51.8942305
+    "lat": -23.386934,
+    "lng": -51.928234
    },
    "geo_pendente": false
   },
@@ -7149,7 +6645,7 @@
    "desconto": 39.46,
    "financiamento": "Não",
    "descricao": "Apartamento, 0.00 de área total, 79.98 de área privativa, 0.00 de área do terreno, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1155533600129",
    "tipo": "apartamento",
    "geo": {
@@ -7170,92 +6666,8 @@
    "desconto": 39.46,
    "financiamento": "Não",
    "descricao": "Apartamento, 0.00 de área total, 79.98 de área privativa, 0.00 de área do terreno, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1155533600137",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.4274939,
-    "lng": -51.8942305
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1155533600170",
-   "uf": "PR",
-   "cidade": "MARINGA",
-   "bairro": "PARQUE INDUSTRIAL",
-   "endereco": "RUA RUBENS SEBASTIAO MARIN, N. 1076, Apto 302, BL-B, VG-192, VG-193",
-   "preco": 348132.93,
-   "valor_avaliacao": 575000.0,
-   "desconto": 39.46,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 79.98 de área privativa, 0.00 de área do terreno, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1155533600170",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.4274939,
-    "lng": -51.8942305
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1155533600188",
-   "uf": "PR",
-   "cidade": "MARINGA",
-   "bairro": "PARQUE INDUSTRIAL",
-   "endereco": "RUA RUBENS SEBASTIAO MARIN, N. 1076, Apto 303, BL-B, VG194, VG195",
-   "preco": 348132.93,
-   "valor_avaliacao": 575000.0,
-   "desconto": 39.46,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 79.98 de área privativa, 0.00 de área do terreno, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1155533600188",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.4274939,
-    "lng": -51.8942305
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1155533600196",
-   "uf": "PR",
-   "cidade": "MARINGA",
-   "bairro": "PARQUE INDUSTRIAL",
-   "endereco": "RUA RUBENS SEBASTIAO MARIN, N. 1076, Apto 304, BL-B, VG196, VG197",
-   "preco": 348132.93,
-   "valor_avaliacao": 575000.0,
-   "desconto": 39.46,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 79.98 de área privativa, 0.00 de área do terreno, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1155533600196",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.4274939,
-    "lng": -51.8942305
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1155533600218",
-   "uf": "PR",
-   "cidade": "MARINGA",
-   "bairro": "PARQUE INDUSTRIAL",
-   "endereco": "RUA RUBENS SEBASTIAO MARIN, N. 1076, Apto 404, BL-B, VG204, VG205",
-   "preco": 348132.93,
-   "valor_avaliacao": 575000.0,
-   "desconto": 39.46,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 79.98 de área privativa, 0.00 de área do terreno, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1155533600218",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -7496,27 +6908,6 @@
    "geo_pendente": false
   },
   {
-   "id": "10316022",
-   "uf": "PR",
-   "cidade": "MARINGA",
-   "bairro": "PARQUE RESIDENCIAL QUEBEC",
-   "endereco": "RUA KIRI, N. 00, QD 112, LT 11",
-   "preco": 396672.92,
-   "valor_avaliacao": 358000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 360.57 de área do terreno.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10316022",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.386934,
-    "lng": -51.928234
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444418298699",
    "uf": "PR",
    "cidade": "MATINHOS",
@@ -7622,27 +7013,6 @@
    "geo_pendente": false
   },
   {
-   "id": "10277173",
-   "uf": "PR",
-   "cidade": "PALMAS",
-   "bairro": "SANTA CRUZ",
-   "endereco": "RUA 7 DE SETEMBRO, N. 2437, QD 24, LT 360",
-   "preco": 1080184.0,
-   "valor_avaliacao": 1994000.0,
-   "desconto": 45.83,
-   "financiamento": "Sim",
-   "descricao": "Comercial, 0.00 de área total, 900.00 de área privativa, 545.00 de área do terreno.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10277173",
-   "tipo": "comercial",
-   "geo": {
-    "fonte": "google",
-    "lat": -26.491293,
-    "lng": -51.9986056
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444406691798",
    "uf": "PR",
    "cidade": "PARANAVAI",
@@ -7711,9 +7081,9 @@
    "cidade": "PATO BRANCO",
    "bairro": "FRARON",
    "endereco": "RUA ARMANDO MARANGON, N. 143, SOBRADO 01  LT 07",
-   "preco": 294000.0,
+   "preco": 192487.69,
    "valor_avaliacao": 294000.0,
-   "desconto": 0.0,
+   "desconto": 34.53,
    "financiamento": "Não",
    "descricao": "Casa, 55.40 de área total, 55.40 de área privativa, 130.00 de área do terreno.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -7779,7 +7149,7 @@
    "desconto": 42.0,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 3328.92 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444422825932",
    "tipo": "terreno",
    "geo": {
@@ -7853,27 +7223,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444407145967",
-   "uf": "PR",
-   "cidade": "PONTA GROSSA",
-   "bairro": "CONTORNO",
-   "endereco": "RUA PRAIA LUA NOVA, N. 230, CS 03",
-   "preco": 99044.29,
-   "valor_avaliacao": 175933.35,
-   "desconto": 43.71,
-   "financiamento": "Sim",
-   "descricao": "Casa, 50.11 de área total, 48.96 de área privativa, 99.31 de área do terreno,  2 qto(s), a.serv, WC.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407145967",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.0964928,
-    "lng": -50.2189749
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444416368541",
    "uf": "PR",
    "cidade": "PONTA GROSSA",
@@ -7884,7 +7233,7 @@
    "desconto": 42.65,
    "financiamento": "Sim",
    "descricao": "Casa, 204.22 de área total, 204.22 de área privativa, 288.00 de área do terreno,  3 qto(s), a.serv, WC, 2 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444416368541",
    "tipo": "casa",
    "geo": {
@@ -8000,27 +7349,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787718072123",
-   "uf": "PR",
-   "cidade": "PONTA GROSSA",
-   "bairro": "COLONIA DONA LUIZA",
-   "endereco": "RUA PEDRO VICENTE, N. 187, CASA 06  QD06",
-   "preco": 129344.49,
-   "valor_avaliacao": 214000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Casa, 42.34 de área total, 42.34 de área privativa, 152.20 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718072123",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.141235,
-    "lng": -50.18854870000001
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444429887532",
    "uf": "PR",
    "cidade": "PONTA GROSSA",
@@ -8105,6 +7433,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787704047946",
+   "uf": "PR",
+   "cidade": "PONTA GROSSA",
+   "bairro": "ORFAS",
+   "endereco": "RUA JOAO PEREIRA DE OLIVEIRA, N. 199, Apto 244, BL 02 4º PAVIMENTO",
+   "preco": 127375.16,
+   "valor_avaliacao": 160000.0,
+   "desconto": 20.4,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 50.37 de área privativa, 0.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787704047946",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -25.0678546,
+    "lng": -50.16636099999999
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787718291887",
    "uf": "PR",
    "cidade": "PONTA GROSSA",
@@ -8185,27 +7534,6 @@
     "fonte": "google",
     "lat": -25.1285102,
     "lng": -50.1265423
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787704047946",
-   "uf": "PR",
-   "cidade": "PONTA GROSSA",
-   "bairro": "ORFAS",
-   "endereco": "RUA JOAO PEREIRA DE OLIVEIRA, N. 199, Apto 244, BL 02 4º PAVIMENTO",
-   "preco": 160000.0,
-   "valor_avaliacao": 160000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 50.37 de área privativa, 0.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787704047946",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.0678546,
-    "lng": -50.16636099999999
    },
    "geo_pendente": false
   },
@@ -8420,6 +7748,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787702542842",
+   "uf": "PR",
+   "cidade": "PRADO FERREIRA",
+   "bairro": "LOT RES MITACUNHA",
+   "endereco": "RUA LAURENTINO NETO, N. 112, LT 01 QD 04",
+   "preco": 78201.87,
+   "valor_avaliacao": 135000.0,
+   "desconto": 42.08,
+   "financiamento": "Não",
+   "descricao": "Casa, 43.26 de área total, 43.26 de área privativa, 236.72 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787702542842",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.0420237,
+    "lng": -51.4509003
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "10007449",
    "uf": "PR",
    "cidade": "PRIMEIRO DE MAIO",
@@ -8441,27 +7790,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444425455883",
-   "uf": "PR",
-   "cidade": "QUERENCIA DO NORTE",
-   "bairro": "CENTRO",
-   "endereco": "HELMUTH JACOB ROSS, N. 26, CASA",
-   "preco": 75430.98,
-   "valor_avaliacao": 150000.0,
-   "desconto": 49.72,
-   "financiamento": "Sim",
-   "descricao": "Casa, 60.07 de área total, 60.07 de área privativa, 179.67 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425455883",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.0784205,
-    "lng": -53.485649
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444407072145",
    "uf": "PR",
    "cidade": "QUERENCIA DO NORTE",
@@ -8479,6 +7807,27 @@
     "fonte": "google",
     "lat": -23.0789722,
     "lng": -53.48992759999999
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444405655704",
+   "uf": "PR",
+   "cidade": "QUERENCIA DO NORTE",
+   "bairro": "CENTRO",
+   "endereco": "RUA PONTA PORA, N. 1559, PARTE LT 12 QD 216",
+   "preco": 81716.89,
+   "valor_avaliacao": 150000.0,
+   "desconto": 45.53,
+   "financiamento": "Não",
+   "descricao": "Casa, 69.87 de área total, 69.87 de área privativa, 300.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405655704",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.082242,
+    "lng": -53.477258
    },
    "geo_pendente": false
   },
@@ -8609,27 +7958,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1600000016830",
-   "uf": "PR",
-   "cidade": "SANTO ANTONIO DA PLATINA",
-   "bairro": "VILA SÃO PEDRO",
-   "endereco": "RUA FLORIANO PEIXOTO, N. 727, LT A QD 102",
-   "preco": 366981.76,
-   "valor_avaliacao": 751273.73,
-   "desconto": 51.16,
-   "financiamento": "Sim",
-   "descricao": "Casa, 320.00 de área total, 104.00 de área privativa, 440.00 de área do terreno.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1600000016830",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.2905127,
-    "lng": -50.0767331
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444407275895",
    "uf": "PR",
    "cidade": "SANTO ANTONIO DO CAIUA",
@@ -8640,7 +7968,7 @@
    "desconto": 58.1,
    "financiamento": "Não",
    "descricao": "Casa, 64.00 de área total, 64.00 de área privativa, 179.76 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407275895",
    "tipo": "casa",
    "geo": {
@@ -8735,27 +8063,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444413912354",
-   "uf": "PR",
-   "cidade": "SAO JOSE DOS PINHAIS",
-   "bairro": "CIDADE JARDIM",
-   "endereco": "RUA DAS NACOES UNIDAS, N. 1088, Apto 31, 3o PAV E VAGA 04",
-   "preco": 245000.0,
-   "valor_avaliacao": 245000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 56.09 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413912354",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -25.5182749,
-    "lng": -49.2021202
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787705376110",
    "uf": "PR",
    "cidade": "SAO JOSE DOS PINHAIS",
@@ -8836,6 +8143,27 @@
     "fonte": "google",
     "lat": -25.5681918,
     "lng": -49.19578449999999
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444413912354",
+   "uf": "PR",
+   "cidade": "SAO JOSE DOS PINHAIS",
+   "bairro": "CIDADE JARDIM",
+   "endereco": "RUA DAS NACOES UNIDAS, N. 1088, Apto 31, 3o PAV E VAGA 04",
+   "preco": 250040.85,
+   "valor_avaliacao": 245000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 56.09 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413912354",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -25.5182749,
+    "lng": -49.2021202
    },
    "geo_pendente": false
   },
@@ -8934,7 +8262,7 @@
    "desconto": 52.73,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 104.40 de área privativa, 490.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555525514702",
    "tipo": "casa",
    "geo": {
@@ -8955,7 +8283,7 @@
    "desconto": 46.57,
    "financiamento": "Sim",
    "descricao": "Casa, 84.70 de área total, 84.70 de área privativa, 163.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444421742560",
    "tipo": "casa",
    "geo": {
@@ -8971,9 +8299,9 @@
    "cidade": "TERRA RICA",
    "bairro": "TERRA RICA",
    "endereco": "RUA GETULIO VARGAS, N. SN,  QD 12, LT 02",
-   "preco": 130000.0,
+   "preco": 78000.0,
    "valor_avaliacao": 130000.0,
-   "desconto": 0.0,
+   "desconto": 40.0,
    "financiamento": "Não",
    "descricao": "Casa, 47.79 de área total, 47.79 de área privativa, 196.10 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -9013,9 +8341,9 @@
    "cidade": "TIJUCAS DO SUL",
    "bairro": "LOTEAMENTO JARDIM BO",
    "endereco": "RUA DARIO OLIMPIO DE LACERDA, N. 132, CASA 1 LOTE 21 QUADRA T",
-   "preco": 200000.0,
+   "preco": 153870.3,
    "valor_avaliacao": 200000.0,
-   "desconto": 0.0,
+   "desconto": 23.07,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 59.60 de área privativa, 112.50 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -9039,7 +8367,7 @@
    "desconto": 43.71,
    "financiamento": "Sim",
    "descricao": "Casa, 55.88 de área total, 35.88 de área privativa, 248.41 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555523337410",
    "tipo": "casa",
    "geo": {
@@ -9060,7 +8388,7 @@
    "desconto": 42.88,
    "financiamento": "Sim",
    "descricao": "Casa, 47.79 de área total, 47.79 de área privativa, 240.09 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555527736000",
    "tipo": "casa",
    "geo": {
@@ -9113,27 +8441,6 @@
    "geo_pendente": false
   },
   {
-   "id": "10008849",
-   "uf": "PR",
-   "cidade": "UMUARAMA",
-   "bairro": "ZONA V",
-   "endereco": "AV VITORIA, N. 4203, LT 04, QD 01",
-   "preco": 329000.0,
-   "valor_avaliacao": 329000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 364.14 de área do terreno.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10008849",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.7500162,
-    "lng": -53.319202
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787708366930",
    "uf": "PR",
    "cidade": "UMUARAMA",
@@ -9176,6 +8483,27 @@
    "geo_pendente": false
   },
   {
+   "id": "10008849",
+   "uf": "PR",
+   "cidade": "UMUARAMA",
+   "bairro": "ZONA V",
+   "endereco": "AV VITORIA, N. 4203, LT 04, QD 01",
+   "preco": 1830125.51,
+   "valor_avaliacao": 329000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 364.14 de área do terreno.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10008849",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.7500162,
+    "lng": -53.319202
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1444424716286",
    "uf": "PR",
    "cidade": "UNIAO DA VITORIA",
@@ -9214,27 +8542,6 @@
     "fonte": "google",
     "lat": -26.2123133,
     "lng": -51.0554081
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444415399298",
-   "uf": "PR",
-   "cidade": "VITORINO",
-   "bairro": "CENTRO",
-   "endereco": "RUA DR MUNHOZ DA ROCHA, N. 79, LT 01 QD 85 UNID 02",
-   "preco": 118525.48,
-   "valor_avaliacao": 212000.0,
-   "desconto": 44.1,
-   "financiamento": "Sim",
-   "descricao": "Casa, 52.56 de área total, 52.56 de área privativa, 124.46 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415399298",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -26.2652851,
-    "lng": -52.78188790000001
    },
    "geo_pendente": false
   }

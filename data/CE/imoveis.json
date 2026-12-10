@@ -1,9 +1,9 @@
 {
  "uf": "CE",
- "data_geracao_caixa": "08/12/2026",
- "coletado_em": "09/12/2026 03:17",
+ "data_geracao_caixa": "09/12/2026",
+ "coletado_em": "10/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_CE.csv",
- "total": 453,
+ "total": 414,
  "colunas": [
   "id",
   "uf",
@@ -30,7 +30,7 @@
    "desconto": 38.24,
    "financiamento": "Sim",
    "descricao": "Casa, 76.75 de área total, 76.75 de área privativa, 150.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444417119316",
    "tipo": "casa",
    "geo": {
@@ -72,7 +72,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 65.18 de área total, 65.18 de área privativa, 150.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715831708",
    "tipo": "casa",
    "geo": {
@@ -240,7 +240,7 @@
    "desconto": 46.43,
    "financiamento": "Sim",
    "descricao": "Casa, 99.93 de área total, 99.93 de área privativa, 183.90 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411872150",
    "tipo": "casa",
    "geo": {
@@ -303,7 +303,7 @@
    "desconto": 45.61,
    "financiamento": "Sim",
    "descricao": "Apartamento, 84.49 de área total, 42.64 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710670242",
    "tipo": "apartamento",
    "geo": {
@@ -398,27 +398,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444422578160",
-   "uf": "CE",
-   "cidade": "CAUCAIA",
-   "bairro": "URUCUTUBA (JUREMA)",
-   "endereco": "RUA MATEUS LEMOS, N. 4361, Apto 103, TIPO A",
-   "preco": 106667.03,
-   "valor_avaliacao": 180000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 51.42 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444422578160",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.7781722,
-    "lng": -38.628173
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787708290420",
    "uf": "CE",
    "cidade": "CAUCAIA",
@@ -450,7 +429,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 64.51 de área total, 47.76 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715232103",
    "tipo": "apartamento",
    "geo": {
@@ -478,6 +457,27 @@
     "fonte": "google",
     "lat": -3.7400951,
     "lng": -38.6601928
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444423743296",
+   "uf": "CE",
+   "cidade": "CAUCAIA",
+   "bairro": "PAUMIRIM",
+   "endereco": "RUA 01, N. 45, Apto 102G, BLOCO 02 PAV 1 VAGA 16",
+   "preco": 124440.75,
+   "valor_avaliacao": 180000.0,
+   "desconto": 30.87,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 60.13 de área total, 54.65 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423743296",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.684574999999999,
+    "lng": -38.658032
    },
    "geo_pendente": false
   },
@@ -545,6 +545,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787712464895",
+   "uf": "CE",
+   "cidade": "CAUCAIA",
+   "bairro": "PAUMIRIM",
+   "endereco": "RUA NORMA GUILHON MITOSO, N. 100, Apto 202, BL 17 PAV 2",
+   "preco": 128586.16,
+   "valor_avaliacao": 123000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 42.64 de área total, 42.64 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712464895",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.7335713,
+    "lng": -38.6725762
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444422462633",
    "uf": "CE",
    "cidade": "CAUCAIA",
@@ -566,27 +587,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444423743296",
-   "uf": "CE",
-   "cidade": "CAUCAIA",
-   "bairro": "PAUMIRIM",
-   "endereco": "RUA 01, N. 45, Apto 102G, BLOCO 02 PAV 1 VAGA 16",
-   "preco": 198141.7,
-   "valor_avaliacao": 180000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 60.13 de área total, 54.65 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423743296",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.684574999999999,
-    "lng": -38.658032
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787714516612",
    "uf": "CE",
    "cidade": "CAUCAIA",
@@ -604,27 +604,6 @@
     "fonte": "google",
     "lat": -3.7394087,
     "lng": -38.6626989
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787712464895",
-   "uf": "CE",
-   "cidade": "CAUCAIA",
-   "bairro": "PAUMIRIM",
-   "endereco": "RUA NORMA GUILHON MITOSO, N. 100, Apto 202, BL 17 PAV 2",
-   "preco": 173167.69,
-   "valor_avaliacao": 123000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 42.64 de área total, 42.64 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712464895",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.7335713,
-    "lng": -38.6725762
    },
    "geo_pendente": false
   },
@@ -692,48 +671,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444410629589",
-   "uf": "CE",
-   "cidade": "CRATEUS",
-   "bairro": "IPASE",
-   "endereco": "RUA BRASILIANA MARIA CHAVES, N. 207",
-   "preco": 45351.79,
-   "valor_avaliacao": 177000.0,
-   "desconto": 74.38,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 117.16 de área privativa, 143.84 de área do terreno,  3 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410629589",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.18856,
-    "lng": -40.6640029
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444409609375",
-   "uf": "CE",
-   "cidade": "CRATEUS",
-   "bairro": "IPASE",
-   "endereco": "RUA BRASILIANA MARIA CHAVES, N. 195",
-   "preco": 34764.36,
-   "valor_avaliacao": 122000.0,
-   "desconto": 71.51,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 121.20 de área privativa, 148.80 de área do terreno,  3 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409609375",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.188531999999999,
-    "lng": -40.664352
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444420478526",
    "uf": "CE",
    "cidade": "CRATEUS",
@@ -744,7 +681,7 @@
    "desconto": 57.26,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 709.29 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444420478526",
    "tipo": "terreno",
    "geo": {
@@ -772,27 +709,6 @@
     "fonte": "google",
     "lat": -3.8732871,
     "lng": -38.4771072
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1787700564930",
-   "uf": "CE",
-   "cidade": "EUSEBIO",
-   "bairro": "TAMATANDUBA",
-   "endereco": "RUA GENTIL MONTE SILVA, N. SN, Apto 204, BL 04 TIPO 1",
-   "preco": 159328.58,
-   "valor_avaliacao": 250000.0,
-   "desconto": 36.27,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 64.44 de área total, 46.75 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787700564930",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.8683922,
-    "lng": -38.4710024
    },
    "geo_pendente": false
   },
@@ -902,27 +818,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444410874542",
-   "uf": "CE",
-   "cidade": "FORTALEZA",
-   "bairro": "MESSEJANA",
-   "endereco": "AVENIDA DESEMBARGADOR GONZAGA, N. 3304, Apto 404, BL 06",
-   "preco": 47862.04,
-   "valor_avaliacao": 180000.0,
-   "desconto": 73.41,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 87.90 de área total, 64.51 de área privativa, 0.00 de área do terreno,  3 qto(s), WC, WC Emp, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444410874542",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.8028941,
-    "lng": -38.4964073
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787712835192",
    "uf": "CE",
    "cidade": "FORTALEZA",
@@ -940,27 +835,6 @@
     "fonte": "google",
     "lat": -3.8082764,
     "lng": -38.5132313
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787716815927",
-   "uf": "CE",
-   "cidade": "FORTALEZA",
-   "bairro": "JANGURUSSU",
-   "endereco": "RUA FRANCISCO LIMA E SILVA, N. 399, Apto 304, BL 8",
-   "preco": 107343.83,
-   "valor_avaliacao": 192000.0,
-   "desconto": 44.1,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 46.23 de área total, 38.40 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716815927",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.841506299999999,
-    "lng": -38.5124609
    },
    "geo_pendente": false
   },
@@ -986,48 +860,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787715858550",
-   "uf": "CE",
-   "cidade": "FORTALEZA",
-   "bairro": "JANGURUSSU",
-   "endereco": "RUA FRANCISCO LIMA E SILVA, N. 399, Apto 404, BL 03, TIPO A1, QD 21",
-   "preco": 95141.06,
-   "valor_avaliacao": 169000.0,
-   "desconto": 43.71,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 46.23 de área total, 38.40 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715858550",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.841506299999999,
-    "lng": -38.5124609
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787715202581",
-   "uf": "CE",
-   "cidade": "FORTALEZA",
-   "bairro": "MONDUBIM",
-   "endereco": "VIA COLETORA A, N. 1090, Apto 403,",
-   "preco": 112541.79,
-   "valor_avaliacao": 196000.0,
-   "desconto": 42.59,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 70.41 de área total, 44.28 de área privativa, 0.00 de área do terreno,  2 qto(s).",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715202581",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.8145464,
-    "lng": -38.5827254
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444408894823",
    "uf": "CE",
    "cidade": "FORTALEZA",
@@ -1038,34 +870,13 @@
    "desconto": 42.23,
    "financiamento": "Sim",
    "descricao": "Casa, 77.05 de área total, 77.05 de área privativa, 435.60 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408894823",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -3.8036184,
     "lng": -38.6286012
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787711111441",
-   "uf": "CE",
-   "cidade": "FORTALEZA",
-   "bairro": "SAPIRANGA-COITE",
-   "endereco": "RUA CORONEL OLEGARIO MEMORIA, N. 1362, Apto 404, BL 13 PAV 04 QD 67 AREA RESERVADA",
-   "preco": 99146.99,
-   "valor_avaliacao": 171600.0,
-   "desconto": 42.23,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 44.28 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711111441",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.8012398,
-    "lng": -38.6157724
    },
    "geo_pendente": false
   },
@@ -1164,7 +975,7 @@
    "desconto": 41.07,
    "financiamento": "Sim",
    "descricao": "Casa, 74.60 de área total, 74.60 de área privativa, 75.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429946920",
    "tipo": "casa",
    "geo": {
@@ -1206,7 +1017,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 0.00 de área total, 44.28 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715760819",
    "tipo": "apartamento",
    "geo": {
@@ -1238,27 +1049,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787716577120",
-   "uf": "CE",
-   "cidade": "FORTALEZA",
-   "bairro": "CAJAZEIRAS",
-   "endereco": "RUA A, N. 255, Apto 002, BL 17 TERREO",
-   "preco": 103704.06,
-   "valor_avaliacao": 175000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 71.24 de área total, 44.28 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716577120",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.8026526,
-    "lng": -38.5197618
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787715592800",
    "uf": "CE",
    "cidade": "FORTALEZA",
@@ -1269,7 +1059,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 89.33 de área total, 44.28 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715592800",
    "tipo": "apartamento",
    "geo": {
@@ -1395,7 +1185,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 74.77 de área total, 38.40 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716813940",
    "tipo": "apartamento",
    "geo": {
@@ -1416,7 +1206,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 0.00 de área total, 44.83 de área privativa, 0.00 de área do terreno, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713752606",
    "tipo": "apartamento",
    "geo": {
@@ -1626,34 +1416,13 @@
    "desconto": 38.24,
    "financiamento": "Sim",
    "descricao": "Apartamento, 71.24 de área total, 44.28 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787702024436",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -3.8026526,
     "lng": -38.5197618
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8103500004875",
-   "uf": "CE",
-   "cidade": "FORTALEZA",
-   "bairro": "PASSARE",
-   "endereco": "RUA CRISANTO ARRUDA, N. 785, Apto 004, BL I",
-   "preco": 108080.77,
-   "valor_avaliacao": 175000.0,
-   "desconto": 38.24,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 67.58 de área total, 53.66 de área privativa, 0.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8103500004875",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.8163729,
-    "lng": -38.5239276
    },
    "geo_pendente": false
   },
@@ -1801,6 +1570,27 @@
     "fonte": "google",
     "lat": -3.7743923,
     "lng": -38.6138904
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555534290038",
+   "uf": "CE",
+   "cidade": "FORTALEZA",
+   "bairro": "PARQUE SANTA ROSA",
+   "endereco": "RUA PACAVIRA, N. 621, Apto 203, BL-B",
+   "preco": 159970.55,
+   "valor_avaliacao": 196000.0,
+   "desconto": 18.39,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 67.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555534290038",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.8214971,
+    "lng": -38.5892715
    },
    "geo_pendente": false
   },
@@ -1969,27 +1759,6 @@
     "fonte": "google",
     "lat": -3.812386799999999,
     "lng": -38.551778
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555534290038",
-   "uf": "CE",
-   "cidade": "FORTALEZA",
-   "bairro": "PARQUE SANTA ROSA",
-   "endereco": "RUA PACAVIRA, N. 621, Apto 203, BL-B",
-   "preco": 196000.0,
-   "valor_avaliacao": 196000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 67.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555534290038",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.8214971,
-    "lng": -38.5892715
    },
    "geo_pendente": false
   },
@@ -2214,7 +1983,7 @@
    "desconto": 79.29,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 53.14 de área privativa, 141.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405197455",
    "tipo": "casa",
    "geo": {
@@ -2225,44 +1994,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8444425462014",
+   "id": "8444427954178",
    "uf": "CE",
    "cidade": "HORIZONTE",
-   "bairro": "ALTO DA ESTRELA",
-   "endereco": "FRANCISCO GILDO FEITOSA, N. 64, LT 5B",
-   "preco": 43905.08,
-   "valor_avaliacao": 196000.0,
-   "desconto": 77.6,
+   "bairro": "DISTRITO DOURADO",
+   "endereco": "RUA GRECIA, N. 36-C,",
+   "preco": 37464.05,
+   "valor_avaliacao": 149000.0,
+   "desconto": 74.86,
    "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 86.36 de área privativa, 186.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "descricao": "Casa, 0.00 de área total, 60.70 de área privativa, 692.08 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425462014",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427954178",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -4.1164544,
-    "lng": -38.4822853
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444432220829",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "VERTENTE",
-   "endereco": "RUA TURQUIA, N. 76-D, Apto 0, 0",
-   "preco": 45326.95,
-   "valor_avaliacao": 178000.0,
-   "desconto": 74.54,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 66.15 de área privativa, 932.04 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444432220829",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.0944445,
-    "lng": -38.4496392
+    "lat": -3.794499,
+    "lng": -38.5677279
    },
    "geo_pendente": false
   },
@@ -2277,7 +2025,7 @@
    "desconto": 74.01,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 76.17 de área privativa, 198.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411837193",
    "tipo": "casa",
    "geo": {
@@ -2298,7 +2046,7 @@
    "desconto": 73.71,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 60.70 de área privativa, 232.66 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444419217151",
    "tipo": "casa",
    "geo": {
@@ -2319,7 +2067,7 @@
    "desconto": 73.71,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 61.07 de área privativa, 228.78 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444419253484",
    "tipo": "casa",
    "geo": {
@@ -2340,55 +2088,13 @@
    "desconto": 72.38,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 63.53 de área privativa, 396.00 de área do terreno, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429392088",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.1208099,
     "lng": -38.53136689999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444427954178",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "DISTRITO DOURADO",
-   "endereco": "RUA GRECIA, N. 36-C,",
-   "preco": 41347.35,
-   "valor_avaliacao": 149000.0,
-   "desconto": 72.26,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 60.70 de área privativa, 692.08 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427954178",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.794499,
-    "lng": -38.5677279
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444428617671",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "VERTENTE",
-   "endereco": "RUA J, N. 135, CS A",
-   "preco": 43023.59,
-   "valor_avaliacao": 154000.0,
-   "desconto": 72.07,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 66.15 de área privativa, 116.50 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428617671",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.0939418,
-    "lng": -38.4486779
    },
    "geo_pendente": false
   },
@@ -2403,139 +2109,13 @@
    "desconto": 71.71,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 66.15 de área privativa, 932.04 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429933348",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.0998348,
     "lng": -38.4948697
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444430079959",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "VERTENTE",
-   "endereco": "RUA L, N. 136-E, LT 02, QD 01",
-   "preco": 45270.37,
-   "valor_avaliacao": 160000.0,
-   "desconto": 71.71,
-   "financiamento": "Não",
-   "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 116.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430079959",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -19.9088394,
-    "lng": -43.93097150000001
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444412796482",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "HORIZONTE",
-   "endereco": "RUA JUVENAL SEMEAO, N. 364, CS A",
-   "preco": 37597.78,
-   "valor_avaliacao": 130000.0,
-   "desconto": 71.08,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 62.19 de área privativa, 272.36 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412796482",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.119454,
-    "lng": -38.5278052
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444409827224",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "CATOLE",
-   "endereco": "RUA JOSE MARTINS DE SOUSA, N. 222, CSA GEMINADA",
-   "preco": 51029.03,
-   "valor_avaliacao": 172081.16,
-   "desconto": 70.35,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 76.25 de área privativa, 352.37 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409827224",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.0922744,
-    "lng": -38.5039549
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444426465505",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "CENTRO",
-   "endereco": "RUA NORUEGA, N. 224-A, LT 76",
-   "preco": 41939.16,
-   "valor_avaliacao": 138000.0,
-   "desconto": 69.61,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 66.70 de área privativa, 231.00 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426465505",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.0926916,
-    "lng": -38.4450971
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444404455035",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "VERTENTE",
-   "endereco": "AVENIDA MARINA FERREIRA DE ALMEIDA, N. 5297-A,  CS A",
-   "preco": 25603.83,
-   "valor_avaliacao": 84000.0,
-   "desconto": 69.52,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 53.14 de área privativa, 282.00 de área do terreno.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404455035",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.0946597,
-    "lng": -38.4518864
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444409727947",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "VERTENTE",
-   "endereco": "RUA MINISTRO JUAREZ TAVORA, N. 38,",
-   "preco": 46096.71,
-   "valor_avaliacao": 150000.0,
-   "desconto": 69.27,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 105.70 de área privativa, 396.00 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409727947",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.0770473,
-    "lng": -38.4615188
    },
    "geo_pendente": false
   },
@@ -2550,7 +2130,7 @@
    "desconto": 69.27,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 66.15 de área privativa, 932.04 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429507705",
    "tipo": "casa",
    "geo": {
@@ -2571,7 +2151,7 @@
    "desconto": 69.27,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 66.15 de área privativa, 402.84 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429969237",
    "tipo": "casa",
    "geo": {
@@ -2592,7 +2172,7 @@
    "desconto": 69.27,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 66.15 de área privativa, 932.04 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444431314242",
    "tipo": "casa",
    "geo": {
@@ -2613,55 +2193,13 @@
    "desconto": 68.88,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 66.15 de área privativa, 402.84 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428659382",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.0939418,
     "lng": -38.4486779
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555525204493",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "VERTENTE",
-   "endereco": "RUA SDO 01, N. 124,",
-   "preco": 37709.74,
-   "valor_avaliacao": 115000.0,
-   "desconto": 67.21,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 53.14 de área privativa, 282.00 de área do terreno.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555525204493",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.4983977,
-    "lng": -39.3206241
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444429919442",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "PLANALTO DA GALILÉIA",
-   "endereco": "RUA JUVENAL SEMEÃO, N. 567, CS B",
-   "preco": 59756.88,
-   "valor_avaliacao": 176000.0,
-   "desconto": 66.05,
-   "financiamento": "Não",
-   "descricao": "Casa, 63.53 de área total, 63.53 de área privativa, 396.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429919442",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.1193783,
-    "lng": -38.5273773
    },
    "geo_pendente": false
   },
@@ -2676,7 +2214,7 @@
    "desconto": 63.69,
    "financiamento": "Não",
    "descricao": "Casa, 72.16 de área total, 72.16 de área privativa, 548.33 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428290931",
    "tipo": "casa",
    "geo": {
@@ -2697,34 +2235,13 @@
    "desconto": 63.69,
    "financiamento": "Não",
    "descricao": "Casa, 60.70 de área total, 60.70 de área privativa, 115.28 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427058911",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.1001578,
     "lng": -38.4650946
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444432101889",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "VERTENTE",
-   "endereco": "RUA TURQUIA, N. 76, E",
-   "preco": 56293.86,
-   "valor_avaliacao": 155000.0,
-   "desconto": 63.69,
-   "financiamento": "Não",
-   "descricao": "Casa, 468.99 de área total, 66.15 de área privativa, 492.84 de área do terreno,  4 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444432101889",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.0869782,
-    "lng": -38.47579289999999
    },
    "geo_pendente": false
   },
@@ -2739,34 +2256,13 @@
    "desconto": 63.62,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 63.53 de área privativa, 198.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429091819",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.1193694,
     "lng": -38.5273267
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444426925204",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "BAIRRO CARNAUBAL",
-   "endereco": "RUA CROACIA, N. 53-B, LT 02 QD 01",
-   "preco": 50282.78,
-   "valor_avaliacao": 130000.0,
-   "desconto": 61.33,
-   "financiamento": "Não",
-   "descricao": "Casa, 60.70 de área total, 60.70 de área privativa, 115.50 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426925204",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.0998348,
-    "lng": -38.4948697
    },
    "geo_pendente": false
   },
@@ -2781,34 +2277,13 @@
    "desconto": 60.89,
    "financiamento": "Não",
    "descricao": "Casa, 60.70 de área total, 60.70 de área privativa, 231.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426116292",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.162546799999999,
     "lng": -40.9414761
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444413676375",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "MAL COZINHADO",
-   "endereco": "RUA MARIA DO CARMO DE SOUSA, N. 63, TERRENO 09",
-   "preco": 47018.64,
-   "valor_avaliacao": 115000.0,
-   "desconto": 59.12,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 89.11 de área privativa, 250.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413676375",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.0763497,
-    "lng": -38.4776549
    },
    "geo_pendente": false
   },
@@ -2844,7 +2319,7 @@
    "desconto": 57.56,
    "financiamento": "Sim",
    "descricao": "Casa, 468.99 de área total, 66.15 de área privativa, 932.04 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429494816",
    "tipo": "casa",
    "geo": {
@@ -2865,7 +2340,7 @@
    "desconto": 57.56,
    "financiamento": "Sim",
    "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 125.43 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444432790676",
    "tipo": "casa",
    "geo": {
@@ -2928,34 +2403,13 @@
    "desconto": 55.31,
    "financiamento": "Não",
    "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 402.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444431387223",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.0998348,
     "lng": -38.4948697
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444428611894",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "DIADEMA",
-   "endereco": "RUA PROFESSORA ZULEIDE BEZERRA DE CARVAL, N. 610 T, LT 03",
-   "preco": 79449.49,
-   "valor_avaliacao": 175500.0,
-   "desconto": 54.73,
-   "financiamento": "Sim",
-   "descricao": "Casa, 77.52 de área total, 77.52 de área privativa, 287.87 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428611894",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.0934458,
-    "lng": -38.4775156
    },
    "geo_pendente": false
   },
@@ -2970,7 +2424,7 @@
    "desconto": 54.73,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 108.91 de área privativa, 210.96 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409068820",
    "tipo": "casa",
    "geo": {
@@ -2991,7 +2445,7 @@
    "desconto": 54.73,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 66.15 de área privativa, 50.35 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429890797",
    "tipo": "casa",
    "geo": {
@@ -3012,7 +2466,7 @@
    "desconto": 54.73,
    "financiamento": "Não",
    "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 134.64 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434341470",
    "tipo": "casa",
    "geo": {
@@ -3044,27 +2498,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444415106525",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "ALTO DA ESTRELA",
-   "endereco": "RUA ROMAO RAMALHO DA SILVA, N. 768A, LT 01",
-   "preco": 74161.76,
-   "valor_avaliacao": 156434.45,
-   "desconto": 52.6,
-   "financiamento": "Sim",
-   "descricao": "Casa, 83.17 de área total, 83.17 de área privativa, 312.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415106525",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.1337205,
-    "lng": -38.48697
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444406435732",
    "uf": "CE",
    "cidade": "HORIZONTE",
@@ -3075,7 +2508,7 @@
    "desconto": 52.59,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 53.14 de área privativa, 264.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406435732",
    "tipo": "casa",
    "geo": {
@@ -3117,7 +2550,7 @@
    "desconto": 52.34,
    "financiamento": "Não",
    "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 116.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430156961",
    "tipo": "casa",
    "geo": {
@@ -3138,7 +2571,7 @@
    "desconto": 51.91,
    "financiamento": "Sim",
    "descricao": "Casa, 63.53 de área total, 63.53 de área privativa, 198.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428388621",
    "tipo": "casa",
    "geo": {
@@ -3159,7 +2592,7 @@
    "desconto": 51.84,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 1218.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10189480",
    "tipo": "terreno",
    "geo": {
@@ -3191,27 +2624,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444412851270",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "PLANALTO DA GALILÉIA",
-   "endereco": "RUA JUVENAL SEMEAO, N. 556, CS A",
-   "preco": 111987.91,
-   "valor_avaliacao": 231604.51,
-   "desconto": 51.65,
-   "financiamento": "Sim",
-   "descricao": "Casa, 75.98 de área total, 75.98 de área privativa, 396.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412851270",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.1193824,
-    "lng": -38.52740050000001
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444411961994",
    "uf": "CE",
    "cidade": "HORIZONTE",
@@ -3222,7 +2634,7 @@
    "desconto": 51.11,
    "financiamento": "Não",
    "descricao": "Casa, 75.98 de área total, 75.98 de área privativa, 396.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411961994",
    "tipo": "casa",
    "geo": {
@@ -3243,7 +2655,7 @@
    "desconto": 51.11,
    "financiamento": "Não",
    "descricao": "Casa, 63.53 de área total, 63.53 de área privativa, 132.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434382699",
    "tipo": "casa",
    "geo": {
@@ -3327,7 +2739,7 @@
    "desconto": 50.49,
    "financiamento": "Sim",
    "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 132.64 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429328320",
    "tipo": "casa",
    "geo": {
@@ -3348,13 +2760,34 @@
    "desconto": 50.49,
    "financiamento": "Sim",
    "descricao": "Casa, 468.99 de área total, 66.15 de área privativa, 66.15 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430050144",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.0939301,
     "lng": -38.449129
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444418479080",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "ALTO DA ESTRELA",
+   "endereco": "RUA ROMAO RAMALHO DA SILVA, N. 810A,  LT 05",
+   "preco": 66141.2,
+   "valor_avaliacao": 133000.0,
+   "desconto": 50.27,
+   "financiamento": "Não",
+   "descricao": "Casa, 83.17 de área total, 83.17 de área privativa, 137.50 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444418479080",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.136025099999999,
+    "lng": -38.488144
    },
    "geo_pendente": false
   },
@@ -3411,7 +2844,7 @@
    "desconto": 49.46,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 152.38 de área privativa, 321.27 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433931192",
    "tipo": "casa",
    "geo": {
@@ -3474,34 +2907,13 @@
    "desconto": 48.32,
    "financiamento": "Sim",
    "descricao": "Casa, 60.70 de área total, 60.70 de área privativa, 115.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426940238",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.0935156,
     "lng": -38.4447217
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444408849372",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "NOVO DIADEMA",
-   "endereco": "RUA PROFESSORA MARIA OZELIA COSTA, N. 1120,",
-   "preco": 84518.8,
-   "valor_avaliacao": 163000.0,
-   "desconto": 48.15,
-   "financiamento": "Sim",
-   "descricao": "Casa, 107.72 de área total, 107.72 de área privativa, 197.51 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408849372",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.089695,
-    "lng": -38.4792839
    },
    "geo_pendente": false
   },
@@ -3537,34 +2949,13 @@
    "desconto": 48.15,
    "financiamento": "Sim",
    "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 113.13 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435683722",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.093184,
     "lng": -38.4504171
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444434428400",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "OLHO D'AGUA",
-   "endereco": "RUA PALMACIA, N. 53, QD 03 CS B",
-   "preco": 86074.36,
-   "valor_avaliacao": 166000.0,
-   "desconto": 48.15,
-   "financiamento": "Sim",
-   "descricao": "Casa, 76.96 de área total, 76.96 de área privativa, 144.47 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434428400",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.0855597,
-    "lng": -38.48338270000001
    },
    "geo_pendente": false
   },
@@ -3579,7 +2970,7 @@
    "desconto": 48.15,
    "financiamento": "Sim",
    "descricao": "Casa, 73.13 de área total, 73.13 de área privativa, 265.71 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435921402",
    "tipo": "casa",
    "geo": {
@@ -3600,7 +2991,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 280.33 de área total, 81.79 de área privativa, 152.45 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428163360",
    "tipo": "casa",
    "geo": {
@@ -3621,7 +3012,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 72.16 de área total, 72.16 de área privativa, 548.33 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428273611",
    "tipo": "casa",
    "geo": {
@@ -3642,7 +3033,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 388.58 de área total, 60.70 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428373551",
    "tipo": "casa",
    "geo": {
@@ -3663,7 +3054,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 72.30 de área total, 72.30 de área privativa, 135.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426499973",
    "tipo": "casa",
    "geo": {
@@ -3684,7 +3075,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 463.89 de área total, 71.71 de área privativa, 392.18 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429344814",
    "tipo": "casa",
    "geo": {
@@ -3705,7 +3096,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 75.68 de área total, 75.68 de área privativa, 168.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s).",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444403762520",
    "tipo": "casa",
    "geo": {
@@ -3726,7 +3117,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 74.42 de área total, 74.42 de área privativa, 360.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412460298",
    "tipo": "casa",
    "geo": {
@@ -3747,7 +3138,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 468.99 de área total, 66.15 de área privativa, 932.04 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429120983",
    "tipo": "casa",
    "geo": {
@@ -3768,7 +3159,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 932.04 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429323981",
    "tipo": "casa",
    "geo": {
@@ -3789,7 +3180,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 116.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444431522538",
    "tipo": "casa",
    "geo": {
@@ -3810,7 +3201,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 66.15 de área privativa, 113.13 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435655079",
    "tipo": "casa",
    "geo": {
@@ -3831,7 +3222,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 258.22 de área do terreno,  2 qto(s), 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435915399",
    "tipo": "casa",
    "geo": {
@@ -3852,7 +3243,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 226.26 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444436169089",
    "tipo": "casa",
    "geo": {
@@ -3873,7 +3264,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 108.77 de área privativa, 203.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409384950",
    "tipo": "casa",
    "geo": {
@@ -3894,7 +3285,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 64.50 de área total, 64.50 de área privativa, 136.35 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434066266",
    "tipo": "casa",
    "geo": {
@@ -3978,34 +3369,13 @@
    "desconto": 47.12,
    "financiamento": "Sim",
    "descricao": "Casa, 73.71 de área total, 73.71 de área privativa, 258.22 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435793293",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.093184,
     "lng": -38.4504171
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444422661431",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "ZUMBI",
-   "endereco": "RUA JOSE FRANCISCO DE SOUSA, N. 894,",
-   "preco": 65749.83,
-   "valor_avaliacao": 124000.0,
-   "desconto": 46.98,
-   "financiamento": "Sim",
-   "descricao": "Casa, 50.40 de área total, 49.11 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444422661431",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.1165421,
-    "lng": -38.4789023
    },
    "geo_pendente": false
   },
@@ -4041,7 +3411,7 @@
    "desconto": 46.57,
    "financiamento": "Sim",
    "descricao": "Casa, 82.60 de área total, 82.60 de área privativa, 3188.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428336400",
    "tipo": "casa",
    "geo": {
@@ -4062,7 +3432,7 @@
    "desconto": 46.57,
    "financiamento": "Sim",
    "descricao": "Casa, 75.00 de área total, 75.00 de área privativa, 126.30 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434884848",
    "tipo": "casa",
    "geo": {
@@ -4178,6 +3548,195 @@
    "geo_pendente": false
   },
   {
+   "id": "8444427980527",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "CARNAUBAL - DOURADO",
+   "endereco": "RUA GRÉCIA, N. 68-D, CS 68-D LT 05 QD 01",
+   "preco": 78448.21,
+   "valor_avaliacao": 144000.0,
+   "desconto": 45.53,
+   "financiamento": "Não",
+   "descricao": "Casa, 430.74 de área total, 60.70 de área privativa, 370.04 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427980527",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.162546799999999,
+    "lng": -40.9414761
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444421866692",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "VERTENTE",
+   "endereco": "RUA PROJETADA, N. 146, CS A",
+   "preco": 75724.32,
+   "valor_avaliacao": 139000.0,
+   "desconto": 45.53,
+   "financiamento": "Não",
+   "descricao": "Casa, 60.15 de área total, 60.15 de área privativa, 298.20 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444421866692",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.0998348,
+    "lng": -38.4948697
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444433371022",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "VERTENTE",
+   "endereco": "RUA M, N. 122B, LT 02 QD 01",
+   "preco": 82261.67,
+   "valor_avaliacao": 151000.0,
+   "desconto": 45.53,
+   "financiamento": "Não",
+   "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 116.50 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433371022",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.8043315,
+    "lng": -38.5504919
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444433816806",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "VERTENTE",
+   "endereco": "RUA M, N. 122-F, LT 02 QD 01",
+   "preco": 82261.67,
+   "valor_avaliacao": 151000.0,
+   "desconto": 45.53,
+   "financiamento": "Não",
+   "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 116.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433816806",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.8043315,
+    "lng": -38.5504919
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444434127001",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "VERTENTE",
+   "endereco": "RUA M, N. 166H, LT 01 QD 01",
+   "preco": 82261.67,
+   "valor_avaliacao": 151000.0,
+   "desconto": 45.53,
+   "financiamento": "Não",
+   "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 116.50 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434127001",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.093184,
+    "lng": -38.4504171
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444434425410",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "VERTENTE",
+   "endereco": "RUA M, N. 166F, LT 01 QD 01",
+   "preco": 76269.1,
+   "valor_avaliacao": 140000.0,
+   "desconto": 45.53,
+   "financiamento": "Não",
+   "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 125.66 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434425410",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.093184,
+    "lng": -38.4504171
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444435771958",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "VERTENTE",
+   "endereco": "RUA M, N. SN, 197A LT 01",
+   "preco": 76269.1,
+   "valor_avaliacao": 140000.0,
+   "desconto": 45.53,
+   "financiamento": "Não",
+   "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 121.36 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435771958",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.0920033,
+    "lng": -38.4503104
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444415153205",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "ALTO DA ESTRELA",
+   "endereco": "RUA MARIA LUCIANA DA SILVA, N. 141, CS A",
+   "preco": 81716.89,
+   "valor_avaliacao": 150000.0,
+   "desconto": 45.53,
+   "financiamento": "Não",
+   "descricao": "Casa, 74.86 de área total, 74.86 de área privativa, 396.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415153205",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.1079634,
+    "lng": -38.5046225
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444408761840",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "BUENOS AIRES",
+   "endereco": "RUA RAFAEL SANTOS, N. 1390, LT 10",
+   "preco": 87704.0,
+   "valor_avaliacao": 160000.0,
+   "desconto": 45.19,
+   "financiamento": "Não",
+   "descricao": "Casa, 74.28 de área total, 74.28 de área privativa, 182.00 de área do terreno, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408761840",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.094738599999999,
+    "lng": -38.5087616
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444418016004",
    "uf": "CE",
    "cidade": "HORIZONTE",
@@ -4195,6 +3754,27 @@
     "fonte": "google",
     "lat": -4.0869782,
     "lng": -38.47579289999999
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444415106525",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "ALTO DA ESTRELA",
+   "endereco": "RUA ROMAO RAMALHO DA SILVA, N. 768A, LT 01",
+   "preco": 86309.98,
+   "valor_avaliacao": 156434.45,
+   "desconto": 44.83,
+   "financiamento": "Não",
+   "descricao": "Casa, 83.17 de área total, 83.17 de área privativa, 312.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415106525",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.1337205,
+    "lng": -38.48697
    },
    "geo_pendente": false
   },
@@ -4272,7 +3852,7 @@
    "desconto": 43.71,
    "financiamento": "Sim",
    "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 116.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433328933",
    "tipo": "casa",
    "geo": {
@@ -4335,13 +3915,34 @@
    "desconto": 43.71,
    "financiamento": "Sim",
    "descricao": "Casa, 75.40 de área total, 75.40 de área privativa, 371.25 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415913420",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.0940496,
     "lng": -38.5070022
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444412851270",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "PLANALTO DA GALILÉIA",
+   "endereco": "RUA JUVENAL SEMEAO, N. 556, CS A",
+   "preco": 130452.64,
+   "valor_avaliacao": 231604.51,
+   "desconto": 43.68,
+   "financiamento": "Não",
+   "descricao": "Casa, 75.98 de área total, 75.98 de área privativa, 396.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412851270",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.1193824,
+    "lng": -38.52740050000001
    },
    "geo_pendente": false
   },
@@ -4377,7 +3978,7 @@
    "desconto": 43.42,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 73.53 de área privativa, 216.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407275739",
    "tipo": "casa",
    "geo": {
@@ -4482,7 +4083,7 @@
    "desconto": 42.59,
    "financiamento": "Sim",
    "descricao": "Casa, 76.90 de área total, 76.90 de área privativa, 123.98 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435686934",
    "tipo": "casa",
    "geo": {
@@ -4503,7 +4104,7 @@
    "desconto": 42.23,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 93.85 de área privativa, 219.36 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410164195",
    "tipo": "casa",
    "geo": {
@@ -4524,34 +4125,13 @@
    "desconto": 42.23,
    "financiamento": "Sim",
    "descricao": "Casa, 495.44 de área total, 71.71 de área privativa, 997.41 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429123370",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.0847641,
     "lng": -38.49105230000001
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444401877125",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "DIADEMA",
-   "endereco": "RUA ALMIR REIS DA LUZ, N. 173, LT 01",
-   "preco": 95333.65,
-   "valor_avaliacao": 165000.0,
-   "desconto": 42.23,
-   "financiamento": "Sim",
-   "descricao": "Casa, 91.95 de área total, 91.95 de área privativa, 201.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444401877125",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.0971624,
-    "lng": -38.4821198
    },
    "geo_pendente": false
   },
@@ -4566,7 +4146,7 @@
    "desconto": 42.23,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 66.15 de área privativa, 402.84 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430544023",
    "tipo": "casa",
    "geo": {
@@ -4587,7 +4167,7 @@
    "desconto": 42.23,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 66.15 de área privativa, 226.26 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435668227",
    "tipo": "casa",
    "geo": {
@@ -4608,7 +4188,7 @@
    "desconto": 42.23,
    "financiamento": "Sim",
    "descricao": "Apartamento, 45.89 de área total, 45.98 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555528384050",
    "tipo": "apartamento",
    "geo": {
@@ -4776,7 +4356,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 79.01 de área total, 79.01 de área privativa, 208.42 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427411719",
    "tipo": "casa",
    "geo": {
@@ -4797,7 +4377,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 67.36 de área total, 67.36 de área privativa, 728.07 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429139676",
    "tipo": "casa",
    "geo": {
@@ -4818,7 +4398,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 78.97 de área total, 78.97 de área privativa, 133.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434719375",
    "tipo": "casa",
    "geo": {
@@ -4839,7 +4419,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 83.42 de área total, 83.42 de área privativa, 144.48 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444438097573",
    "tipo": "casa",
    "geo": {
@@ -4860,7 +4440,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 468.95 de área total, 66.15 de área privativa, 402.80 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444432755200",
    "tipo": "casa",
    "geo": {
@@ -4881,7 +4461,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 116.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433617110",
    "tipo": "casa",
    "geo": {
@@ -4923,7 +4503,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 113.13 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444436580870",
    "tipo": "casa",
    "geo": {
@@ -5049,7 +4629,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 80.15 de área total, 80.15 de área privativa, 128.01 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444436643244",
    "tipo": "casa",
    "geo": {
@@ -5091,7 +4671,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 71.71 de área total, 71.71 de área privativa, 392.18 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429218150",
    "tipo": "casa",
    "geo": {
@@ -5112,7 +4692,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 66.15 de área privativa, 258.22 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444437976590",
    "tipo": "casa",
    "geo": {
@@ -5133,7 +4713,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 77.84 de área total, 77.84 de área privativa, 132.57 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435103661",
    "tipo": "casa",
    "geo": {
@@ -5154,7 +4734,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 94.85 de área total, 94.20 de área privativa, 193.80 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444437913970",
    "tipo": "casa",
    "geo": {
@@ -5182,6 +4762,27 @@
     "fonte": "google",
     "lat": -4.0974059,
     "lng": -38.4939807
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444425161570",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "LAGOINHA",
+   "endereco": "AVENIDA ENIR SANTOS, N. 1469 A,",
+   "preco": 131010.41,
+   "valor_avaliacao": 158000.0,
+   "desconto": 17.09,
+   "financiamento": "Não",
+   "descricao": "Casa, 71.92 de área total, 71.92 de área privativa, 127.83 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425161570",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.093732399999999,
+    "lng": -38.5098592
    },
    "geo_pendente": false
   },
@@ -5224,27 +4825,6 @@
     "fonte": "google",
     "lat": -4.0955445,
     "lng": -38.508402
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444425161570",
-   "uf": "CE",
-   "cidade": "HORIZONTE",
-   "bairro": "LAGOINHA",
-   "endereco": "AVENIDA ENIR SANTOS, N. 1469 A,",
-   "preco": 158000.0,
-   "valor_avaliacao": 158000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 71.92 de área total, 71.92 de área privativa, 127.83 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425161570",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.093732399999999,
-    "lng": -38.5098592
    },
    "geo_pendente": false
   },
@@ -5522,27 +5102,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444410323285",
-   "uf": "CE",
-   "cidade": "ITAITINGA",
-   "bairro": "PEDRAS",
-   "endereco": "RUA DONA FILISBELA BENVINDA GUIMARAES, N. 359, LOT PEDRAS BELAS",
-   "preco": 75305.5,
-   "valor_avaliacao": 130000.0,
-   "desconto": 42.08,
-   "financiamento": "Sim",
-   "descricao": "Casa, 0.00 de área total, 68.51 de área privativa, 575.95 de área do terreno.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410323285",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.892834399999999,
-    "lng": -38.5094932
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444413107249",
    "uf": "CE",
    "cidade": "ITAITINGA",
@@ -5585,27 +5144,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444411575105",
-   "uf": "CE",
-   "cidade": "ITAITINGA",
-   "bairro": "GERERAU",
-   "endereco": "RUA FRANCISCO DAMIÃO IRINEU, N. 75,",
-   "preco": 90746.77,
-   "valor_avaliacao": 155000.0,
-   "desconto": 41.46,
-   "financiamento": "Sim",
-   "descricao": "Casa, 74.79 de área total, 74.79 de área privativa, 300.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411575105",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.9005215,
-    "lng": -38.5213097
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444413947727",
    "uf": "CE",
    "cidade": "ITAITINGA",
@@ -5616,34 +5154,13 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 74.25 de área total, 74.25 de área privativa, 100.29 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413947727",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -3.8966472,
     "lng": -38.5117287
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444415608547",
-   "uf": "CE",
-   "cidade": "ITAITINGA",
-   "bairro": "JABUTI",
-   "endereco": "RUA FRANCISCA RODRIGUES, N. 49,",
-   "preco": 104296.65,
-   "valor_avaliacao": 176000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Casa, 81.60 de área total, 81.60 de área privativa, 169.62 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415608547",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.9329451,
-    "lng": -38.5060398
    },
    "geo_pendente": false
   },
@@ -5669,48 +5186,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444419711393",
-   "uf": "CE",
-   "cidade": "ITAITINGA",
-   "bairro": "PARQUE SANTO ANTONIO",
-   "endereco": "RUA LUIZ GONZAGA, N. 55, QD A LT 08",
-   "preco": 96000.33,
-   "valor_avaliacao": 162000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Casa, 80.58 de área total, 80.58 de área privativa, 129.33 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444419711393",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.6752584,
-    "lng": -43.5871208
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444424928311",
-   "uf": "CE",
-   "cidade": "ITAITINGA",
-   "bairro": "PARQUE GENEZARE",
-   "endereco": "RUA GUIOMAR DE OLIVEIRA, N. 276, LT 04, QD 26",
-   "preco": 94815.14,
-   "valor_avaliacao": 160000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Casa, 79.87 de área total, 79.87 de área privativa, 360.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424928311",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.9806879,
-    "lng": -38.5279706
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444412887577",
    "uf": "CE",
    "cidade": "ITAITINGA",
@@ -5721,7 +5196,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 70.00 de área total, 70.00 de área privativa, 350.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412887577",
    "tipo": "casa",
    "geo": {
@@ -5742,7 +5217,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 71.70 de área total, 71.70 de área privativa, 300.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414858760",
    "tipo": "casa",
    "geo": {
@@ -5837,27 +5312,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444422694372",
-   "uf": "CE",
-   "cidade": "ITAITINGA",
-   "bairro": "GERERAU",
-   "endereco": "RUA SABIA, N. 160, LT 03 QD 03",
-   "preco": 95407.73,
-   "valor_avaliacao": 161000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Casa, 73.26 de área total, 73.26 de área privativa, 125.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444422694372",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.775022399999999,
-    "lng": -38.5780679
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444426029900",
    "uf": "CE",
    "cidade": "ITAITINGA",
@@ -5868,7 +5322,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 63.91 de área total, 48.09 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426029900",
    "tipo": "apartamento",
    "geo": {
@@ -5889,7 +5343,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 53.11 de área total, 48.09 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426338341",
    "tipo": "apartamento",
    "geo": {
@@ -5910,7 +5364,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 50.16 de área total, 47.64 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428950206",
    "tipo": "apartamento",
    "geo": {
@@ -5931,7 +5385,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 50.16 de área total, 48.54 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429200405",
    "tipo": "apartamento",
    "geo": {
@@ -5952,7 +5406,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 59.73 de área total, 47.42 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429733985",
    "tipo": "apartamento",
    "geo": {
@@ -5973,34 +5427,13 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 56.53 de área total, 54.96 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430192119",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -3.920876299999999,
     "lng": -38.5398107
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444408100290",
-   "uf": "CE",
-   "cidade": "ITAITINGA",
-   "bairro": "BARROCAO",
-   "endereco": "RUA EDITE SOARES, N. 105,",
-   "preco": 94815.14,
-   "valor_avaliacao": 160000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Casa, 74.00 de área total, 74.00 de área privativa, 300.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408100290",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.901304099999999,
-    "lng": -38.5191426
    },
    "geo_pendente": false
   },
@@ -6015,55 +5448,13 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 52.03 de área total, 48.89 de área privativa, 0.00 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424696330",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -3.8993491,
     "lng": -38.5223413
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444425290388",
-   "uf": "CE",
-   "cidade": "ITAITINGA",
-   "bairro": "BARROCAO",
-   "endereco": "RUA FELICITÁ, N. 21, Apto 103, BL A TIPO C",
-   "preco": 93672.53,
-   "valor_avaliacao": 158071.86,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 50.62 de área total, 48.02 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425290388",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.897535,
-    "lng": -38.515457
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444419910957",
-   "uf": "CE",
-   "cidade": "ITAITINGA",
-   "bairro": "ANCURI",
-   "endereco": "RUA S, N. 276, LT 53 QD 06",
-   "preco": 123904.77,
-   "valor_avaliacao": 205000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Casa, 82.00 de área total, 82.00 de área privativa, 199.57 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444419910957",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.8874694,
-    "lng": -38.53157789999999
    },
    "geo_pendente": false
   },
@@ -6078,7 +5469,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 69.69 de área total, 69.69 de área privativa, 112.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416266879",
    "tipo": "casa",
    "geo": {
@@ -6141,76 +5532,13 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 68.00 de área total, 68.00 de área privativa, 300.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411150066",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -3.8974876,
     "lng": -38.5110866
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444421334550",
-   "uf": "CE",
-   "cidade": "ITAITINGA",
-   "bairro": "GERERAU",
-   "endereco": "RUA DARCILA FERREIRA SERPA (S.D.O), N. 74,",
-   "preco": 117860.63,
-   "valor_avaliacao": 195000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Casa, 68.03 de área total, 68.03 de área privativa, 148.47 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444421334550",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.9161176,
-    "lng": -38.5415171
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444430292156",
-   "uf": "CE",
-   "cidade": "ITAITINGA",
-   "bairro": "GERERAU",
-   "endereco": "RUA ANA MARIA FREIRE PITTA PINHEIRO, N. 230, QD H LT 01",
-   "preco": 120278.29,
-   "valor_avaliacao": 199000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Casa, 87.37 de área total, 87.37 de área privativa, 150.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430292156",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.9132482,
-    "lng": -38.5262936
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444430534605",
-   "uf": "CE",
-   "cidade": "ITAITINGA",
-   "bairro": "GERERAU",
-   "endereco": "RUA DINAMARCA, N. 200,",
-   "preco": 123904.77,
-   "valor_avaliacao": 205000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Casa, 84.81 de área total, 84.81 de área privativa, 156.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430534605",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.9058868,
-    "lng": -38.5300186
    },
    "geo_pendente": false
   },
@@ -6246,7 +5574,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 87.00 de área total, 87.00 de área privativa, 151.61 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425149570",
    "tipo": "casa",
    "geo": {
@@ -6278,27 +5606,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444418132774",
-   "uf": "CE",
-   "cidade": "ITAITINGA",
-   "bairro": "ANCURI",
-   "endereco": "RUA C, N. 50, LOTE 68 QUADRA 28",
-   "preco": 111168.79,
-   "valor_avaliacao": 180000.0,
-   "desconto": 38.24,
-   "financiamento": "Sim",
-   "descricao": "Casa, 90.00 de área total, 90.00 de área privativa, 163.99 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418132774",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.8818729,
-    "lng": -38.5348832
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1787702363770",
    "uf": "CE",
    "cidade": "ITAITINGA",
@@ -6309,7 +5616,7 @@
    "desconto": 37.06,
    "financiamento": "Sim",
    "descricao": "Apartamento, 65.02 de área total, 60.38 de área privativa, 0.00 de área do terreno, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787702363770",
    "tipo": "apartamento",
    "geo": {
@@ -7170,7 +6477,7 @@
    "desconto": 63.37,
    "financiamento": "Sim",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 4131.67 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10210708",
    "tipo": "terreno",
    "geo": {
@@ -7475,23 +6782,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8444422468852",
+   "id": "8555528115254",
    "uf": "CE",
    "cidade": "MARACANAU",
    "bairro": "PAJUCARA",
-   "endereco": "RUA SDO, N. 101, Apto 101, LT PQ ALTO DA BONANÇA",
-   "preco": 64954.45,
-   "valor_avaliacao": 155000.0,
-   "desconto": 58.1,
+   "endereco": "RUA JOAO FERREIRA DA COSTA, N. 25, Apto 15, PAV. TERREO TIPO B",
+   "preco": 67536.34,
+   "valor_avaliacao": 142201.0,
+   "desconto": 52.51,
    "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 51.37 de área privativa, 0.00 de área do terreno.",
+   "descricao": "Apartamento, 144.75 de área total, 52.97 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444422468852",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555528115254",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -3.862684099999999,
-    "lng": -38.5708939
+    "lat": -3.8632674,
+    "lng": -38.5909826
    },
    "geo_pendente": false
   },
@@ -7506,7 +6813,7 @@
    "desconto": 43.71,
    "financiamento": "Sim",
    "descricao": "Casa, 74.01 de área total, 74.01 de área privativa, 88.00 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407547364",
    "tipo": "casa",
    "geo": {
@@ -7527,7 +6834,7 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 70.20 de área total, 70.20 de área privativa, 100.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404690247",
    "tipo": "casa",
    "geo": {
@@ -7555,27 +6862,6 @@
     "fonte": "google",
     "lat": -3.8637946,
     "lng": -38.6248903
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444405094630",
-   "uf": "CE",
-   "cidade": "MARACANAU",
-   "bairro": "FURNA DA ONCA",
-   "endereco": "R 17 (ATUAL RUA RADIALISTA SILVANA ALBUQUERQUE), N. 193, LT 45 QD 20",
-   "preco": 117796.57,
-   "valor_avaliacao": 197000.0,
-   "desconto": 40.21,
-   "financiamento": "Sim",
-   "descricao": "Casa, 82.00 de área total, 82.00 de área privativa, 160.00 de área do terreno, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405094630",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.890628,
-    "lng": -38.634037
    },
    "geo_pendente": false
   },
@@ -7790,27 +7076,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444404604189",
-   "uf": "CE",
-   "cidade": "MARANGUAPE",
-   "bairro": "NOVO MARANGUAPE II",
-   "endereco": "RUA CAPITAO HOLDERMES VIEIRA, N. 742F, 203LOTEAMENTO NOVO MARANGUAPE",
-   "preco": 42983.64,
-   "valor_avaliacao": 121000.0,
-   "desconto": 64.48,
-   "financiamento": "Não",
-   "descricao": "Casa, 65.00 de área total, 65.00 de área privativa, 100.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404604189",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.8735518,
-    "lng": -38.66761940000001
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444420990804",
    "uf": "CE",
    "cidade": "MARANGUAPE",
@@ -7821,7 +7086,7 @@
    "desconto": 60.32,
    "financiamento": "Sim",
    "descricao": "Casa, 579.66 de área total, 579.66 de área privativa, 1080.00 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444420990804",
    "tipo": "casa",
    "geo": {
@@ -7849,27 +7114,6 @@
     "fonte": "google",
     "lat": -3.9133039,
     "lng": -38.6744404
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444406894940",
-   "uf": "CE",
-   "cidade": "MARANGUAPE",
-   "bairro": "NOVO MARAGUAPE",
-   "endereco": "RUA SOSSEGO, N. 10, TERRENO 11 QUADRA 148",
-   "preco": 97778.11,
-   "valor_avaliacao": 165000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Casa, 89.21 de área total, 89.21 de área privativa, 126.00 de área do terreno.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406894940",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.879922,
-    "lng": -38.6697763
    },
    "geo_pendente": false
   },
@@ -7905,7 +7149,7 @@
    "desconto": 53.67,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 311.20 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444421042489",
    "tipo": "terreno",
    "geo": {
@@ -7968,7 +7212,7 @@
    "desconto": 81.54,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 81.20 de área privativa, 150.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426831668",
    "tipo": "casa",
    "geo": {
@@ -7989,76 +7233,13 @@
    "desconto": 74.1,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 96.90 de área privativa, 150.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444421096234",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.1733126,
     "lng": -38.4637749
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444416540393",
-   "uf": "CE",
-   "cidade": "PACAJUS",
-   "bairro": "PEDRA BRANCA",
-   "endereco": "RUA NILCE DE OLIVEIRA, N. 304, TERRENO 05",
-   "preco": 54729.61,
-   "valor_avaliacao": 178000.0,
-   "desconto": 69.26,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 85.86 de área privativa, 150.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416540393",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.1653762,
-    "lng": -38.4770377
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444432291416",
-   "uf": "CE",
-   "cidade": "PACAJUS",
-   "bairro": "PEDRA BRANCA",
-   "endereco": "RUA JOSE SOARES DO NASCIMENTO, N. 261, QD 45",
-   "preco": 47409.48,
-   "valor_avaliacao": 132000.0,
-   "desconto": 64.09,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 78.00 de área privativa, 150.00 de área do terreno.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444432291416",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.1648897,
-    "lng": -38.4782161
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444425429637",
-   "uf": "CE",
-   "cidade": "PACAJUS",
-   "bairro": "PEDRA BRANCA",
-   "endereco": "RUA QUATRO, N. 233",
-   "preco": 43046.47,
-   "valor_avaliacao": 103083.37,
-   "desconto": 58.25,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 74.80 de área privativa, 150.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425429637",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.1672593,
-    "lng": -38.4778547
    },
    "geo_pendente": false
   },
@@ -8073,7 +7254,7 @@
    "desconto": 56.86,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 78.20 de área privativa, 150.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426130333",
    "tipo": "casa",
    "geo": {
@@ -8094,13 +7275,34 @@
    "desconto": 56.33,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 85.86 de área privativa, 210.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413618138",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.164282,
     "lng": -38.4768723
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444425429637",
+   "uf": "CE",
+   "cidade": "PACAJUS",
+   "bairro": "PEDRA BRANCA",
+   "endereco": "RUA QUATRO, N. 233",
+   "preco": 46691.81,
+   "valor_avaliacao": 103083.37,
+   "desconto": 54.71,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 74.80 de área privativa, 150.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425429637",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.1672593,
+    "lng": -38.4778547
    },
    "geo_pendente": false
   },
@@ -8178,7 +7380,7 @@
    "desconto": 48.15,
    "financiamento": "Sim",
    "descricao": "Casa, 84.12 de área total, 84.12 de área privativa, 164.79 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427308462",
    "tipo": "casa",
    "geo": {
@@ -8199,7 +7401,7 @@
    "desconto": 48.15,
    "financiamento": "Sim",
    "descricao": "Casa, 63.43 de área total, 63.43 de área privativa, 125.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435036042",
    "tipo": "casa",
    "geo": {
@@ -8241,7 +7443,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 61.51 de área total, 61.51 de área privativa, 125.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429226382",
    "tipo": "casa",
    "geo": {
@@ -8262,7 +7464,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 61.51 de área total, 61.51 de área privativa, 125.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429320621",
    "tipo": "casa",
    "geo": {
@@ -8283,7 +7485,7 @@
    "desconto": 46.57,
    "financiamento": "Sim",
    "descricao": "Casa, 91.02 de área total, 91.02 de área privativa, 150.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412885981",
    "tipo": "casa",
    "geo": {
@@ -8367,7 +7569,7 @@
    "desconto": 41.07,
    "financiamento": "Sim",
    "descricao": "Casa, 63.06 de área total, 63.06 de área privativa, 178.82 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429575620",
    "tipo": "casa",
    "geo": {
@@ -8409,7 +7611,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 83.48 de área total, 83.48 de área privativa, 175.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444421961520",
    "tipo": "casa",
    "geo": {
@@ -8451,7 +7653,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 73.55 de área privativa, 130.50 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444437102387",
    "tipo": "casa",
    "geo": {
@@ -8514,7 +7716,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 91.02 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444418830844",
    "tipo": "casa",
    "geo": {
@@ -8535,7 +7737,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Apartamento, 70.10 de área total, 58.80 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444438258771",
    "tipo": "apartamento",
    "geo": {
@@ -8640,7 +7842,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 70.00 de área total, 75.20 de área privativa, 435.60 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407892878",
    "tipo": "casa",
    "geo": {
@@ -8745,7 +7947,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Apartamento, 65.81 de área total, 54.09 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430439300",
    "tipo": "apartamento",
    "geo": {
@@ -8794,27 +7996,6 @@
     "fonte": "google",
     "lat": -3.8916147,
     "lng": -38.5923232
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444420343874",
-   "uf": "CE",
-   "cidade": "PACATUBA",
-   "bairro": "PAVUNA",
-   "endereco": "RUA ANTONIO GONZAGA, N. 427, LT 12 QD 176",
-   "preco": 160571.52,
-   "valor_avaliacao": 154000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 83.26 de área total, 83.26 de área privativa, 198.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444420343874",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.8881388,
-    "lng": -38.5943216
    },
    "geo_pendente": false
   },
@@ -8882,27 +8063,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444408944677",
-   "uf": "CE",
-   "cidade": "PARACURU",
-   "bairro": "PARQ NOVO PARACURU",
-   "endereco": "AVENIDA PAULO SA, N. 291,  QD 31 LT 01",
-   "preco": 25414.83,
-   "valor_avaliacao": 50000.0,
-   "desconto": 49.18,
-   "financiamento": "Não",
-   "descricao": "Terreno, 65.00 de área total, 65.00 de área privativa, 140.00 de área do terreno.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408944677",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.4302732,
-    "lng": -39.0388819
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444404568478",
    "uf": "CE",
    "cidade": "PARACURU",
@@ -8913,7 +8073,7 @@
    "desconto": 45.88,
    "financiamento": "Não",
    "descricao": "Terreno, 305.63 de área total, 0.00 de área privativa, 864.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444404568478",
    "tipo": "terreno",
    "geo": {
@@ -9008,6 +8168,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444433673800",
+   "uf": "CE",
+   "cidade": "PENAFORTE",
+   "bairro": "CENTRO",
+   "endereco": "RUA JOSIVALDO MATIAS LEITE, N. 132,",
+   "preco": 51999.77,
+   "valor_avaliacao": 104000.0,
+   "desconto": 50.01,
+   "financiamento": "Não",
+   "descricao": "Casa, 69.58 de área total, 69.58 de área privativa, 120.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433673800",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.8314904,
+    "lng": -39.0740022
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "10211799",
    "uf": "CE",
    "cidade": "PINDORETAMA",
@@ -9018,7 +8199,7 @@
    "desconto": 60.32,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 3154.80 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10211799",
    "tipo": "terreno",
    "geo": {
@@ -9060,7 +8241,7 @@
    "desconto": 52.6,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 83.40 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435692870",
    "tipo": "casa",
    "geo": {
@@ -9291,34 +8472,13 @@
    "desconto": 45.19,
    "financiamento": "Sim",
    "descricao": "Casa, 63.47 de área total, 63.47 de área privativa, 150.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713680249",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -3.6849508,
     "lng": -39.1293148
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787715840340",
-   "uf": "CE",
-   "cidade": "SAO GONCALO DO AMARANTE",
-   "bairro": "CENTRO",
-   "endereco": "RUA A, N. 70, 70, 050167",
-   "preco": 74291.77,
-   "valor_avaliacao": 135000.0,
-   "desconto": 44.97,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.30 de área total, 54.30 de área privativa, 150.00 de área do terreno, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715840340",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.4973511,
-    "lng": -38.9177847
    },
    "geo_pendente": false
   },
@@ -9333,7 +8493,7 @@
    "desconto": 43.71,
    "financiamento": "Sim",
    "descricao": "Casa, 58.31 de área total, 58.31 de área privativa, 150.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715685019",
    "tipo": "casa",
    "geo": {
@@ -9354,7 +8514,7 @@
    "desconto": 42.23,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 54.30 de área privativa, 150.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716353648",
    "tipo": "casa",
    "geo": {
@@ -9508,6 +8668,27 @@
     "fonte": "google",
     "lat": -6.0099225,
     "lng": -40.285192
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444428962913",
+   "uf": "CE",
+   "cidade": "TIANGUA",
+   "bairro": "GERALDO SARAIVA",
+   "endereco": "RUA PROJETADA 02, N. 94,",
+   "preco": 114234.15,
+   "valor_avaliacao": 189000.0,
+   "desconto": 39.56,
+   "financiamento": "Não",
+   "descricao": "Casa, 100.00 de área total, 100.00 de área privativa, 127.27 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428962913",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.7189001,
+    "lng": -40.9799121
    },
    "geo_pendente": false
   },

@@ -1,9 +1,9 @@
 {
  "uf": "MA",
- "data_geracao_caixa": "08/12/2026",
- "coletado_em": "09/12/2026 03:17",
+ "data_geracao_caixa": "09/12/2026",
+ "coletado_em": "10/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_MA.csv",
- "total": 170,
+ "total": 154,
  "colunas": [
   "id",
   "uf",
@@ -51,7 +51,7 @@
    "desconto": 54.21,
    "financiamento": "Não",
    "descricao": "Comercial, 0.00 de área total, 140.36 de área privativa, 207.93 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10214479",
    "tipo": "comercial",
    "geo": {
@@ -72,7 +72,7 @@
    "desconto": 54.21,
    "financiamento": "Sim",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 1409.40 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444406164366",
    "tipo": "terreno",
    "geo": {
@@ -93,7 +93,7 @@
    "desconto": 45.05,
    "financiamento": "Sim",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 3088.58 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444402740583",
    "tipo": "terreno",
    "geo": {
@@ -114,7 +114,7 @@
    "desconto": 44.24,
    "financiamento": "Sim",
    "descricao": "Casa, 346.46 de área total, 346.46 de área privativa, 330.00 de área do terreno,  4 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444421918996",
    "tipo": "casa",
    "geo": {
@@ -198,7 +198,7 @@
    "desconto": 50.37,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 300.00 de área privativa, 775.55 de área do terreno,  3 qto(s), WC, 3 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444406022693",
    "tipo": "casa",
    "geo": {
@@ -272,6 +272,48 @@
    "geo_pendente": false
   },
   {
+   "id": "8555538882746",
+   "uf": "MA",
+   "cidade": "BACABEIRA",
+   "bairro": "NOVA BACANEIRA",
+   "endereco": "AVENIDA JAPÃO, N. 200, Apto 403, BL 02",
+   "preco": 71080.9,
+   "valor_avaliacao": 124000.0,
+   "desconto": 42.68,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 57.00 de área total, 50.16 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555538882746",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -2.9722383,
+    "lng": -44.3172034
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787710535108",
+   "uf": "MA",
+   "cidade": "BACABEIRA",
+   "bairro": "NOVA BACABEIRA",
+   "endereco": "AVENIDA JAPÃO, N. 200, Apto 203, BLOCO 06",
+   "preco": 65921.81,
+   "valor_avaliacao": 115000.0,
+   "desconto": 42.68,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 57.00 de área total, 50.16 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710535108",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -2.9722383,
+    "lng": -44.3172034
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787720874215",
    "uf": "MA",
    "cidade": "BACABEIRA",
@@ -282,7 +324,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Apartamento, 57.00 de área total, 50.16 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787720874215",
    "tipo": "apartamento",
    "geo": {
@@ -303,7 +345,7 @@
    "desconto": 42.08,
    "financiamento": "Sim",
    "descricao": "Apartamento, 0.00 de área total, 50.16 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716789837",
    "tipo": "apartamento",
    "geo": {
@@ -331,27 +373,6 @@
     "fonte": "google",
     "lat": -2.9528127,
     "lng": -44.3246232
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444413289675",
-   "uf": "MA",
-   "cidade": "BALSAS",
-   "bairro": "POTOSI",
-   "endereco": "RUA RAIMUNDO D S. M.GOMES (AV.CONTORNO), N. 15, QUADRA 173 LOTE 15",
-   "preco": 278825.01,
-   "valor_avaliacao": 437500.0,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 158.43 de área privativa, 372.00 de área do terreno, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444413289675",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.5144098,
-    "lng": -46.0377454
    },
    "geo_pendente": false
   },
@@ -408,7 +429,7 @@
    "desconto": 49.61,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 79.95 de área privativa, 153.87 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415930597",
    "tipo": "casa",
    "geo": {
@@ -429,7 +450,7 @@
    "desconto": 68.24,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 500.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10211340",
    "tipo": "terreno",
    "geo": {
@@ -450,7 +471,7 @@
    "desconto": 65.82,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 500.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10211333",
    "tipo": "terreno",
    "geo": {
@@ -471,7 +492,7 @@
    "desconto": 48.77,
    "financiamento": "Sim",
    "descricao": "Casa, 192.52 de área total, 192.52 de área privativa, 1184.40 de área do terreno,  3 qto(s), a.serv, WC, 3 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444416787404",
    "tipo": "casa",
    "geo": {
@@ -597,7 +618,7 @@
    "desconto": 47.66,
    "financiamento": "Sim",
    "descricao": "Casa, 65.45 de área total, 65.45 de área privativa, 180.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444431292826",
    "tipo": "casa",
    "geo": {
@@ -618,7 +639,7 @@
    "desconto": 45.19,
    "financiamento": "Sim",
    "descricao": "Casa, 65.45 de área total, 65.45 de área privativa, 180.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433223023",
    "tipo": "casa",
    "geo": {
@@ -639,7 +660,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 65.45 de área total, 65.45 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429316535",
    "tipo": "casa",
    "geo": {
@@ -702,7 +723,7 @@
    "desconto": 52.73,
    "financiamento": "Não",
    "descricao": "Casa, 79.40 de área total, 59.50 de área privativa, 590.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444407328907",
    "tipo": "casa",
    "geo": {
@@ -755,6 +776,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444411802780",
+   "uf": "MA",
+   "cidade": "HUMBERTO DE CAMPOS",
+   "bairro": "CENTRO",
+   "endereco": "RUA 05 QUADRA 11           CONDO IRINEU FONSECA, N.  17,",
+   "preco": 96000.0,
+   "valor_avaliacao": 160000.0,
+   "desconto": 40.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 236.43 de área total, 69.25 de área privativa, 236.43 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411802780",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -2.6047774,
+    "lng": -43.4641491
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8152100051351",
    "uf": "MA",
    "cidade": "HUMBERTO DE CAMPOS",
@@ -772,48 +814,6 @@
     "fonte": "google",
     "lat": -2.6047951,
     "lng": -43.4638103
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444411802780",
-   "uf": "MA",
-   "cidade": "HUMBERTO DE CAMPOS",
-   "bairro": "CENTRO",
-   "endereco": "RUA 05 QUADRA 11           CONDO IRINEU FONSECA, N.  17,",
-   "preco": 160000.0,
-   "valor_avaliacao": 160000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 236.43 de área total, 69.25 de área privativa, 236.43 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411802780",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.6047774,
-    "lng": -43.4641491
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1555520413525",
-   "uf": "MA",
-   "cidade": "IMPERATRIZ",
-   "bairro": "VILA FIQUENE",
-   "endereco": "RUA PROJETADA I, N. SN, LT 02E QD 01C",
-   "preco": 111168.79,
-   "valor_avaliacao": 180000.0,
-   "desconto": 38.24,
-   "financiamento": "Sim",
-   "descricao": "Casa, 59.50 de área total, 59.50 de área privativa, 170.00 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555520413525",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.5425778,
-    "lng": -47.4458604
    },
    "geo_pendente": false
   },
@@ -954,7 +954,7 @@
    "desconto": 46.58,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 138.27 de área privativa, 184.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444420808206",
    "tipo": "casa",
    "geo": {
@@ -1122,7 +1122,7 @@
    "desconto": 66.42,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 3852.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10211058",
    "tipo": "terreno",
    "geo": {
@@ -1154,69 +1154,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787715509482",
-   "uf": "MA",
-   "cidade": "RAPOSA",
-   "bairro": "CAÚRA",
-   "endereco": "RUA 2 - ESTRADA CAVU, N. SN, LOTE 36 QUADRA 07",
-   "preco": 122091.53,
-   "valor_avaliacao": 202000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Casa, 44.18 de área total, 41.81 de área privativa, 125.60 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715509482",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.446909,
-    "lng": -44.1239556
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787715791005",
-   "uf": "MA",
-   "cidade": "RAPOSA",
-   "bairro": "RAPOSA",
-   "endereco": "ESTRADA CAVU, N. 38, QD 05",
-   "preco": 122091.53,
-   "valor_avaliacao": 202000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Casa, 44.18 de área total, 41.81 de área privativa, 125.60 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715791005",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.445535,
-    "lng": -44.10595259999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444412705665",
-   "uf": "MA",
-   "cidade": "SANTA HELENA",
-   "bairro": "SÃO BRAZ",
-   "endereco": "TRAVESSA DA ALEGRIA, N. 689, ZN 23",
-   "preco": 91248.79,
-   "valor_avaliacao": 157930.07,
-   "desconto": 42.23,
-   "financiamento": "Sim",
-   "descricao": "Casa, 66.00 de área total, 66.00 de área privativa, 91.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412705665",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.2354626,
-    "lng": -45.30622779999999
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444412642892",
    "uf": "MA",
    "cidade": "SANTA INES",
@@ -1234,27 +1171,6 @@
     "fonte": "google",
     "lat": -3.6570317,
     "lng": -45.3517044
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444408749051",
-   "uf": "MA",
-   "cidade": "SANTA INES",
-   "bairro": "CENTRO",
-   "endereco": "RUA PROJETADA 01, N. 42, LT 01 QD C",
-   "preco": 125727.3,
-   "valor_avaliacao": 235000.0,
-   "desconto": 46.5,
-   "financiamento": "Não",
-   "descricao": "Casa, 225.00 de área total, 225.00 de área privativa, 112.50 de área do terreno,  5 qto(s), a.serv, WC, 3 sala(s), Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444408749051",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.6608491,
-    "lng": -45.3735833
    },
    "geo_pendente": false
   },
@@ -1637,27 +1553,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1555527007298",
-   "uf": "MA",
-   "cidade": "SAO LUIS",
-   "bairro": "SAO FRANCISCO",
-   "endereco": "AVENIDA MARECHAL CASTELO BRANCO, N. 333, QD 10, LTS 01 E 16 A 20, SL 401",
-   "preco": 66421.37,
-   "valor_avaliacao": 137000.0,
-   "desconto": 51.52,
-   "financiamento": "Não",
-   "descricao": "Sala, 0.00 de área total, 31.04 de área privativa, 0.00 de área do terreno, 1 sala(s).",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555527007298",
-   "tipo": "sala",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.4945167,
-    "lng": -44.2306899
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "10011938",
    "uf": "MA",
    "cidade": "SAO LUIS",
@@ -1675,27 +1570,6 @@
     "fonte": "google",
     "lat": -2.5723146,
     "lng": -44.29687939999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444411635469",
-   "uf": "MA",
-   "cidade": "SAO LUIS",
-   "bairro": "ALTO DO CUTIM",
-   "endereco": "AVENIDA SANTOS DUMONT, N. SN, Apto 303, BL 11",
-   "preco": 85383.81,
-   "valor_avaliacao": 158000.0,
-   "desconto": 45.96,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 61.68 de área total, 56.14 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, WC Emp, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411635469",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.5616134,
-    "lng": -44.2389513
    },
    "geo_pendente": false
   },
@@ -1738,27 +1612,6 @@
     "fonte": "google",
     "lat": -2.5932536,
     "lng": -44.1921909
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444410486524",
-   "uf": "MA",
-   "cidade": "SAO LUIS",
-   "bairro": "APEADOURO",
-   "endereco": "RUA BASSON, N. 179,",
-   "preco": 129031.78,
-   "valor_avaliacao": 205000.0,
-   "desconto": 37.06,
-   "financiamento": "Sim",
-   "descricao": "Casa, 92.00 de área total, 92.00 de área privativa, 110.20 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410486524",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.5414069,
-    "lng": -44.27879900000001
    },
    "geo_pendente": false
   },
@@ -2078,27 +1931,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444410146103",
-   "uf": "MA",
-   "cidade": "TIMON",
-   "bairro": "CENTRO",
-   "endereco": "RUA WALTER MARTINS, N. 390, QD B, LT 20 E 22,",
-   "preco": 28755.07,
-   "valor_avaliacao": 55000.0,
-   "desconto": 47.72,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 69.65 de área privativa, 160.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410146103",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0858001,
-    "lng": -42.8316027
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444425320520",
    "uf": "MA",
    "cidade": "TIMON",
@@ -2116,48 +1948,6 @@
     "fonte": "google",
     "lat": -5.1035637,
     "lng": -42.8486136
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444417111747",
-   "uf": "MA",
-   "cidade": "TIMON",
-   "bairro": "JOIA",
-   "endereco": "RUA A, N. 63, LT02 QD I",
-   "preco": 98368.29,
-   "valor_avaliacao": 186000.0,
-   "desconto": 47.12,
-   "financiamento": "Sim",
-   "descricao": "Casa, 69.49 de área total, 69.49 de área privativa, 140.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417111747",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.140801,
-    "lng": -42.8364783
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444417927321",
-   "uf": "MA",
-   "cidade": "TIMON",
-   "bairro": "PLANALTO BOA ESPERANCA",
-   "endereco": "RUA VINTE E TRES, N. 536, QD 67 LT 01/20A",
-   "preco": 94988.76,
-   "valor_avaliacao": 178103.32,
-   "desconto": 46.67,
-   "financiamento": "Sim",
-   "descricao": "Casa, 69.80 de área total, 69.80 de área privativa, 240.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417927321",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.1437389,
-    "lng": -42.8321253
    },
    "geo_pendente": false
   },
@@ -2193,7 +1983,7 @@
    "desconto": 45.19,
    "financiamento": "Sim",
    "descricao": "Casa, 69.90 de área total, 69.90 de área privativa, 257.10 de área do terreno,  3 qto(s), a.serv, WC, 2 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412328039",
    "tipo": "casa",
    "geo": {
@@ -2256,7 +2046,7 @@
    "desconto": 44.11,
    "financiamento": "Não",
    "descricao": "Casa, 53.86 de área total, 53.86 de área privativa, 131.25 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714527894",
    "tipo": "casa",
    "geo": {
@@ -2298,34 +2088,13 @@
    "desconto": 44.1,
    "financiamento": "Sim",
    "descricao": "Casa, 84.50 de área total, 84.50 de área privativa, 202.50 de área do terreno,  3 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410798615",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -2.521032,
     "lng": -44.2383055
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444435448855",
-   "uf": "MA",
-   "cidade": "TIMON",
-   "bairro": "CENTRO",
-   "endereco": "BECO E, N. 56, QD 23, BL E, LT 11 E 20",
-   "preco": 90074.38,
-   "valor_avaliacao": 160000.0,
-   "desconto": 43.71,
-   "financiamento": "Sim",
-   "descricao": "Casa, 62.03 de área total, 62.03 de área privativa, 126.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435448855",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.1045566,
-    "lng": -42.8289097
    },
    "geo_pendente": false
   },
@@ -2403,55 +2172,13 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 60.82 de área total, 60.73 de área privativa, 144.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427799385",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.112587,
     "lng": -42.870902
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444407521861",
-   "uf": "MA",
-   "cidade": "TIMON",
-   "bairro": "PARQUE PIAUI",
-   "endereco": "RUA DEZOITO, N. 451, CS, QD 213, LT 17 E 19",
-   "preco": 117709.53,
-   "valor_avaliacao": 205000.0,
-   "desconto": 42.59,
-   "financiamento": "Sim",
-   "descricao": "Casa, 119.56 de área total, 119.56 de área privativa, 220.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407521861",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0973707,
-    "lng": -42.8463218
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444435236513",
-   "uf": "MA",
-   "cidade": "TIMON",
-   "bairro": "JOIA",
-   "endereco": "RUA TURQUESA, N. 20, TERRENO 20",
-   "preco": 106225.67,
-   "valor_avaliacao": 185000.0,
-   "desconto": 42.59,
-   "financiamento": "Sim",
-   "descricao": "Casa, 66.35 de área total, 66.35 de área privativa, 171.30 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435236513",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.1374912,
-    "lng": -42.8378862
    },
    "geo_pendente": false
   },
@@ -2466,7 +2193,7 @@
    "desconto": 42.23,
    "financiamento": "Sim",
    "descricao": "Casa, 69.72 de área total, 69.72 de área privativa, 166.60 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444421315580",
    "tipo": "casa",
    "geo": {
@@ -2487,7 +2214,7 @@
    "desconto": 42.23,
    "financiamento": "Sim",
    "descricao": "Casa, 92.48 de área total, 92.48 de área privativa, 173.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413784518",
    "tipo": "casa",
    "geo": {
@@ -2508,7 +2235,7 @@
    "desconto": 42.23,
    "financiamento": "Sim",
    "descricao": "Casa, 69.80 de área total, 69.80 de área privativa, 240.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444420032259",
    "tipo": "casa",
    "geo": {
@@ -2529,7 +2256,7 @@
    "desconto": 42.08,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 162.20 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412225817",
    "tipo": "terreno",
    "geo": {
@@ -2550,7 +2277,7 @@
    "desconto": 42.08,
    "financiamento": "Sim",
    "descricao": "Casa, 70.00 de área total, 70.00 de área privativa, 261.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414111460",
    "tipo": "casa",
    "geo": {
@@ -2592,7 +2319,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Casa, 66.16 de área total, 66.16 de área privativa, 143.52 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434591174",
    "tipo": "casa",
    "geo": {
@@ -2634,34 +2361,13 @@
    "desconto": 41.46,
    "financiamento": "Sim",
    "descricao": "Casa, 57.02 de área total, 57.02 de área privativa, 180.00 de área do terreno,  3 qto(s), varanda, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413141234",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.141738,
     "lng": -42.831783
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444414288468",
-   "uf": "MA",
-   "cidade": "TIMON",
-   "bairro": "VILA DO BEC",
-   "endereco": "RUA 09, N. 122, LT 29 QD 09",
-   "preco": 90746.77,
-   "valor_avaliacao": 155000.0,
-   "desconto": 41.46,
-   "financiamento": "Sim",
-   "descricao": "Casa, 76.70 de área total, 76.70 de área privativa, 270.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414288468",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0850898,
-    "lng": -42.8501298
    },
    "geo_pendente": false
   },
@@ -2697,7 +2403,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 67.90 de área total, 67.90 de área privativa, 162.20 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415385629",
    "tipo": "casa",
    "geo": {
@@ -2718,7 +2424,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 75.88 de área total, 75.88 de área privativa, 180.00 de área do terreno,  3 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426293321",
    "tipo": "casa",
    "geo": {
@@ -2739,7 +2445,7 @@
    "desconto": 40.75,
    "financiamento": "Sim",
    "descricao": "Casa, 82.41 de área total, 82.41 de área privativa, 144.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415348049",
    "tipo": "casa",
    "geo": {
@@ -2802,7 +2508,7 @@
    "desconto": 39.56,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 127.40 de área privativa, 300.00 de área do terreno, a.serv, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413096840",
    "tipo": "casa",
    "geo": {
@@ -2823,7 +2529,7 @@
    "desconto": 39.46,
    "financiamento": "Sim",
    "descricao": "Casa, 107.85 de área total, 107.85 de área privativa, 140.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444403421978",
    "tipo": "casa",
    "geo": {
@@ -2886,7 +2592,7 @@
    "desconto": 38.77,
    "financiamento": "Sim",
    "descricao": "Casa, 123.05 de área total, 123.05 de área privativa, 300.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406622834",
    "tipo": "casa",
    "geo": {
@@ -2928,7 +2634,7 @@
    "desconto": 38.64,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 105.26 de área privativa, 200.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444413328220",
    "tipo": "casa",
    "geo": {
@@ -2949,7 +2655,7 @@
    "desconto": 38.64,
    "financiamento": "Sim",
    "descricao": "Casa, 0.00 de área total, 82.20 de área privativa, 132.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444414003953",
    "tipo": "casa",
    "geo": {
@@ -3012,7 +2718,7 @@
    "desconto": 37.06,
    "financiamento": "Sim",
    "descricao": "Casa, 116.22 de área total, 116.22 de área privativa, 300.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444403798427",
    "tipo": "casa",
    "geo": {
@@ -3422,27 +3128,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444434773310",
-   "uf": "MA",
-   "cidade": "TIMON",
-   "bairro": "VILA DO BEC",
-   "endereco": "RUA 09, N. 141, QUADRA 08 LT 11",
-   "preco": 330000.0,
-   "valor_avaliacao": 220000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 99.70 de área total, 99.70 de área privativa, 300.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434773310",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0850898,
-    "lng": -42.8501298
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444429016515",
    "uf": "MA",
    "cidade": "TRIZIDELA DO VALE",
@@ -3495,7 +3180,7 @@
    "desconto": 54.21,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 209.26 de área privativa, 504.00 de área do terreno,  4 qto(s), varanda, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444409094407",
    "tipo": "casa",
    "geo": {
@@ -3516,34 +3201,13 @@
    "desconto": 51.79,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 195.31 de área privativa, 195.31 de área do terreno,  2 qto(s), a.serv, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411596137",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -2.8173956,
     "lng": -42.3086858
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1555527937040",
-   "uf": "MA",
-   "cidade": "VIANA",
-   "bairro": "PICARREIRA",
-   "endereco": "RUA DA FAIXA, N. 100, CANARANA",
-   "preco": 175898.34,
-   "valor_avaliacao": 574000.0,
-   "desconto": 69.36,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 31416.00 de área do terreno.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555527937040",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.2020346,
-    "lng": -44.9973928
    },
    "geo_pendente": false
   },
