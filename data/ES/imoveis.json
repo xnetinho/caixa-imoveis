@@ -1,9 +1,9 @@
 {
  "uf": "ES",
- "data_geracao_caixa": "09/12/2026",
- "coletado_em": "10/12/2026 03:17",
+ "data_geracao_caixa": "11/12/2026",
+ "coletado_em": "12/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_ES.csv",
- "total": 32,
+ "total": 47,
  "colunas": [
   "id",
   "uf",
@@ -41,6 +41,21 @@
    "geo_pendente": false
   },
   {
+   "id": "10322993",
+   "uf": "ES",
+   "cidade": "ANCHIETA",
+   "bairro": "BENEVENTE",
+   "endereco": "RUA 22, N. 00, QD 48, LT 35",
+   "preco": 276009.13,
+   "valor_avaliacao": 250000.0,
+   "desconto": 0.0,
+   "financiamento": "Sim",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 300.00 de área do terreno.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10322993",
+   "tipo": "terreno"
+  },
+  {
    "id": "10208964",
    "uf": "ES",
    "cidade": "CACHOEIRO DE ITAPEMIRIM",
@@ -72,7 +87,7 @@
    "desconto": 42.11,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 334.75 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427665559",
    "tipo": "terreno",
    "geo": {
@@ -81,6 +96,51 @@
     "lng": -40.4292364
    },
    "geo_pendente": false
+  },
+  {
+   "id": "1444417569338",
+   "uf": "ES",
+   "cidade": "CASTELO",
+   "bairro": "São Miguel",
+   "endereco": "RUA ACADEMICO EDMAR DIAS DA SILVA, N. 66, Apto 601, 8 PAV",
+   "preco": 620000.0,
+   "valor_avaliacao": 560000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 140.42 de área total, 102.77 de área privativa, 0.00 de área do terreno,  3 qto(s), varanda, a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444417569338",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8555500103804",
+   "uf": "ES",
+   "cidade": "GUACUI",
+   "bairro": "Centro",
+   "endereco": "RUA PEDRO CAETANO DOMINGOS, N. 144, Apto 02,",
+   "preco": 140000.0,
+   "valor_avaliacao": 140000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 54.99 de área total, 54.99 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555500103804",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8555532333813",
+   "uf": "ES",
+   "cidade": "GUARAPARI",
+   "bairro": "KUBITSCHEK",
+   "endereco": "RUA PRIMEIRO DE JANEIRO, N. 55, Apto 306, BL 01 VG 05",
+   "preco": 279000.0,
+   "valor_avaliacao": 279000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 93.98 de área total, 51.38 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555532333813",
+   "tipo": "apartamento"
   },
   {
    "id": "8787702968530",
@@ -102,6 +162,21 @@
     "lng": -40.5158937
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444413111840",
+   "uf": "ES",
+   "cidade": "GUARAPARI",
+   "bairro": "FATIMA CIDADE JARDIM",
+   "endereco": "RUA EDSON SOARES ROCHA, N. 629, CS 02   COND. RESID. VISTA MONTANHA",
+   "preco": 343000.0,
+   "valor_avaliacao": 343000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 61.42 de área privativa, 126.00 de área do terreno.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413111840",
+   "tipo": "casa"
   },
   {
    "id": "8444415947520",
@@ -130,18 +205,144 @@
    "cidade": "SERRA",
    "bairro": "JARDIM BELA VISTA",
    "endereco": "RUA DEZENOVE, N. 39, Apto 105, 02 PAVIMENTOS",
-   "preco": 145196.91,
+   "preco": 141375.94,
    "valor_avaliacao": 261000.0,
-   "desconto": 44.37,
+   "desconto": 45.84,
    "financiamento": "Não",
    "descricao": "Apartamento, 0.00 de área total, 98.15 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412258138",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -20.1165689,
     "lng": -40.312728
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "10258733",
+   "uf": "ES",
+   "cidade": "SERRA",
+   "bairro": "BELVEDERE",
+   "endereco": "RUA CONCEICAO DO CASTELO, N. S/N, QD 05, LT 13",
+   "preco": 49174.23,
+   "valor_avaliacao": 87377.0,
+   "desconto": 43.73,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 300.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10258733",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.1003383,
+    "lng": -40.3383067
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "10258726",
+   "uf": "ES",
+   "cidade": "SERRA",
+   "bairro": "BELVEDERE",
+   "endereco": "RUA DIVINO DE SAO LOURENCO, N. S/N, QD 05, LT 20",
+   "preco": 37425.44,
+   "valor_avaliacao": 66271.95,
+   "desconto": 43.53,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 300.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10258726",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.1009215,
+    "lng": -40.3381779
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "10258729",
+   "uf": "ES",
+   "cidade": "SERRA",
+   "bairro": "BELVEDERE",
+   "endereco": "RUA DIVINO DE SAO LOURENCO, N. S/N, QD 05, LT 19",
+   "preco": 37425.44,
+   "valor_avaliacao": 66271.95,
+   "desconto": 43.53,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 300.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10258729",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.1009215,
+    "lng": -40.3381779
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "10258736",
+   "uf": "ES",
+   "cidade": "SERRA",
+   "bairro": "BELVEDERE",
+   "endereco": "RUA DIVINO DE SAO LOURENCO, N. S/N, QD 05, LT 16",
+   "preco": 37425.44,
+   "valor_avaliacao": 66271.95,
+   "desconto": 43.53,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 300.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10258736",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.1009215,
+    "lng": -40.3381779
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "10258754",
+   "uf": "ES",
+   "cidade": "SERRA",
+   "bairro": "BELVEDERE",
+   "endereco": "RUA CONCEICAO DO CASTELO, N. S/N, QD 05, LT 08",
+   "preco": 37425.44,
+   "valor_avaliacao": 66271.95,
+   "desconto": 43.53,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 300.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10258754",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.1003383,
+    "lng": -40.3383067
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "10258757",
+   "uf": "ES",
+   "cidade": "SERRA",
+   "bairro": "BELVEDERE",
+   "endereco": "RUA CONCEICAO DO CASTELO, N. S/N, QD 05, LT 09",
+   "preco": 37425.44,
+   "valor_avaliacao": 66271.95,
+   "desconto": 43.53,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 300.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10258757",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.1003383,
+    "lng": -40.3383067
    },
    "geo_pendente": false
   },
@@ -188,6 +389,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787720073352",
+   "uf": "ES",
+   "cidade": "SERRA",
+   "bairro": "PRAIA DA BALEIA",
+   "endereco": "AVENIDA DESEMBARGADOR ANTONIO JOSE MIGUEL FEU ROSA, N. 395, Apto 501, BL 13 VAGA 472",
+   "preco": 139015.11,
+   "valor_avaliacao": 230000.0,
+   "desconto": 39.56,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 42.47 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787720073352",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.1776824,
+    "lng": -40.1935997
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8555504879629",
    "uf": "ES",
    "cidade": "SERRA",
@@ -230,65 +452,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787716762033",
+   "id": "8787708490119",
    "uf": "ES",
    "cidade": "SERRA",
-   "bairro": "PRAIA DA BALEIA",
-   "endereco": "AVENIDA DESEMBARGADOR ANTONIO JOSE MIGUEL FEU ROSA, N. 395, Apto 402, BL 12",
-   "preco": 159199.17,
-   "valor_avaliacao": 260000.0,
-   "desconto": 38.77,
+   "bairro": "CAMARA",
+   "endereco": "RUA JOSE RONALDO BARBOSA, N. 284, Apto 502, TORRE F",
+   "preco": 179340.07,
+   "valor_avaliacao": 259000.0,
+   "desconto": 30.76,
    "financiamento": "Não",
-   "descricao": "Apartamento, 62.36 de área total, 42.47 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716762033",
+   "descricao": "Apartamento, 81.05 de área total, 45.70 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708490119",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -20.1776824,
-    "lng": -40.1935997
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787718639905",
-   "uf": "ES",
-   "cidade": "SERRA",
-   "bairro": "PRAIA DA BALEIA",
-   "endereco": "AVENIDA DESEMBARGADOR ANTONIO JOSE MIGUEL FEU ROSA, N. 395, Apto 104, BL 22",
-   "preco": 185222.11,
-   "valor_avaliacao": 302500.0,
-   "desconto": 38.77,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 77.50 de área total, 55.69 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718639905",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.1776824,
-    "lng": -40.1935997
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787718666228",
-   "uf": "ES",
-   "cidade": "SERRA",
-   "bairro": "PRAIA DA BALEIA",
-   "endereco": "AVENIDA DES. A. JOSE M. FEU ROSA, N. 395, Apto 503, BL 20",
-   "preco": 145116.17,
-   "valor_avaliacao": 237000.0,
-   "desconto": 38.77,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 62.36 de área total, 42.47 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718666228",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.1776824,
-    "lng": -40.1935997
+    "lat": -20.2073746,
+    "lng": -40.2248217
    },
    "geo_pendente": false
   },
@@ -314,6 +494,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8555529788953",
+   "uf": "ES",
+   "cidade": "SERRA",
+   "bairro": "JARDIM LIMOEIRO",
+   "endereco": "RUA BASILIO DA GAMA, N. 368, Apto 1002, TORRE 1 GLEBA A1",
+   "preco": 290000.0,
+   "valor_avaliacao": 290000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 97.45 de área total, 44.21 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555529788953",
+   "tipo": "apartamento"
+  },
+  {
    "id": "8787700901500",
    "uf": "ES",
    "cidade": "SERRA",
@@ -333,6 +528,21 @@
     "lng": -40.2540784
    },
    "geo_pendente": false
+  },
+  {
+   "id": "1444417051592",
+   "uf": "ES",
+   "cidade": "SERRA",
+   "bairro": "ELDORADO",
+   "endereco": "RUA RIO ITABAPOANA, N. 196, LT 03 QD A 10",
+   "preco": 382000.0,
+   "valor_avaliacao": 382000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 120.00 de área total, 80.00 de área privativa, 253.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444417051592",
+   "tipo": "casa"
   },
   {
    "id": "8787713864412",
@@ -356,6 +566,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8787713946303",
+   "uf": "ES",
+   "cidade": "SERRA",
+   "bairro": "PRAIA DA BALEIA",
+   "endereco": "AVENIDA DESEMBARGADOR ANTONIO JOSE MIGUEL FEU ROSA, N. 395, Apto 201, BL 03 VG 50",
+   "preco": 270000.0,
+   "valor_avaliacao": 270000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 63.55 de área total, 42.47 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713946303",
+   "tipo": "apartamento"
+  },
+  {
    "id": "8787718467306",
    "uf": "ES",
    "cidade": "SERRA",
@@ -373,27 +598,6 @@
     "fonte": "google",
     "lat": -20.1776824,
     "lng": -40.1935997
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787708490119",
-   "uf": "ES",
-   "cidade": "SERRA",
-   "bairro": "CAMARA",
-   "endereco": "RUA JOSE RONALDO BARBOSA, N. 284, Apto 502, TORRE F",
-   "preco": 265000.0,
-   "valor_avaliacao": 259000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 81.05 de área total, 45.70 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708490119",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.2073746,
-    "lng": -40.2248217
    },
    "geo_pendente": false
   },
@@ -419,6 +623,21 @@
    "geo_pendente": false
   },
   {
+   "id": "1555530007406",
+   "uf": "ES",
+   "cidade": "SERRA",
+   "bairro": "PRAIA DA BALEIA",
+   "endereco": "AVENIDA DESEMBARGADOR ANTONIO JOSE MIGUEL FEU ROSA, N. 647, Apto 402, BL 09 VAGA 545 E 545A COND PRAÇAS SAUÍ",
+   "preco": 467837.83,
+   "valor_avaliacao": 405000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 96.08 de área total, 66.76 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555530007406",
+   "tipo": "apartamento"
+  },
+  {
    "id": "8787714410164",
    "uf": "ES",
    "cidade": "SERRA",
@@ -438,6 +657,21 @@
     "lng": -40.1935997
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8787712645628",
+   "uf": "ES",
+   "cidade": "SERRA",
+   "bairro": "COLINA DE LARANJEIRAS",
+   "endereco": "RUA BARAO DO RIO BRANCO, N. 640, Apto 408, TORRE 04 VG 308",
+   "preco": 352588.19,
+   "valor_avaliacao": 300000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 73.44 de área total, 42.24 de área privativa, 0.00 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712645628",
+   "tipo": "apartamento"
   },
   {
    "id": "8787702322249",
@@ -534,7 +768,7 @@
    "desconto": 69.48,
    "financiamento": "Não",
    "descricao": "Loja, 0.00 de área total, 850.00 de área privativa, 384.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10208367",
    "tipo": "loja",
    "geo": {
@@ -566,25 +800,19 @@
    "geo_pendente": false
   },
   {
-   "id": "1444415324443",
+   "id": "8787701550043",
    "uf": "ES",
    "cidade": "VILA VELHA",
-   "bairro": "DO CONGO",
-   "endereco": "RUA DARCI VIEIRA DOS SANTOS, N. SN, 153",
-   "preco": 572308.24,
-   "valor_avaliacao": 898000.0,
-   "desconto": 36.27,
-   "financiamento": "Sim",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 2004.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444415324443",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.4697004,
-    "lng": -40.3667013
-   },
-   "geo_pendente": false
+   "bairro": "ULISSES GUIMARAES",
+   "endereco": "AVENIDA LINHARES, N. 950, Apto 204, BL 07",
+   "preco": 195000.0,
+   "valor_avaliacao": 195000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 44.27 de área total, 44.27 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787701550043",
+   "tipo": "apartamento"
   },
   {
    "id": "10318290",
@@ -669,6 +897,21 @@
     "lng": -40.297546
    },
    "geo_pendente": false
+  },
+  {
+   "id": "1555510911204",
+   "uf": "ES",
+   "cidade": "VITORIA",
+   "bairro": "PARQUE MOSCOSO",
+   "endereco": "RUA HENRIQUE COUTINHO, N. 79, Apto 501,",
+   "preco": 372000.0,
+   "valor_avaliacao": 372000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 165.82 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, WC Emp, 1 sala(s), DCE, cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555510911204",
+   "tipo": "apartamento"
   },
   {
    "id": "10318282",

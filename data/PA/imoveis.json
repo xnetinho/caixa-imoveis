@@ -1,9 +1,9 @@
 {
  "uf": "PA",
- "data_geracao_caixa": "09/12/2026",
- "coletado_em": "10/12/2026 03:17",
+ "data_geracao_caixa": "11/12/2026",
+ "coletado_em": "12/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_PA.csv",
- "total": 239,
+ "total": 220,
  "colunas": [
   "id",
   "uf",
@@ -20,25 +20,19 @@
  ],
  "imoveis": [
   {
-   "id": "8444416307435",
+   "id": "1444418381820",
    "uf": "PA",
-   "cidade": "ALTAMIRA",
-   "bairro": "ALBERTO SOARES",
-   "endereco": "RUA MARIO SOARES, N. 710, QD 02 CS 04",
-   "preco": 90706.42,
-   "valor_avaliacao": 239000.0,
-   "desconto": 62.05,
-   "financiamento": "Sim",
-   "descricao": "Casa, 0.00 de área total, 120.00 de área privativa, 120.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416307435",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.196816,
-    "lng": -52.1882487
-   },
-   "geo_pendente": false
+   "cidade": "ABAETETUBA",
+   "bairro": "ALGODOAL",
+   "endereco": "TRAVESSA PADRE PIMENTEL, N. 674,",
+   "preco": 588310.19,
+   "valor_avaliacao": 415000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 221.75 de área total, 221.75 de área privativa, 300.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha, 2 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418381820",
+   "tipo": "casa"
   },
   {
    "id": "1444420607024",
@@ -46,12 +40,12 @@
    "cidade": "ALTAMIRA",
    "bairro": "JARDIM UIRAPURU",
    "endereco": "RUA POLIVALENTE, N. SN,",
-   "preco": 374526.34,
+   "preco": 363825.59,
    "valor_avaliacao": 701000.0,
-   "desconto": 46.58,
-   "financiamento": "Sim",
+   "desconto": 48.1,
+   "financiamento": "Não",
    "descricao": "Casa, 161.30 de área total, 100.80 de área privativa, 274.75 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444420607024",
    "tipo": "casa",
    "geo": {
@@ -67,39 +61,18 @@
    "cidade": "ANAJAS",
    "bairro": "FAZENDA SÃO JOSÉ",
    "endereco": "FAZENDA SÃO JOSÉ MARGEM DIREITA RIO ANAJÁS, N. S/N, IGARAPÉ SAPARARÁ",
-   "preco": 1453791.61,
+   "preco": 1341961.49,
    "valor_avaliacao": 4440000.0,
-   "desconto": 67.26,
+   "desconto": 69.78,
    "financiamento": "Não",
    "descricao": "Imóvel rural, 0.00 de área total, 0.00 de área privativa, 333000.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10007630",
    "tipo": "imovel rural",
    "geo": {
     "fonte": "google",
     "lat": -0.5523973999999999,
     "lng": -50.1180501
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714648110",
-   "uf": "PA",
-   "cidade": "ANANINDEUA",
-   "bairro": "VILA AURA",
-   "endereco": "NONA TRAVESSA, N. SN, Apto 102, BL 15  QD C  TIPO A  1º P",
-   "preco": 97778.11,
-   "valor_avaliacao": 165000.0,
-   "desconto": 40.75,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 97.25 de área total, 59.23 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714648110",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.388543,
-    "lng": -48.3895078
    },
    "geo_pendente": false
   },
@@ -146,69 +119,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444433497476",
-   "uf": "PA",
-   "cidade": "ANANINDEUA",
-   "bairro": "ATALAIA",
-   "endereco": "PASSAGEM SAO PEDRO, N. 01, Apto 308, PAV 3 LTS 01 E 02",
-   "preco": 134784.21,
-   "valor_avaliacao": 223000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 100.98 de área total, 47.85 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433497476",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3419785,
-    "lng": -48.386636
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1787702497008",
-   "uf": "PA",
-   "cidade": "ANANINDEUA",
-   "bairro": "COQUEIRO",
-   "endereco": "AVENIDA GOVERNADOR HELIO DA MOTA GUEIROS, N. 528, Apto 5, BL 30",
-   "preco": 144137.94,
-   "valor_avaliacao": 229000.0,
-   "desconto": 37.06,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 134.67 de área total, 66.24 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787702497008",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3684785,
-    "lng": -48.4209683
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1787702455615",
-   "uf": "PA",
-   "cidade": "ANANINDEUA",
-   "bairro": "MAGUARI",
-   "endereco": "AVENIDA CLAUDE WHITFIELD TYRREL SAUNDERS, N. 1111, Apto 707, TORRE CUPUACU  7º PAV",
-   "preco": 123366.97,
-   "valor_avaliacao": 196000.0,
-   "desconto": 37.06,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 84.33 de área total, 53.38 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787702455615",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3628993,
-    "lng": -48.3663993
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444412358124",
    "uf": "PA",
    "cidade": "ANANINDEUA",
@@ -251,27 +161,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444415592294",
-   "uf": "PA",
-   "cidade": "ANANINDEUA",
-   "bairro": "ATALAIA",
-   "endereco": "PASSAGEM SAO PAULO, N. 04, Apto 903,  BLOCO 01",
-   "preco": 156142.0,
-   "valor_avaliacao": 245000.0,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 90.96 de área total, 53.22 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444415592294",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3899525,
-    "lng": -48.421337
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444419150040",
    "uf": "PA",
    "cidade": "ANANINDEUA",
@@ -289,6 +178,27 @@
     "fonte": "google",
     "lat": -1.3603591,
     "lng": -48.365925
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1787701867758",
+   "uf": "PA",
+   "cidade": "ANANINDEUA",
+   "bairro": "CENTRO",
+   "endereco": "PASSAGEM DO SOL, N. 250, CS 26",
+   "preco": 331403.44,
+   "valor_avaliacao": 520000.0,
+   "desconto": 36.27,
+   "financiamento": "Não",
+   "descricao": "Casa, 113.85 de área total, 113.85 de área privativa, 150.00 de área do terreno,  3 qto(s), a.serv, WC, 2 sala(s), 1 lavabo(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701867758",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -1.3548056,
+    "lng": -48.3771946
    },
    "geo_pendente": false
   },
@@ -314,6 +224,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787718390974",
+   "uf": "PA",
+   "cidade": "ANANINDEUA",
+   "bairro": "COQUEIRO",
+   "endereco": "AVENIDA GOVERNADOR HELIO DA MOTA GUEIROS, N. 528, Apto 102, BL 27",
+   "preco": 144998.31,
+   "valor_avaliacao": 185000.0,
+   "desconto": 21.63,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 114.65 de área total, 52.82 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718390974",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -1.3684785,
+    "lng": -48.4209683
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444431589780",
    "uf": "PA",
    "cidade": "ANANINDEUA",
@@ -331,6 +262,27 @@
     "fonte": "google",
     "lat": -1.3480407,
     "lng": -48.3846088
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787719280030",
+   "uf": "PA",
+   "cidade": "ANANINDEUA",
+   "bairro": "COQUEIRO",
+   "endereco": "AVENIDA GOVERNADOR HELIO DA MOTA GUEIROS, N. 528, Apto 102, BL 01",
+   "preco": 208400.7,
+   "valor_avaliacao": 216000.0,
+   "desconto": 3.52,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 114.65 de área total, 52.82 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719280030",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -1.3684785,
+    "lng": -48.4209683
    },
    "geo_pendente": false
   },
@@ -375,6 +327,21 @@
     "lng": -48.3853199
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8787711360077",
+   "uf": "PA",
+   "cidade": "ANANINDEUA",
+   "bairro": "AGUAS LINDAS",
+   "endereco": "9A TRAVESSA DA SANTANA DO AURA, N. SN, Apto 302, QD E BL 22 VAGA G02",
+   "preco": 194000.0,
+   "valor_avaliacao": 194000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 97.25 de área total, 48.43 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711360077",
+   "tipo": "apartamento"
   },
   {
    "id": "1555517104142",
@@ -503,27 +470,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787718390974",
-   "uf": "PA",
-   "cidade": "ANANINDEUA",
-   "bairro": "COQUEIRO",
-   "endereco": "AVENIDA GOVERNADOR HELIO DA MOTA GUEIROS, N. 528, Apto 102, BL 27",
-   "preco": 194624.3,
-   "valor_avaliacao": 185000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 114.65 de área total, 52.82 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718390974",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3684785,
-    "lng": -48.4209683
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444406236758",
    "uf": "PA",
    "cidade": "ANANINDEUA",
@@ -578,27 +524,6 @@
    "descricao": "Apartamento, 114.65 de área total, 52.82 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718847850",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3684785,
-    "lng": -48.4209683
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787719280030",
-   "uf": "PA",
-   "cidade": "ANANINDEUA",
-   "bairro": "COQUEIRO",
-   "endereco": "AVENIDA GOVERNADOR HELIO DA MOTA GUEIROS, N. 528, Apto 102, BL 01",
-   "preco": 244693.46,
-   "valor_avaliacao": 216000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 114.65 de área total, 52.82 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719280030",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -718,12 +643,12 @@
    "cidade": "AUGUSTO CORREA",
    "bairro": "CENTRO",
    "endereco": "RUA E, NA ALAMEDA BELA VISTA, N. 14, CS 03, LT 03",
-   "preco": 33336.31,
+   "preco": 30558.29,
    "valor_avaliacao": 102000.0,
-   "desconto": 67.32,
+   "desconto": 70.05,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 57.00 de área privativa, 125.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416977210",
    "tipo": "casa",
    "geo": {
@@ -734,39 +659,39 @@
    "geo_pendente": false
   },
   {
-   "id": "8444409402410",
-   "uf": "PA",
-   "cidade": "AUGUSTO CORREA",
-   "bairro": "B.ESPIRITO SANTO",
-   "endereco": "TRAVESSA URUMAJÓ, N. 15,",
-   "preco": 37273.68,
-   "valor_avaliacao": 90000.0,
-   "desconto": 58.59,
-   "financiamento": "Não",
-   "descricao": "Casa, 74.75 de área total, 74.75 de área privativa, 137.80 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409402410",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.0282519,
-    "lng": -46.64181170000001
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444407813617",
    "uf": "PA",
    "cidade": "AUGUSTO CORREA",
    "bairro": "BAIRRO SAO JOAO",
    "endereco": "RUA DIOMEDES, N. SN, LT 04",
-   "preco": 43156.35,
+   "preco": 40279.26,
    "valor_avaliacao": 101000.0,
-   "desconto": 57.28,
+   "desconto": 60.12,
    "financiamento": "Não",
    "descricao": "Casa, 54.00 de área total, 54.00 de área privativa, 168.59 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407813617",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -1.3714745,
+    "lng": -48.3568522
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444408169304",
+   "uf": "PA",
+   "cidade": "AUGUSTO CORREA",
+   "bairro": "BAIRRO SÃO JOÃO",
+   "endereco": "RUA DIOMEDES, N. S/N, LOTE 02 - CASA 02",
+   "preco": 29105.07,
+   "valor_avaliacao": 67000.0,
+   "desconto": 56.56,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 54.00 de área privativa, 168.59 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408169304",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
@@ -781,12 +706,12 @@
    "cidade": "AUGUSTO CORREA",
    "bairro": "LIRIOS DO VALE",
    "endereco": "RUA FRANCISCO VIEIRA LT 15, ACESSO P/TV. MANOEL OLIVEIRA SERIO, 18",
-   "preco": 36346.98,
+   "preco": 35390.48,
    "valor_avaliacao": 81000.0,
-   "desconto": 55.13,
+   "desconto": 56.31,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 51.72 de área privativa, 152.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405527501",
    "tipo": "casa",
    "geo": {
@@ -802,12 +727,12 @@
    "cidade": "AUGUSTO CORREA",
    "bairro": "BAIRRO SÃO JOÃO",
    "endereco": "RUA DIOMEDES, N. S/N, LOTE 03",
-   "preco": 51999.77,
+   "preco": 50514.06,
    "valor_avaliacao": 104000.0,
-   "desconto": 50.01,
+   "desconto": 51.43,
    "financiamento": "Não",
    "descricao": "Casa, 54.00 de área total, 54.00 de área privativa, 168.59 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407861212",
    "tipo": "casa",
    "geo": {
@@ -818,23 +743,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8444405782765",
+   "id": "8444406936383",
    "uf": "PA",
    "cidade": "AUGUSTO CORREA",
    "bairro": "SAO JOAO",
-   "endereco": "RUA DIOMENDES, N. SN, LOTE 14",
-   "preco": 67068.27,
-   "valor_avaliacao": 117000.0,
-   "desconto": 42.68,
+   "endereco": "ALAMEDA ESTRELA, N. SN, LT 10",
+   "preco": 67704.62,
+   "valor_avaliacao": 121500.0,
+   "desconto": 44.28,
    "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 51.72 de área privativa, 164.45 de área do terreno, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405782765",
+   "descricao": "Casa, 54.00 de área total, 54.00 de área privativa, 187.43 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406936383",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -1.0851729,
-    "lng": -46.6345787
+    "lat": -1.0648967,
+    "lng": -46.5555742
    },
    "geo_pendente": false
   },
@@ -860,48 +785,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444404753117",
-   "uf": "PA",
-   "cidade": "AURORA DO PARA",
-   "bairro": "APARECIDA",
-   "endereco": "RUA SÃO FRANCISCO, N. 1410,",
-   "preco": 68214.74,
-   "valor_avaliacao": 119000.0,
-   "desconto": 42.68,
-   "financiamento": "Não",
-   "descricao": "Casa, 91.52 de área total, 91.52 de área privativa, 245.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404753117",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.1328243,
-    "lng": -47.5535506
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444406607010",
-   "uf": "PA",
-   "cidade": "AURORA DO PARA",
-   "bairro": "VILA NOVA",
-   "endereco": "RUA TUPA, N. SN",
-   "preco": 65348.57,
-   "valor_avaliacao": 114000.0,
-   "desconto": 42.68,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 65.72 de área privativa, 200.00 de área do terreno.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406607010",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.1285173,
-    "lng": -47.56526
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444403569339",
    "uf": "PA",
    "cidade": "AURORA DO PARA",
@@ -919,27 +802,6 @@
     "fonte": "google",
     "lat": -2.1422109,
     "lng": -47.5527124
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444406813125",
-   "uf": "PA",
-   "cidade": "AURORA DO PARA",
-   "bairro": "VILA NOVA",
-   "endereco": "RUA SAO JOAO BATISTA",
-   "preco": 73567.68,
-   "valor_avaliacao": 127000.0,
-   "desconto": 42.08,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 61.60 de área privativa, 176.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406813125",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.1284926,
-    "lng": -47.5672788
    },
    "geo_pendente": false
   },
@@ -970,12 +832,12 @@
    "cidade": "BELEM",
    "bairro": "UMARIZAL",
    "endereco": "AVENIDA ALCINDO CACELA, N. 712, ENTRRE A RUA DIODO MOIA E ANTONIO BARR",
-   "preco": 464177.58,
+   "preco": 431022.04,
    "valor_avaliacao": 1086000.0,
-   "desconto": 57.26,
+   "desconto": 60.32,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 160.00 de área privativa, 198.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444400320021",
    "tipo": "casa",
    "geo": {
@@ -1003,48 +865,6 @@
     "fonte": "google",
     "lat": -1.3487494,
     "lng": -48.4397342
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555530912220",
-   "uf": "PA",
-   "cidade": "BELEM",
-   "bairro": "TENONE",
-   "endereco": "PASSAGEM ALACID NUNES, N. 371, Apto 101,  BLOCO 01",
-   "preco": 131762.14,
-   "valor_avaliacao": 218000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 75.04 de área total, 47.25 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555530912220",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3268702,
-    "lng": -48.433389
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555533768201",
-   "uf": "PA",
-   "cidade": "BELEM",
-   "bairro": "TENONE",
-   "endereco": "PASSAGEM ALACID NUNES, N. 371, Apto 303, BL 01",
-   "preco": 129344.49,
-   "valor_avaliacao": 214000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 75.04 de área total, 47.25 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555533768201",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3268702,
-    "lng": -48.433389
    },
    "geo_pendente": false
   },
@@ -1091,86 +911,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8444407023942",
+   "id": "1787701837808",
    "uf": "PA",
    "cidade": "BELEM",
-   "bairro": "COQUEIRO",
-   "endereco": "ALAMEDA WALDEMAR HENRIQUE, N. 08,",
-   "preco": 180359.95,
-   "valor_avaliacao": 283000.0,
+   "bairro": "TAPANA",
+   "endereco": "AVENIDA TAPANA, N. 813, Apto 504, BL B03",
+   "preco": 228158.52,
+   "valor_avaliacao": 358000.0,
    "desconto": 36.27,
    "financiamento": "Não",
-   "descricao": "Casa, 102.00 de área total, 102.00 de área privativa, 100.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407023942",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3540444,
-    "lng": -48.4416035
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1555520758611",
-   "uf": "PA",
-   "cidade": "BELEM",
-   "bairro": "CREMACAO",
-   "endereco": "RUA ENGENHEIRO FERNANDO GUILHON, N. 1703, Apto 502,",
-   "preco": 637951.61,
-   "valor_avaliacao": 1001000.0,
-   "desconto": 36.27,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 183.69 de área total, 107.10 de área privativa, 0.00 de área do terreno,  3 qto(s), varanda, a.serv, WC, WC Emp, 2 sala(s), 1 lavabo(s), cozinha, 2 vaga(s) de garagem.",
+   "descricao": "Apartamento, 112.21 de área total, 51.50 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555520758611",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701837808",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -1.4636535,
-    "lng": -48.4850256
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1555501783282",
-   "uf": "PA",
-   "cidade": "BELEM",
-   "bairro": "JURUNAS",
-   "endereco": "TRAVESSA DOS TUPINAMBAS, N. 652, Apto 204,",
-   "preco": 374740.81,
-   "valor_avaliacao": 588000.0,
-   "desconto": 36.27,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 166.71 de área total, 122.80 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, WC Emp, cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555501783282",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.4654491,
-    "lng": -48.4893343
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10308164",
-   "uf": "PA",
-   "cidade": "BELEM",
-   "bairro": "CASTANHEIRA",
-   "endereco": "PASSAGEM AURORA, N. 259,",
-   "preco": 424451.32,
-   "valor_avaliacao": 666000.0,
-   "desconto": 36.27,
-   "financiamento": "Sim",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 694.30 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10308164",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.4045176,
-    "lng": -48.4345908
+    "lat": -1.3488402,
+    "lng": -48.4573164
    },
    "geo_pendente": false
   },
@@ -1217,6 +974,51 @@
    "geo_pendente": false
   },
   {
+   "id": "1444423891122",
+   "uf": "PA",
+   "cidade": "BELEM",
+   "bairro": "SAO BRAS",
+   "endereco": "AVENIDA GOVERNADOR JOSE MALCHER, N. 2020, Apto 1203, PAV 13",
+   "preco": 553000.0,
+   "valor_avaliacao": 553000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 125.00 de área total, 125.00 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, 2 sala(s), 1 lavabo(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444423891122",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "1555522613653",
+   "uf": "PA",
+   "cidade": "BELEM",
+   "bairro": "NOVA MARAMBAIA",
+   "endereco": "RODOVIA AUGUSTO MONTENEGRO, N. 4310, Apto 504, BL 04 VAGA 329",
+   "preco": 303000.0,
+   "valor_avaliacao": 303000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 89.23 de área total, 53.22 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555522613653",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8787708809344",
+   "uf": "PA",
+   "cidade": "BELEM",
+   "bairro": "BENGUI",
+   "endereco": "RUA PADRE BRUNO SECHI ANTIGA ESTRADA YAMADA, N. 25, Apto 401, PAV 4 BL 24",
+   "preco": 251000.0,
+   "valor_avaliacao": 251000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 89.55 de área total, 46.21 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708809344",
+   "tipo": "apartamento"
+  },
+  {
    "id": "1555535878774",
    "uf": "PA",
    "cidade": "BELEM",
@@ -1255,27 +1057,6 @@
     "fonte": "google",
     "lat": -1.3461037,
     "lng": -48.4514716
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444400066362",
-   "uf": "PA",
-   "cidade": "BELEM",
-   "bairro": "PONTA GROSSA (ICOARACI)",
-   "endereco": "RUA MANOEL BARATA, N. 1180, CS 04",
-   "preco": 426000.0,
-   "valor_avaliacao": 426000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 150.00 de área privativa, 171.46 de área do terreno, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444400066362",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3051991,
-    "lng": -48.4874484
    },
    "geo_pendente": false
   },
@@ -1322,17 +1103,38 @@
    "geo_pendente": false
   },
   {
+   "id": "1444400066362",
+   "uf": "PA",
+   "cidade": "BELEM",
+   "bairro": "PONTA GROSSA (ICOARACI)",
+   "endereco": "RUA MANOEL BARATA, N. 1180, CS 04",
+   "preco": 977107.33,
+   "valor_avaliacao": 426000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 150.00 de área privativa, 171.46 de área do terreno, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444400066362",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -1.3051991,
+    "lng": -48.4874484
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444417105429",
    "uf": "PA",
    "cidade": "BRAGANCA",
    "bairro": "SAMAUMAPARA",
    "endereco": "RUA EDMAR VIEIRA, N. 7,",
-   "preco": 53999.76,
+   "preco": 52499.77,
    "valor_avaliacao": 105000.0,
-   "desconto": 48.58,
+   "desconto": 50.01,
    "financiamento": "Não",
    "descricao": "Terreno, 60.00 de área total, 0.00 de área privativa, 161.50 de área do terreno, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417105429",
    "tipo": "terreno",
    "geo": {
@@ -1395,34 +1197,13 @@
    "desconto": 42.11,
    "financiamento": "Não",
    "descricao": "Casa, 47.27 de área total, 47.27 de área privativa, 139.09 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427789088",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -1.0534269,
     "lng": -46.7871686
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444429388307",
-   "uf": "PA",
-   "cidade": "BRAGANCA",
-   "bairro": "PERPETUO SOCORRO",
-   "endereco": "TRAVESSA TRAMONTANA, N. SN, LT 14 QD 03",
-   "preco": 51523.68,
-   "valor_avaliacao": 89000.0,
-   "desconto": 42.11,
-   "financiamento": "Não",
-   "descricao": "Casa, 46.90 de área total, 46.90 de área privativa, 160.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429388307",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.0479041,
-    "lng": -46.7873352
    },
    "geo_pendente": false
   },
@@ -1437,7 +1218,7 @@
    "desconto": 42.11,
    "financiamento": "Não",
    "descricao": "Casa, 46.90 de área total, 46.90 de área privativa, 160.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429773553",
    "tipo": "casa",
    "geo": {
@@ -1453,12 +1234,12 @@
    "cidade": "BRAGANCA",
    "bairro": "VILA ACARAJO GRANDE",
    "endereco": "RUA PRINCIPAL, N. 80, ESTRADA BRAGANÇA X",
-   "preco": 118394.51,
+   "preco": 115278.87,
    "valor_avaliacao": 198000.0,
-   "desconto": 40.21,
+   "desconto": 41.78,
    "financiamento": "Não",
    "descricao": "Casa, 114.00 de área total, 114.00 de área privativa, 500.00 de área do terreno,  3 qto(s), a.serv, WC, cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410952800",
    "tipo": "casa",
    "geo": {
@@ -1521,7 +1302,7 @@
    "desconto": 37.06,
    "financiamento": "Não",
    "descricao": "Casa, 139.55 de área total, 139.55 de área privativa, 433.20 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444407922710",
    "tipo": "casa",
    "geo": {
@@ -1553,59 +1334,17 @@
    "geo_pendente": false
   },
   {
-   "id": "1444405937345",
-   "uf": "PA",
-   "cidade": "BREU BRANCO",
-   "bairro": "CENTRO",
-   "endereco": "RUA BAHIA, N. 220-A,",
-   "preco": 86358.49,
-   "valor_avaliacao": 158000.0,
-   "desconto": 45.35,
-   "financiamento": "Sim",
-   "descricao": "Casa, 69.16 de área total, 69.16 de área privativa, 146.25 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444405937345",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.780907,
-    "lng": -49.567623
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444408001390",
-   "uf": "PA",
-   "cidade": "BREU BRANCO",
-   "bairro": "CENTRO",
-   "endereco": "RUA MARANHAO, N. 155,",
-   "preco": 121478.7,
-   "valor_avaliacao": 193000.0,
-   "desconto": 37.06,
-   "financiamento": "Sim",
-   "descricao": "Casa, 82.00 de área total, 82.00 de área privativa, 360.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408001390",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.782950599999999,
-    "lng": -49.5706816
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444407922248",
    "uf": "PA",
    "cidade": "BREVES",
    "bairro": "AEROPORTO",
    "endereco": "R ANGELO FERNANDES BREVES, N. 3321,",
-   "preco": 82724.51,
+   "preco": 80360.95,
    "valor_avaliacao": 160000.0,
-   "desconto": 48.3,
+   "desconto": 49.78,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 92.19 de área privativa, 304.57 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444407922248",
    "tipo": "casa",
    "geo": {
@@ -1621,12 +1360,12 @@
    "cidade": "BREVES",
    "bairro": "AEROPORTO",
    "endereco": "AV GURUPA, N. 1907,",
-   "preco": 74628.94,
+   "preco": 72665.02,
    "valor_avaliacao": 130000.0,
-   "desconto": 42.6,
+   "desconto": 44.11,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 70.20 de área privativa, 219.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444408512531",
    "tipo": "casa",
    "geo": {
@@ -1691,27 +1430,6 @@
    "descricao": "Casa, 42.00 de área total, 42.00 de área privativa, 145.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414543468",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.5152325,
-    "lng": -48.0452731
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444409166996",
-   "uf": "PA",
-   "cidade": "BUJARU",
-   "bairro": "CENTRO",
-   "endereco": "AVENIDA RENATO SACRAMENTA, N. 398A, 8301ESQUINA COM A PASSAGEM ZÉ BARÃO",
-   "preco": 35261.27,
-   "valor_avaliacao": 60700.0,
-   "desconto": 41.91,
-   "financiamento": "Não",
-   "descricao": "Casa, 42.00 de área total, 42.00 de área privativa, 136.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409166996",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
@@ -1836,55 +1554,13 @@
    "desconto": 46.42,
    "financiamento": "Não",
    "descricao": "Casa, 46.10 de área total, 46.10 de área privativa, 260.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555501341075",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -1.1921805,
     "lng": -47.1807284
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555501809492",
-   "uf": "PA",
-   "cidade": "CAPANEMA",
-   "bairro": "SAMAMBAIA",
-   "endereco": "TRAVESSA JAIR BERNARDINO, N. SN, LOTE 10 QUADRA 041 RUA PROJETADA F",
-   "preco": 120882.7,
-   "valor_avaliacao": 200000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Casa, 69.97 de área total, 69.97 de área privativa, 300.00 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha, 3 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555501809492",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.1857691,
-    "lng": -47.1748288
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444401956434",
-   "uf": "PA",
-   "cidade": "CAPANEMA",
-   "bairro": "ALMIR GABRIEL",
-   "endereco": "RUA SANTA RITA, N. S/Nº, LT 03, QD 05,",
-   "preco": 104992.75,
-   "valor_avaliacao": 170000.0,
-   "desconto": 38.24,
-   "financiamento": "Sim",
-   "descricao": "Casa, 72.21 de área total, 72.21 de área privativa, 260.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444401956434",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.1747808,
-    "lng": -47.1805165
    },
    "geo_pendente": false
   },
@@ -1899,7 +1575,7 @@
    "desconto": 37.87,
    "financiamento": "Não",
    "descricao": "Casa, 113.81 de área total, 113.81 de área privativa, 258.30 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444415084531",
    "tipo": "casa",
    "geo": {
@@ -1931,17 +1607,32 @@
    "geo_pendente": false
   },
   {
+   "id": "1444416076923",
+   "uf": "PA",
+   "cidade": "CAPANEMA",
+   "bairro": "SANTA CRUZ",
+   "endereco": "RUA DAS BROMÉLIAS, N. SN, LT 10 QD 22",
+   "preco": 171000.0,
+   "valor_avaliacao": 171000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 63.15 de área total, 63.15 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444416076923",
+   "tipo": "casa"
+  },
+  {
    "id": "1444405260299",
    "uf": "PA",
    "cidade": "CAPITAO POCO",
    "bairro": "VILA KENNEDY",
    "endereco": "RODOVIA PA 124, N. S/N",
-   "preco": 120897.43,
+   "preco": 108807.68,
    "valor_avaliacao": 480000.0,
-   "desconto": 74.82,
+   "desconto": 77.34,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 80.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444405260299",
    "tipo": "terreno",
    "geo": {
@@ -1957,12 +1648,12 @@
    "cidade": "CAPITAO POCO",
    "bairro": "VILA KENNEDY",
    "endereco": "RODOVIA PA 124, N. S/N",
-   "preco": 120897.43,
+   "preco": 108807.68,
    "valor_avaliacao": 480000.0,
-   "desconto": 74.82,
+   "desconto": 77.34,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 8000.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444405307805",
    "tipo": "terreno",
    "geo": {
@@ -1978,12 +1669,12 @@
    "cidade": "CAPITAO POCO",
    "bairro": "VILA KENNEDY",
    "endereco": "RODOVIA PA-124, RUA PROJETADA, N. S/N,",
-   "preco": 145076.91,
+   "preco": 132987.17,
    "valor_avaliacao": 480000.0,
-   "desconto": 69.78,
+   "desconto": 72.3,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 8000.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444405255074",
    "tipo": "terreno",
    "geo": {
@@ -1999,12 +1690,12 @@
    "cidade": "CAPITAO POCO",
    "bairro": "VILA KENNEDY",
    "endereco": "RODOVIA PA-124, N. S/N,",
-   "preco": 157166.65,
+   "preco": 145076.91,
    "valor_avaliacao": 480000.0,
-   "desconto": 67.26,
+   "desconto": 69.78,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 8000.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444405261228",
    "tipo": "terreno",
    "geo": {
@@ -2020,39 +1711,18 @@
    "cidade": "CASTANHAL",
    "bairro": "JADERLANDIA",
    "endereco": "ALAMEDA VASCO DA GAMA, N. 16",
-   "preco": 142727.58,
+   "preco": 134331.84,
    "valor_avaliacao": 275000.0,
-   "desconto": 48.1,
+   "desconto": 51.16,
    "financiamento": "Não",
    "descricao": "Loja, 0.00 de área total, 150.00 de área privativa, 150.00 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444409511784",
    "tipo": "loja",
    "geo": {
     "fonte": "google",
     "lat": -1.3023857,
     "lng": -47.8926818
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444408138794",
-   "uf": "PA",
-   "cidade": "CASTANHAL",
-   "bairro": "PIRAPORA",
-   "endereco": "TRAVESSA FLORIANO PEIXOTO, N. 33, LT 07, CS 33",
-   "preco": 88478.1,
-   "valor_avaliacao": 155000.0,
-   "desconto": 42.92,
-   "financiamento": "Sim",
-   "descricao": "Casa, 0.00 de área total, 68.00 de área privativa, 320.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408138794",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3066762,
-    "lng": -47.92788059999999
    },
    "geo_pendente": false
   },
@@ -2099,48 +1769,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787700677716",
-   "uf": "PA",
-   "cidade": "CASTANHAL",
-   "bairro": "BOM JESUS",
-   "endereco": "TRAVESSA ANTURIO, N. SN, LT 2  QD 65",
-   "preco": 75884.78,
-   "valor_avaliacao": 131000.0,
-   "desconto": 42.08,
-   "financiamento": "Não",
-   "descricao": "Casa, 39.93 de área total, 39.93 de área privativa, 190.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787700677716",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3050979,
-    "lng": -47.8874141
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787701592897",
-   "uf": "PA",
-   "cidade": "CASTANHAL",
-   "bairro": "BAIRRO BOM JESUS",
-   "endereco": "TRAVESSA TULIPIA, N. SN, LT 10  QD 66",
-   "preco": 79360.41,
-   "valor_avaliacao": 137000.0,
-   "desconto": 42.08,
-   "financiamento": "Não",
-   "descricao": "Casa, 65.28 de área total, 39.93 de área privativa, 190.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787701592897",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3049826,
-    "lng": -47.8925881
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787702269003",
    "uf": "PA",
    "cidade": "CASTANHAL",
@@ -2162,27 +1790,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787700404299",
-   "uf": "PA",
-   "cidade": "CASTANHAL",
-   "bairro": "BOM JESUS",
-   "endereco": "TRAVESSA TULIPIA, N. SN, LT 01  QD 66",
-   "preco": 88404.91,
-   "valor_avaliacao": 151000.0,
-   "desconto": 41.46,
-   "financiamento": "Não",
-   "descricao": "Casa, 89.93 de área total, 89.93 de área privativa, 190.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 3 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787700404299",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3049826,
-    "lng": -47.8925881
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787700626704",
    "uf": "PA",
    "cidade": "CASTANHAL",
@@ -2200,27 +1807,6 @@
     "fonte": "google",
     "lat": -1.3055121,
     "lng": -47.8874231
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787701743909",
-   "uf": "PA",
-   "cidade": "CASTANHAL",
-   "bairro": "BOM JESUS",
-   "endereco": "TRAVESSA TULIPA, N. SN, QD 66 LT 02",
-   "preco": 90746.77,
-   "valor_avaliacao": 155000.0,
-   "desconto": 41.46,
-   "financiamento": "Sim",
-   "descricao": "Casa, 41.40 de área total, 39.93 de área privativa, 190.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787701743909",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3049826,
-    "lng": -47.8925881
    },
    "geo_pendente": false
   },
@@ -2256,7 +1842,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Casa, 56.43 de área total, 56.43 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703041928",
    "tipo": "casa",
    "geo": {
@@ -2368,6 +1954,27 @@
     "fonte": "google",
     "lat": -1.2809492,
     "lng": -47.93206
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444421309793",
+   "uf": "PA",
+   "cidade": "CASTANHAL",
+   "bairro": "ESTRELA",
+   "endereco": "ALAMEDA OZINO DE MORAES, N. 2463,",
+   "preco": 128135.66,
+   "valor_avaliacao": 212000.0,
+   "desconto": 39.56,
+   "financiamento": "Não",
+   "descricao": "Casa, 69.75 de área total, 69.75 de área privativa, 150.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444421309793",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -1.2785144,
+    "lng": -47.9334497
    },
    "geo_pendente": false
   },
@@ -2498,54 +2105,12 @@
    "geo_pendente": false
   },
   {
-   "id": "8444409832953",
-   "uf": "PA",
-   "cidade": "CONCEICAO DO ARAGUAIA",
-   "bairro": "VILA REAL",
-   "endereco": "RUA 56, N. SN, LT 37 QD 04",
-   "preco": 106667.03,
-   "valor_avaliacao": 180000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Casa, 69.96 de área total, 69.96 de área privativa, 300.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409832953",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -8.2789352,
-    "lng": -49.2820249
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444422055957",
-   "uf": "PA",
-   "cidade": "CONCEICAO DO ARAGUAIA",
-   "bairro": "CENTRO",
-   "endereco": "AVENIDA LESTE OESTE, N. SN, LT 03 QD 15",
-   "preco": 114838.57,
-   "valor_avaliacao": 190000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Casa, 70.00 de área total, 70.00 de área privativa, 250.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444422055957",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -8.2572454,
-    "lng": -49.2835032
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "10314872",
    "uf": "PA",
    "cidade": "CONCORDIA DO PARA",
    "bairro": "MENINO JESUS",
    "endereco": "AVENIDA PRESIDENTE VARGAS, N. 00, QD 65, LT 0061, ST 01",
-   "preco": 913000.0,
+   "preco": 889206.59,
    "valor_avaliacao": 455000.0,
    "desconto": 0.0,
    "financiamento": "Sim",
@@ -2561,23 +2126,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8555517200824",
+   "id": "8444427362459",
    "uf": "PA",
    "cidade": "CURUCA",
-   "bairro": "ALTO",
-   "endereco": "RUA MARANHAO, N. SN,",
-   "preco": 59428.31,
-   "valor_avaliacao": 104000.0,
+   "bairro": "RODOVIÁRIO",
+   "endereco": "TRAVESSA  JUSTO CHERMONT, N. 65,",
+   "preco": 59999.74,
+   "valor_avaliacao": 105000.0,
    "desconto": 42.86,
    "financiamento": "Não",
-   "descricao": "Casa, 66.99 de área total, 66.99 de área privativa, 299.25 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "descricao": "Casa, 73.72 de área total, 73.72 de área privativa, 200.94 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555517200824",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427362459",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -0.7333584999999999,
-    "lng": -47.8536893
+    "lat": -0.7360553999999999,
+    "lng": -47.8595472
    },
    "geo_pendente": false
   },
@@ -2587,12 +2152,12 @@
    "cidade": "CURUCA",
    "bairro": "CENTRO",
    "endereco": "RUA 15 DE NOVEMBRO, N. 150,",
-   "preco": 141483.77,
+   "preco": 137659.88,
    "valor_avaliacao": 240000.0,
-   "desconto": 41.05,
+   "desconto": 42.65,
    "financiamento": "Não",
    "descricao": "Casa, 228.47 de área total, 228.47 de área privativa, 321.62 de área do terreno,  3 qto(s), a.serv, WC, 3 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444402805545",
    "tipo": "casa",
    "geo": {
@@ -2708,38 +2273,17 @@
    "geo_pendente": false
   },
   {
-   "id": "10308165",
-   "uf": "PA",
-   "cidade": "DOM ELISEU",
-   "bairro": "AREA RURAL DE DOM ELISEU",
-   "endereco": "FAZENDA CANTA GALO II (À ESQUERDA BR-010), N. 00, ALTURA KM 1502/1506",
-   "preco": 4046945.81,
-   "valor_avaliacao": 6350000.0,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Imóvel rural, 0.00 de área total, 0.00 de área privativa, 2167264.00 de área do terreno.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10308165",
-   "tipo": "imovel rural",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.2806767,
-    "lng": -47.5587204
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444405886404",
    "uf": "PA",
    "cidade": "GARRAFAO DO NORTE",
    "bairro": "BELA VISTA",
    "endereco": "TRAVESSA FLORIANO PEIXOTO, N. SN,",
-   "preco": 52456.91,
+   "preco": 50999.77,
    "valor_avaliacao": 102000.0,
-   "desconto": 48.58,
+   "desconto": 50.01,
    "financiamento": "Não",
    "descricao": "Casa, 60.00 de área total, 60.00 de área privativa, 140.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405886404",
    "tipo": "casa",
    "geo": {
@@ -2755,12 +2299,12 @@
    "cidade": "GARRAFAO DO NORTE",
    "bairro": "PERPÉTUO SOCORRO",
    "endereco": "RODOVIA PA 124, N. SN,",
-   "preco": 236301.93,
+   "preco": 229737.98,
    "valor_avaliacao": 430000.0,
-   "desconto": 45.05,
-   "financiamento": "Sim",
+   "desconto": 46.58,
+   "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 7700.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444406146180",
    "tipo": "terreno",
    "geo": {
@@ -2776,39 +2320,18 @@
    "cidade": "GARRAFAO DO NORTE",
    "bairro": "PARAENSES",
    "endereco": "TRAVESSA  ARTUR BERNARDES, N. SN,",
-   "preco": 390355.0,
+   "preco": 379202.0,
    "valor_avaliacao": 700000.0,
-   "desconto": 44.24,
+   "desconto": 45.83,
    "financiamento": "Não",
    "descricao": "Casa, 262.50 de área total, 262.50 de área privativa, 594.00 de área do terreno,  4 qto(s), a.serv, WC, 2 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444407566590",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -1.9285683,
     "lng": -47.0490826
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444404286934",
-   "uf": "PA",
-   "cidade": "GARRAFAO DO NORTE",
-   "bairro": "BAIRRO PEDRINHAS",
-   "endereco": "RUA SERGIO MOTA, N. 1370,",
-   "preco": 113021.61,
-   "valor_avaliacao": 183000.0,
-   "desconto": 38.24,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 200.00 de área privativa, 600.00 de área do terreno,  3 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404286934",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.9320112,
-    "lng": -47.0451379
    },
    "geo_pendente": false
   },
@@ -2830,27 +2353,6 @@
     "fonte": "google",
     "lat": -1.9343959,
     "lng": -47.0458389
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444429803690",
-   "uf": "PA",
-   "cidade": "GOIANESIA DO PARA",
-   "bairro": "NOVO HORIZONTE",
-   "endereco": "RUA OSVALDO CRUZ, N. 51, CS 51,",
-   "preco": 161036.08,
-   "valor_avaliacao": 263000.0,
-   "desconto": 38.77,
-   "financiamento": "Sim",
-   "descricao": "Casa, 118.97 de área total, 118.97 de área privativa, 240.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429803690",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.844598699999999,
-    "lng": -49.1054257
    },
    "geo_pendente": false
   },
@@ -2939,23 +2441,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8444422587657",
+   "id": "8444424405068",
    "uf": "PA",
    "cidade": "IPIXUNA DO PARA",
    "bairro": "CENTRO",
-   "endereco": "RUA EVITE COSTA, N. 85, QD 01 LT 24",
-   "preco": 69934.44,
-   "valor_avaliacao": 122000.0,
-   "desconto": 42.68,
+   "endereco": "RUA FILADELFIA, N. 80, QD 01 LT 14",
+   "preco": 79939.69,
+   "valor_avaliacao": 138000.0,
+   "desconto": 42.08,
    "financiamento": "Não",
-   "descricao": "Casa, 54.54 de área total, 54.54 de área privativa, 160.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444422587657",
+   "descricao": "Casa, 54.54 de área total, 54.54 de área privativa, 160.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 2 sala(s), cozinha.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424405068",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -2.5565985,
-    "lng": -47.50339890000001
+    "lat": -2.5574468,
+    "lng": -47.499322
    },
    "geo_pendente": false
   },
@@ -2977,6 +2479,48 @@
     "fonte": "google",
     "lat": -2.5574468,
     "lng": -47.499322
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1444419562292",
+   "uf": "PA",
+   "cidade": "ITAITUBA",
+   "bairro": "LIBERDADE",
+   "endereco": "QUINTA TRAVESSA DO BAIRRO DA LIBERDADE, N. 14, QUINTA TRAVESSA",
+   "preco": 299773.72,
+   "valor_avaliacao": 1091000.0,
+   "desconto": 72.53,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 71.49 de área privativa, 480.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419562292",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.2647341,
+    "lng": -55.991954
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1444420128126",
+   "uf": "PA",
+   "cidade": "ITAITUBA",
+   "bairro": "JARDIM AMERICA",
+   "endereco": "TRAVESSA RAIMUNDA FIRMINA DOS SANTOS LOPES, N. 4985, LT 15 QD 22",
+   "preco": 296018.54,
+   "valor_avaliacao": 606000.0,
+   "desconto": 51.16,
+   "financiamento": "Não",
+   "descricao": "Casa, 186.10 de área total, 186.10 de área privativa, 204.02 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444420128126",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.2385401,
+    "lng": -56.0142966
    },
    "geo_pendente": false
   },
@@ -3023,6 +2567,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444412632560",
+   "uf": "PA",
+   "cidade": "JACUNDA",
+   "bairro": "SANTA HELENA",
+   "endereco": "RUA DANTE DE OLIVEIRA, N. 238,",
+   "preco": 42411.08,
+   "valor_avaliacao": 159500.0,
+   "desconto": 73.41,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 69.71 de área privativa, 277.88 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412632560",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.4381865,
+    "lng": -49.1181352
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444417273631",
    "uf": "PA",
    "cidade": "JACUNDA",
@@ -3049,9 +2614,9 @@
    "cidade": "MAE DO RIO",
    "bairro": "BOM JESUS",
    "endereco": "RUA SAO CRISTOVAO, N. 295-E, FRENTE PARA A AREA DE SERVIDAO",
-   "preco": 44010.67,
+   "preco": 46554.68,
    "valor_avaliacao": 145000.0,
-   "desconto": 69.65,
+   "desconto": 67.9,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 66.15 de área privativa, 137.60 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Venda Online",
@@ -3070,12 +2635,12 @@
    "cidade": "MAE DO RIO",
    "bairro": "Nova Esperança",
    "endereco": "AVENIDA LUIZ CARLOS PESSOA DA SILVA, N. 122, LATERAL N. 120, 124.",
-   "preco": 79223.14,
+   "preco": 76959.62,
    "valor_avaliacao": 160000.0,
-   "desconto": 50.49,
+   "desconto": 51.91,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 63.00 de área privativa, 160.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406479764",
    "tipo": "casa",
    "geo": {
@@ -3091,12 +2656,12 @@
    "cidade": "MAE DO RIO",
    "bairro": "BAIRRO BOM JESUS",
    "endereco": "RUA BRUNO ANTONIO CHAVES, N. 929, PRÓX. À R. ABRÃO SOARES SILVA",
-   "preco": 46768.65,
+   "preco": 45432.4,
    "valor_avaliacao": 92600.0,
-   "desconto": 49.5,
+   "desconto": 50.94,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 58.50 de área privativa, 160.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416572171",
    "tipo": "casa",
    "geo": {
@@ -3107,23 +2672,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8444408091496",
+   "id": "8444408426609",
    "uf": "PA",
    "cidade": "MAE DO RIO",
-   "bairro": "NOVA ESPERANCA",
-   "endereco": "AVENIDA LUIZ CARLOS PESSOA DA SILVA, N. 233,",
-   "preco": 62399.72,
-   "valor_avaliacao": 112000.0,
-   "desconto": 44.29,
+   "bairro": "TUBILANDIA",
+   "endereco": "AVENIDA MANDURI, N. 211,",
+   "preco": 54171.51,
+   "valor_avaliacao": 102000.0,
+   "desconto": 46.9,
    "financiamento": "Não",
-   "descricao": "Casa, 57.96 de área total, 57.96 de área privativa, 168.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408091496",
+   "descricao": "Casa, 0.00 de área total, 57.46 de área privativa, 318.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408426609",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -2.0578169,
-    "lng": -47.543171
+    "lat": -2.0316863,
+    "lng": -47.5634459
    },
    "geo_pendente": false
   },
@@ -3149,27 +2714,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444416256695",
-   "uf": "PA",
-   "cidade": "MAE DO RIO",
-   "bairro": "Nova Esperança",
-   "endereco": "RUA PRIMEIRO DE MAIO, N. 354,",
-   "preco": 63714.85,
-   "valor_avaliacao": 114000.0,
-   "desconto": 44.11,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 47.79 de área privativa, 228.12 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416256695",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.056788,
-    "lng": -47.5426352
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444406390658",
    "uf": "PA",
    "cidade": "MAE DO RIO",
@@ -3187,48 +2731,6 @@
     "fonte": "google",
     "lat": -2.0557605,
     "lng": -47.5505906
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444412765609",
-   "uf": "PA",
-   "cidade": "MAE DO RIO",
-   "bairro": "TUBILÂNDIA",
-   "endereco": "RUA JATAI, N. 385,",
-   "preco": 75884.78,
-   "valor_avaliacao": 131000.0,
-   "desconto": 42.08,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 55.00 de área privativa, 139.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412765609",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.034109,
-    "lng": -47.5615736
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444408987457",
-   "uf": "PA",
-   "cidade": "MAE DO RIO",
-   "bairro": "CASTANHEIRA",
-   "endereco": "RUA HERACLITO PINHEIRO, N. 202,",
-   "preco": 73567.68,
-   "valor_avaliacao": 127000.0,
-   "desconto": 42.08,
-   "financiamento": "Sim",
-   "descricao": "Casa, 67.20 de área total, 67.20 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408987457",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.0407058,
-    "lng": -47.5628196
    },
    "geo_pendente": false
   },
@@ -3296,12 +2798,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444406548324",
+   "uf": "PA",
+   "cidade": "MAE DO RIO",
+   "bairro": "SILAS FREITAS",
+   "endereco": "R. DO NACIONAL, N. 314,",
+   "preco": 115000.0,
+   "valor_avaliacao": 115000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 62.25 de área total, 62.25 de área privativa, 162.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406548324",
+   "tipo": "casa"
+  },
+  {
    "id": "10314873",
    "uf": "PA",
    "cidade": "MAE DO RIO",
    "bairro": "BOM SUCESSO",
    "endereco": "TRAVESSA DO KM 47 II, N. 00",
-   "preco": 913000.0,
+   "preco": 1592177.27,
    "valor_avaliacao": 690000.0,
    "desconto": 0.0,
    "financiamento": "Não",
@@ -3322,12 +2839,12 @@
    "cidade": "MARABA",
    "bairro": "DELTA PARK 2 ETAPA",
    "endereco": "RUA 24, N. 0, QD59 LT34B",
-   "preco": 84518.8,
+   "preco": 82103.98,
    "valor_avaliacao": 163000.0,
-   "desconto": 48.15,
+   "desconto": 49.63,
    "financiamento": "Não",
    "descricao": "Terreno, 60.00 de área total, 0.00 de área privativa, 155.08 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423476220",
    "tipo": "terreno",
    "geo": {
@@ -3355,27 +2872,6 @@
     "fonte": "google",
     "lat": -5.2903668,
     "lng": -49.0890673
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444414062567",
-   "uf": "PA",
-   "cidade": "MARABA",
-   "bairro": "SAO FELIX II",
-   "endereco": "RUA DAS ROSEIRAS, QD 11 LT 28",
-   "preco": 130715.48,
-   "valor_avaliacao": 213000.0,
-   "desconto": 38.64,
-   "financiamento": "Sim",
-   "descricao": "Casa, 0.00 de área total, 69.60 de área privativa, 135.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414062567",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.285805,
-    "lng": -49.0874426
    },
    "geo_pendente": false
   },
@@ -3418,48 +2914,6 @@
     "fonte": "google",
     "lat": -5.3671133,
     "lng": -49.1230982
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444403944662",
-   "uf": "PA",
-   "cidade": "MARAPANIM",
-   "bairro": "BAIRRO DA BARRACA",
-   "endereco": "TRAVESSA BOM INTENTO, N. 955, 955,",
-   "preco": 149062.55,
-   "valor_avaliacao": 279000.0,
-   "desconto": 46.58,
-   "financiamento": "Sim",
-   "descricao": "Casa, 310.08 de área total, 310.08 de área privativa, 363.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444403944662",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -0.709085,
-    "lng": -47.7022718
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444423536586",
-   "uf": "PA",
-   "cidade": "MARITUBA",
-   "bairro": "SAO JOAO",
-   "endereco": "RODOVIA ALÇA VIÁRIA PA-150 KM 45, N. SN, LOTE 15",
-   "preco": 1156725.45,
-   "valor_avaliacao": 1815000.0,
-   "desconto": 36.27,
-   "financiamento": "Sim",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 10000.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444423536586",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.3828973,
-    "lng": -48.3582142
    },
    "geo_pendente": false
   },
@@ -3511,12 +2965,12 @@
    "cidade": "MOCAJUBA",
    "bairro": "BAIRRO CAMPINA",
    "endereco": "RUA LAURO SABÁ, N. 170",
-   "preco": 51206.4,
+   "preco": 49858.86,
    "valor_avaliacao": 116000.0,
-   "desconto": 55.86,
+   "desconto": 57.02,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 84.00 de área privativa, 180.00 de área do terreno,  3 qto(s), a.serv, WC, 2 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406456365",
    "tipo": "casa",
    "geo": {
@@ -3548,27 +3002,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444403685225",
-   "uf": "PA",
-   "cidade": "MOCAJUBA",
-   "bairro": "CENTRO",
-   "endereco": "RUA MANOEL DE SOUZA FURTADO, N. 1400,",
-   "preco": 82182.47,
-   "valor_avaliacao": 136000.0,
-   "desconto": 39.58,
-   "financiamento": "Não",
-   "descricao": "Casa, 79.50 de área total, 79.50 de área privativa, 150.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444403685225",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.57857,
-    "lng": -49.50530200000001
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444404435206",
    "uf": "PA",
    "cidade": "MOCAJUBA",
@@ -3579,7 +3012,7 @@
    "desconto": 37.06,
    "financiamento": "Não",
    "descricao": "Casa, 128.00 de área total, 128.00 de área privativa, 441.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444404435206",
    "tipo": "casa",
    "geo": {
@@ -3616,12 +3049,12 @@
    "cidade": "MOJU",
    "bairro": "BAIRRO ALTO",
    "endereco": "TRAVESSA COLONIAL, N. 50, QUADRA 59, LOTE 15",
-   "preco": 190158.65,
+   "preco": 184725.55,
    "valor_avaliacao": 341000.0,
-   "desconto": 44.24,
+   "desconto": 45.83,
    "financiamento": "Não",
    "descricao": "Casa, 150.00 de área total, 150.00 de área privativa, 264.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418525377",
    "tipo": "casa",
    "geo": {
@@ -3637,12 +3070,12 @@
    "cidade": "MOJU",
    "bairro": "CENTRO",
    "endereco": "RUA SANTA CATARINA, N. SN, LOTE 20,QUADRA 72",
-   "preco": 113296.19,
+   "preco": 110149.07,
    "valor_avaliacao": 200000.0,
-   "desconto": 43.36,
+   "desconto": 44.93,
    "financiamento": "Não",
    "descricao": "Casa, 119.00 de área total, 119.00 de área privativa, 141.70 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418001076",
    "tipo": "casa",
    "geo": {
@@ -3763,12 +3196,12 @@
    "cidade": "NOVO PROGRESSO",
    "bairro": "SETOR INDUSTRIAL",
    "endereco": "RUA SUCUPIRA, N. SN, LT 01 QD 510 SETOR 18",
-   "preco": 57675.27,
+   "preco": 53238.71,
    "valor_avaliacao": 152000.0,
-   "desconto": 62.06,
+   "desconto": 64.98,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 994.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444405011930",
    "tipo": "terreno",
    "geo": {
@@ -3784,12 +3217,12 @@
    "cidade": "NOVO REPARTIMENTO",
    "bairro": "BAIRRO DOM PEDRO I",
    "endereco": "RUA BELA VISTA, N. SN, QUADRA 11",
-   "preco": 246481.3,
+   "preco": 239438.98,
    "valor_avaliacao": 442000.0,
-   "desconto": 44.24,
-   "financiamento": "Sim",
+   "desconto": 45.83,
+   "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 3200.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444423382872",
    "tipo": "terreno",
    "geo": {
@@ -4031,6 +3464,42 @@
    "geo_pendente": false
   },
   {
+   "id": "8787704451410",
+   "uf": "PA",
+   "cidade": "PARAGOMINAS",
+   "bairro": "TROPICAL",
+   "endereco": "AV. MARIZA ROCHA COELHO FERNANDES, N. 1257, CASA 12D  MOD. D",
+   "preco": 190000.0,
+   "valor_avaliacao": 190000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 53.37 de área total, 53.37 de área privativa, 104.33 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787704451410",
+   "tipo": "casa"
+  },
+  {
+   "id": "1444406579582",
+   "uf": "PA",
+   "cidade": "SANTA BARBARA DO PARA",
+   "bairro": "BAIRRO PAU D ARCO",
+   "endereco": "RODOVIA AUGUSTO MEIRA FILHO (TRAVESSA RUBI), N. S/N, PA391 KM13 QD B LT A6 CH JD PAU DARCO",
+   "preco": 38136.13,
+   "valor_avaliacao": 71180.71,
+   "desconto": 46.43,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 70.00 de área privativa, 1275.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444406579582",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -1.2001978,
+    "lng": -48.30654999999999
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444401515207",
    "uf": "PA",
    "cidade": "SANTA BARBARA DO PARA",
@@ -4048,27 +3517,6 @@
     "fonte": "google",
     "lat": -1.2349224,
     "lng": -48.2711167
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444406579582",
-   "uf": "PA",
-   "cidade": "SANTA BARBARA DO PARA",
-   "bairro": "BAIRRO PAU D ARCO",
-   "endereco": "RODOVIA AUGUSTO MEIRA FILHO (TRAVESSA RUBI), N. S/N, PA391 KM13 QD B LT A6 CH JD PAU DARCO",
-   "preco": 39166.83,
-   "valor_avaliacao": 71180.71,
-   "desconto": 44.98,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 70.00 de área privativa, 1275.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444406579582",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.2001978,
-    "lng": -48.30654999999999
    },
    "geo_pendente": false
   },
@@ -4111,27 +3559,6 @@
     "fonte": "google",
     "lat": -1.2001978,
     "lng": -48.30655
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444406696641",
-   "uf": "PA",
-   "cidade": "SANTA BARBARA DO PARA",
-   "bairro": "PAU D ARCO",
-   "endereco": "ESTRADA DO GENIPAUBA, N. SN, LT 03, QD 02, LOTEAMENTO RES DO TOM",
-   "preco": 42987.38,
-   "valor_avaliacao": 74000.0,
-   "desconto": 41.91,
-   "financiamento": "Não",
-   "descricao": "Casa, 61.55 de área total, 61.55 de área privativa, 128.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406696641",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -1.2371708,
-    "lng": -48.2732007
    },
    "geo_pendente": false
   },
@@ -4199,17 +3626,47 @@
    "geo_pendente": false
   },
   {
+   "id": "8787709882827",
+   "uf": "PA",
+   "cidade": "SANTAREM",
+   "bairro": "MAICA",
+   "endereco": "R. A, N. 1787, CS 53  LT 53",
+   "preco": 175000.0,
+   "valor_avaliacao": 175000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 45.36 de área total, 45.36 de área privativa, 305.64 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709882827",
+   "tipo": "casa"
+  },
+  {
+   "id": "1444415960650",
+   "uf": "PA",
+   "cidade": "SANTAREM",
+   "bairro": "VILA PLANALTO",
+   "endereco": "RUA DAS MANGUEIRAS, N. 407, LT AE9",
+   "preco": 2023000.0,
+   "valor_avaliacao": 2023000.0,
+   "desconto": 0.0,
+   "financiamento": "Sim",
+   "descricao": "Casa, 556.41 de área total, 556.41 de área privativa, 1117.48 de área do terreno,  4 qto(s), varanda, a.serv, WC, 2 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444415960650",
+   "tipo": "casa"
+  },
+  {
    "id": "8444405361247",
    "uf": "PA",
    "cidade": "SANTO ANTONIO DO TAUA",
    "bairro": "SOL NASCENTE",
    "endereco": "TRAVESSA SANTO AMARO, N. 13, LT 13 QD A",
-   "preco": 52511.5,
+   "preco": 51092.27,
    "valor_avaliacao": 94000.0,
-   "desconto": 44.14,
+   "desconto": 45.65,
    "financiamento": "Não",
    "descricao": "Casa, 66.33 de área total, 66.33 de área privativa, 166.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405361247",
    "tipo": "casa",
    "geo": {
@@ -4241,6 +3698,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444437170765",
+   "uf": "PA",
+   "cidade": "SANTO ANTONIO DO TAUA",
+   "bairro": "BAIRRO SOL NASCENTE",
+   "endereco": "RUA DAS CEREJEIRAS, N. 38, LT 38 QD 33",
+   "preco": 100741.08,
+   "valor_avaliacao": 170000.0,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Casa, 65.05 de área total, 65.05 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444437170765",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -1.1547239,
+    "lng": -48.1299865
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787701889822",
    "uf": "PA",
    "cidade": "SAO CAETANO DE ODIVELAS",
@@ -4262,17 +3740,38 @@
    "geo_pendente": false
   },
   {
+   "id": "1555539038819",
+   "uf": "PA",
+   "cidade": "SAO DOMINGOS DO ARAGUAIA",
+   "bairro": "CENTRO",
+   "endereco": "RUA ACRISIO SANTOS, N. 134,",
+   "preco": 127772.93,
+   "valor_avaliacao": 232000.0,
+   "desconto": 44.93,
+   "financiamento": "Não",
+   "descricao": "Casa, 113.62 de área total, 113.62 de área privativa, 568.00 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555539038819",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.5425928,
+    "lng": -48.73116659999999
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787702046365",
    "uf": "PA",
    "cidade": "SAO DOMINGOS DO CAPIM",
    "bairro": "PONTO CERTO",
    "endereco": "TRAVESSA PROJETADA 04, N. SN, LT 73",
-   "preco": 45639.55,
+   "preco": 44438.51,
    "valor_avaliacao": 87000.0,
-   "desconto": 47.55,
+   "desconto": 48.93,
    "financiamento": "Não",
    "descricao": "Casa, 54.18 de área total, 54.18 de área privativa, 160.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787702046365",
    "tipo": "casa",
    "geo": {
@@ -4293,7 +3792,7 @@
    "desconto": 41.91,
    "financiamento": "Não",
    "descricao": "Casa, 54.18 de área total, 54.18 de área privativa, 160.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787702209922",
    "tipo": "casa",
    "geo": {
@@ -4304,23 +3803,59 @@
    "geo_pendente": false
   },
   {
+   "id": "8444432934694",
+   "uf": "PA",
+   "cidade": "SAO FELIX DO XINGU",
+   "bairro": "JARDIM NOVO PLANALTO",
+   "endereco": "AV. ABDEL CARIM ASSAD SALOMAO, N. SN, LT 1  QD 24  SETOR 12",
+   "preco": 227000.0,
+   "valor_avaliacao": 195000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 73.90 de área total, 73.90 de área privativa, 186.60 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444432934694",
+   "tipo": "casa"
+  },
+  {
    "id": "8444413196004",
    "uf": "PA",
    "cidade": "SAO FRANCISCO DO PARA",
    "bairro": "ALMIR GABRIEL",
    "endereco": "RUA CONCEIÇÃO AURELIO, N. 121,",
-   "preco": 67468.4,
+   "preco": 65644.93,
    "valor_avaliacao": 125914.4,
-   "desconto": 46.42,
+   "desconto": 47.87,
    "financiamento": "Não",
    "descricao": "Casa, 51.67 de área total, 51.67 de área privativa, 120.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413196004",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -1.1774659,
     "lng": -47.7934035
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1444419144903",
+   "uf": "PA",
+   "cidade": "SAO LUIZ DO TAPAJOS",
+   "bairro": "JARDIM AMERICA II",
+   "endereco": "AV DOS BURITIS, N. SN, LT 08 QD 16",
+   "preco": 204703.41,
+   "valor_avaliacao": 447000.0,
+   "desconto": 54.21,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 70.00 de área privativa, 250.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419144903",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.240207,
+    "lng": -56.0128961
    },
    "geo_pendente": false
   },
@@ -4388,27 +3923,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444404365054",
-   "uf": "PA",
-   "cidade": "TAILANDIA",
-   "bairro": "AEROPORTO",
-   "endereco": "TRAVESSA BUJARU, N. SN, LT 7B QD BN",
-   "preco": 164000.0,
-   "valor_avaliacao": 164000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 69.96 de área privativa, 251.30 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444404365054",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.938357,
-    "lng": -48.9485117
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444404800069",
    "uf": "PA",
    "cidade": "TAILANDIA",
@@ -4428,6 +3942,21 @@
     "lng": -47.3682078
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444407478567",
+   "uf": "PA",
+   "cidade": "TAILANDIA",
+   "bairro": "BAIRRO AEROPORTO",
+   "endereco": "TRAVESSA ATURIÁ, N. SN, LT 13 QD 02",
+   "preco": 127000.0,
+   "valor_avaliacao": 127000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 50.02 de área total, 52.02 de área privativa, 149.20 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407478567",
+   "tipo": "casa"
   },
   {
    "id": "8444408079534",
@@ -4577,27 +4106,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555536768741",
-   "uf": "PA",
-   "cidade": "TAILANDIA",
-   "bairro": "GREENVILIE",
-   "endereco": "RUA SADIR WALTER SUFREDINI, N. SN, LT 04 QD G",
-   "preco": 123000.0,
-   "valor_avaliacao": 123000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 53.00 de área total, 53.00 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555536768741",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.9563761,
-    "lng": -48.95152119999999
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787700996331",
    "uf": "PA",
    "cidade": "TAILANDIA",
@@ -4615,6 +4123,27 @@
     "fonte": "google",
     "lat": -2.9582495,
     "lng": -48.9343026
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444439600520",
+   "uf": "PA",
+   "cidade": "TAILANDIA",
+   "bairro": "RESIDENCIAL TEXAS",
+   "endereco": "RUA GRAVIOLA, N. SN, LT 14 QD 14",
+   "preco": 67286.09,
+   "valor_avaliacao": 60000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 200.00 de área do terreno.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444439600520",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -2.916187,
+    "lng": -48.952431
    },
    "geo_pendente": false
   },
@@ -4640,6 +4169,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8555536768741",
+   "uf": "PA",
+   "cidade": "TAILANDIA",
+   "bairro": "GREENVILIE",
+   "endereco": "RUA SADIR WALTER SUFREDINI, N. SN, LT 04 QD G",
+   "preco": 181474.37,
+   "valor_avaliacao": 123000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 53.00 de área total, 53.00 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555536768741",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -2.9563761,
+    "lng": -48.95152119999999
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8555537296568",
    "uf": "PA",
    "cidade": "TAILANDIA",
@@ -4661,23 +4211,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8444439600520",
+   "id": "1444404365054",
    "uf": "PA",
    "cidade": "TAILANDIA",
-   "bairro": "RESIDENCIAL TEXAS",
-   "endereco": "RUA GRAVIOLA, N. SN, LT 14 QD 14",
-   "preco": 189214.34,
-   "valor_avaliacao": 60000.0,
+   "bairro": "AEROPORTO",
+   "endereco": "TRAVESSA BUJARU, N. SN, LT 7B QD BN",
+   "preco": 444832.17,
+   "valor_avaliacao": 164000.0,
    "desconto": 0.0,
    "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 200.00 de área do terreno.",
+   "descricao": "Casa, 0.00 de área total, 69.96 de área privativa, 251.30 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444439600520",
-   "tipo": "terreno",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444404365054",
+   "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -2.916187,
-    "lng": -48.952431
+    "lat": -2.938357,
+    "lng": -48.9485117
    },
    "geo_pendente": false
   },
@@ -4692,7 +4242,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Comercial, 348.00 de área total, 348.00 de área privativa, 2660.00 de área do terreno,  1 qto(s).",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555514488233",
    "tipo": "comercial",
    "geo": {
@@ -4708,12 +4258,12 @@
    "cidade": "TOME-ACU",
    "bairro": "QUATRO BOCAS",
    "endereco": "KM-09 RODOVIA PA-140 RUA 16, N. SN, QD 20 LT 37",
-   "preco": 73824.58,
+   "preco": 71715.3,
    "valor_avaliacao": 151000.0,
-   "desconto": 51.11,
+   "desconto": 52.51,
    "financiamento": "Não",
    "descricao": "Casa, 51.32 de área total, 51.32 de área privativa, 203.78 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414417535",
    "tipo": "casa",
    "geo": {
@@ -4729,12 +4279,12 @@
    "cidade": "TOME-ACU",
    "bairro": "QUATRO BOCAS",
    "endereco": "RUA 18, N. SN, LT 10 QD 21",
-   "preco": 72872.55,
+   "preco": 70903.02,
    "valor_avaliacao": 136000.0,
-   "desconto": 46.42,
+   "desconto": 47.87,
    "financiamento": "Não",
    "descricao": "Casa, 60.00 de área total, 60.00 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555532963426",
    "tipo": "casa",
    "geo": {
@@ -4776,7 +4326,7 @@
    "desconto": 48.77,
    "financiamento": "Não",
    "descricao": "Casa, 132.66 de área total, 132.66 de área privativa, 312.95 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410765695",
    "tipo": "casa",
    "geo": {
@@ -4787,38 +4337,17 @@
    "geo_pendente": false
   },
   {
-   "id": "8444429740612",
-   "uf": "PA",
-   "cidade": "TUCURUI",
-   "bairro": "GETAT",
-   "endereco": "RUA BAHIA, N. SN, QUADRA 52 LOTE 16",
-   "preco": 109011.7,
-   "valor_avaliacao": 204000.0,
-   "desconto": 46.57,
-   "financiamento": "Sim",
-   "descricao": "Casa, 69.47 de área total, 169.47 de área privativa, 186.86 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429740612",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.749964,
-    "lng": -49.6768286
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444403794792",
    "uf": "PA",
    "cidade": "TUCURUI",
    "bairro": "SAO JOSE",
    "endereco": "RUA LAURO SODRE, N. SN, BR 422 KM 01",
-   "preco": 238347.43,
+   "preco": 231905.61,
    "valor_avaliacao": 422000.0,
-   "desconto": 43.52,
-   "financiamento": "Sim",
+   "desconto": 45.05,
+   "financiamento": "Não",
    "descricao": "Gleba, 0.00 de área total, 0.00 de área privativa, 2983.46 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444403794792",
    "tipo": "gleba",
    "geo": {
@@ -4834,39 +4363,18 @@
    "cidade": "TUCURUI",
    "bairro": "COLINAS",
    "endereco": "TRAVESSA ALCINDO LEAL, N. 4,",
-   "preco": 262700.95,
+   "preco": 255403.7,
    "valor_avaliacao": 458000.0,
-   "desconto": 42.65,
-   "financiamento": "Sim",
+   "desconto": 44.24,
+   "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 208.00 de área privativa, 146.64 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444406163386",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -3.7681713,
     "lng": -49.6682992
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444415798763",
-   "uf": "PA",
-   "cidade": "TUCURUI",
-   "bairro": "NOVA TUCURUI",
-   "endereco": "TRAVESSA JOÃO BARROSO, N. SN, LOTE N° 01",
-   "preco": 141620.24,
-   "valor_avaliacao": 225000.0,
-   "desconto": 37.06,
-   "financiamento": "Não",
-   "descricao": "Casa, 89.98 de área total, 89.98 de área privativa, 155.92 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444415798763",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.7729829,
-    "lng": -49.665036
    },
    "geo_pendente": false
   },
@@ -4892,25 +4400,19 @@
    "geo_pendente": false
   },
   {
-   "id": "1444418221912",
+   "id": "8444408327376",
    "uf": "PA",
    "cidade": "TUCURUI",
-   "bairro": "SAO SEBASTIAO",
-   "endereco": "RUA AMAZONAS, N. 97,",
-   "preco": 353709.44,
-   "valor_avaliacao": 555000.0,
-   "desconto": 36.27,
-   "financiamento": "Sim",
-   "descricao": "Casa, 223.60 de área total, 223.60 de área privativa, 243.04 de área do terreno,  2 qto(s), varanda, a.serv, WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418221912",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.770061699999999,
-    "lng": -49.6689185
-   },
-   "geo_pendente": false
+   "bairro": "SANTA MONICA",
+   "endereco": "RUA H, N. 07B,",
+   "preco": 200000.0,
+   "valor_avaliacao": 200000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 66.48 de área total, 66.48 de área privativa, 199.37 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408327376",
+   "tipo": "casa"
   },
   {
    "id": "1444419004508",
@@ -4939,18 +4441,39 @@
    "cidade": "ULIANOPOLIS",
    "bairro": "ULIANÓPOLIS",
    "endereco": "AVENIDA GUERINO ULIANO, N. S/N, QUADRA C,LTS 3,5,9,11,13,15, 17,19 E 2",
-   "preco": 471643.81,
+   "preco": 424479.42,
    "valor_avaliacao": 1693000.0,
-   "desconto": 72.15,
+   "desconto": 74.93,
    "financiamento": "Não",
    "descricao": "Galpão, 0.00 de área total, 1000.00 de área privativa, 3600.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10147855",
    "tipo": "galpao",
    "geo": {
     "fonte": "google",
     "lat": -3.7457216,
     "lng": -47.4985635
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444425511511",
+   "uf": "PA",
+   "cidade": "VIGIA",
+   "bairro": "LOT JARDIM DO VALLE",
+   "endereco": "RUA 01, N. 346,",
+   "preco": 87819.45,
+   "valor_avaliacao": 150000.0,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Casa, 66.00 de área total, 66.00 de área privativa, 172.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425511511",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -0.8741033,
+    "lng": -48.1107851
    },
    "geo_pendente": false
   },
@@ -4986,7 +4509,7 @@
    "desconto": 40.36,
    "financiamento": "Não",
    "descricao": "Casa, 46.88 de área total, 46.88 de área privativa, 98.74 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8320000001454",
    "tipo": "casa",
    "geo": {
@@ -5028,7 +4551,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Casa, 207.76 de área total, 147.76 de área privativa, 300.00 de área do terreno,  3 qto(s), a.serv, WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444416359500",
    "tipo": "casa",
    "geo": {

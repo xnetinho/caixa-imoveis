@@ -1,9 +1,9 @@
 {
  "uf": "SC",
- "data_geracao_caixa": "09/12/2026",
- "coletado_em": "10/12/2026 03:18",
+ "data_geracao_caixa": "11/12/2026",
+ "coletado_em": "12/12/2026 03:18",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_SC.csv",
- "total": 166,
+ "total": 174,
  "colunas": [
   "id",
   "uf",
@@ -19,6 +19,21 @@
   "link"
  ],
  "imoveis": [
+  {
+   "id": "8444402057032",
+   "uf": "SC",
+   "cidade": "ARAQUARI",
+   "bairro": "ITINGA",
+   "endereco": "RUA MARCIA DA MAIA VICENTE, N. 875, CASA 01",
+   "preco": 136597.45,
+   "valor_avaliacao": 226000.0,
+   "desconto": 39.56,
+   "financiamento": "Não",
+   "descricao": "Casa, 48.44 de área total, 45.04 de área privativa, 120.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444402057032",
+   "tipo": "casa"
+  },
   {
    "id": "8444421104598",
    "uf": "SC",
@@ -58,69 +73,6 @@
     "fonte": "google",
     "lat": -26.4059723,
     "lng": -48.8077783
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444432552791",
-   "uf": "SC",
-   "cidade": "ARARANGUA",
-   "bairro": "INDUSTRIAL",
-   "endereco": "RUA 06, N. 63,",
-   "preco": 126926.84,
-   "valor_avaliacao": 210000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Casa, 46.00 de área total, 46.00 de área privativa, 300.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444432552791",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -28.9488722,
-    "lng": -49.5467703
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444422529233",
-   "uf": "SC",
-   "cidade": "ARARANGUA",
-   "bairro": "MATO ALTO",
-   "endereco": "RUA JOSE ROBERTO PAULINO, N. 358, G10LOTEAMENTO CIDADE DAS AVENIDAS",
-   "preco": 223060.01,
-   "valor_avaliacao": 350000.0,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Casa, 69.77 de área total, 69.77 de área privativa, 240.00 de área do terreno,  1 qto(s), 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444422529233",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -28.958616,
-    "lng": -49.5045034
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444423293489",
-   "uf": "SC",
-   "cidade": "ARARANGUA",
-   "bairro": "JARDIM DAS AVENIDAS",
-   "endereco": "RUA DAS ORQUIDEAS, N. 1047, LT 14 QD H",
-   "preco": 382388.58,
-   "valor_avaliacao": 600000.0,
-   "desconto": 36.27,
-   "financiamento": "Sim",
-   "descricao": "Casa, 115.00 de área total, 64.00 de área privativa, 416.00 de área do terreno, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444423293489",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -28.9485513,
-    "lng": -49.460656
    },
    "geo_pendente": false
   },
@@ -240,34 +192,13 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 194.08 de área privativa, 390.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10307864",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -28.9864803,
     "lng": -49.4158667
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444419342136",
-   "uf": "SC",
-   "cidade": "BALNEARIO CAMBORIU",
-   "bairro": "CENTRO",
-   "endereco": "RUA 4000, N. 100, Apto 801, VG 09 09A E 14",
-   "preco": 2444100.34,
-   "valor_avaliacao": 3835000.0,
-   "desconto": 36.27,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 330.15 de área total, 136.45 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, 2 sala(s), 1 lavabo(s), cozinha, 3 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419342136",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -27.0053371,
-    "lng": -48.6167544
    },
    "geo_pendente": false
   },
@@ -293,25 +224,19 @@
    "geo_pendente": false
   },
   {
-   "id": "8444416800697",
+   "id": "10322140",
    "uf": "SC",
-   "cidade": "BALNEARIO RINCAO",
-   "bairro": "COM R. PROJETADA 4",
-   "endereco": "RUA PROJETADA, N. 01, CASA GEMINADA Nº 5",
-   "preco": 117860.63,
-   "valor_avaliacao": 195000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Casa, 58.72 de área total, 57.06 de área privativa, 402.60 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416800697",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -28.8088606,
-    "lng": -49.2384616
-   },
-   "geo_pendente": false
+   "cidade": "BALNEARIO CAMBORIU",
+   "bairro": "CENTRO",
+   "endereco": "RUA 904, N. 210, Apto 302",
+   "preco": 2090000.0,
+   "valor_avaliacao": 1100000.0,
+   "desconto": 0.0,
+   "financiamento": "Sim",
+   "descricao": "Apartamento, 0.00 de área total, 111.83 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, churrasqueira, 1 sala(s), 1 lavabo(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10322140",
+   "tipo": "apartamento"
   },
   {
    "id": "8787718599679",
@@ -387,13 +312,34 @@
    "desconto": 37.06,
    "financiamento": "Não",
    "descricao": "Apartamento, 54.07 de área total, 45.79 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415383685",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -26.9921241,
     "lng": -49.097008
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444435519388",
+   "uf": "SC",
+   "cidade": "BLUMENAU",
+   "bairro": "PASSO MANSO",
+   "endereco": "RUA ELVIRA BORNHOFEN, N. 200, Apto 41, BL 01 VG 141",
+   "preco": 179368.28,
+   "valor_avaliacao": 230000.0,
+   "desconto": 22.02,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 45.58 de área total, 41.36 de área privativa, 0.00 de área do terreno, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435519388",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -26.9053785,
+    "lng": -49.1535473
    },
    "geo_pendente": false
   },
@@ -457,27 +403,6 @@
     "fonte": "google",
     "lat": -26.8566094,
     "lng": -49.1085924
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444435519388",
-   "uf": "SC",
-   "cidade": "BLUMENAU",
-   "bairro": "PASSO MANSO",
-   "endereco": "RUA ELVIRA BORNHOFEN, N. 200, Apto 41, BL 01 VG 141",
-   "preco": 230000.0,
-   "valor_avaliacao": 230000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 45.58 de área total, 41.36 de área privativa, 0.00 de área do terreno, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435519388",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -26.9053785,
-    "lng": -49.1535473
    },
    "geo_pendente": false
   },
@@ -587,6 +512,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8787711869549",
+   "uf": "SC",
+   "cidade": "BLUMENAU",
+   "bairro": "ITOUPAVA CENTRAL",
+   "endereco": "RUA GUSTAVO ZIMMERMANN, N. 5095, Apto 102, VG 02 1º PAV BL A",
+   "preco": 300000.0,
+   "valor_avaliacao": 250000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 71.87 de área total, 44.28 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711869549",
+   "tipo": "apartamento"
+  },
+  {
    "id": "1555525723727",
    "uf": "SC",
    "cidade": "BOM JESUS DO OESTE",
@@ -597,7 +537,7 @@
    "desconto": 39.46,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 251.71 de área privativa, 400.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555525723727",
    "tipo": "casa",
    "geo": {
@@ -618,29 +558,8 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 364.29 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10307855",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -27.1422382,
-    "lng": -48.5149393
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10307856",
-   "uf": "SC",
-   "cidade": "BOMBINHAS",
-   "bairro": "Bombas",
-   "endereco": "RUA BEIJA-FLOR (ANTIGA RUA B), N. 00, LT 113",
-   "preco": 251101.83,
-   "valor_avaliacao": 394000.0,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 398.28 de área do terreno.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10307856",
    "tipo": "terreno",
    "geo": {
     "fonte": "google",
@@ -660,7 +579,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 352.50 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10307857",
    "tipo": "terreno",
    "geo": {
@@ -681,7 +600,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 364.29 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10307859",
    "tipo": "terreno",
    "geo": {
@@ -702,7 +621,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 364.29 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10307860",
    "tipo": "terreno",
    "geo": {
@@ -723,7 +642,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 364.29 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10307861",
    "tipo": "terreno",
    "geo": {
@@ -760,9 +679,9 @@
    "cidade": "BRUSQUE",
    "bairro": "CENTRO I",
    "endereco": "PRACA BARAO DE SCHNEEBURG, N. 39, Apto 102,",
-   "preco": 446677.65,
+   "preco": 476862.78,
    "valor_avaliacao": 801000.0,
-   "desconto": 44.24,
+   "desconto": 40.47,
    "financiamento": "Não",
    "descricao": "Apartamento, 156.86 de área total, 150.00 de área privativa, 0.00 de área do terreno, 1 sala(s), cozinha.",
    "modalidade": "Venda Online",
@@ -776,25 +695,19 @@
    "geo_pendente": false
   },
   {
-   "id": "8444413692109",
+   "id": "8444434266265",
    "uf": "SC",
    "cidade": "BRUSQUE",
-   "bairro": "RIO BRANCO",
-   "endereco": "RUA FAIZAO, N. 120, UNIDADE 02 B",
-   "preco": 214306.58,
+   "bairro": "LIMEIRA BAIXA",
+   "endereco": "RUA LUIZ ZEN, N. 940, 3",
+   "preco": 360000.0,
    "valor_avaliacao": 350000.0,
-   "desconto": 38.77,
+   "desconto": 0.0,
    "financiamento": "Não",
-   "descricao": "Casa, 91.20 de área total, 74.94 de área privativa, 91.20 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413692109",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -27.1212999,
-    "lng": -48.9452818
-   },
-   "geo_pendente": false
+   "descricao": "Casa, 78.49 de área total, 73.80 de área privativa, 109.60 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434266265",
+   "tipo": "casa"
   },
   {
    "id": "8444422025870",
@@ -816,6 +729,36 @@
     "lng": -48.9577164
    },
    "geo_pendente": false
+  },
+  {
+   "id": "1444422034374",
+   "uf": "SC",
+   "cidade": "BRUSQUE",
+   "bairro": "PRIMEIRO DE MAIO",
+   "endereco": "RUA BENTO FRANCISCO SGROTT, N. SN, LT B QD 06",
+   "preco": 1500000.0,
+   "valor_avaliacao": 1071000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 308.47 de área total, 308.47 de área privativa, 465.00 de área do terreno,  4 qto(s), a.serv, WC, 3 sala(s), 1 lavabo(s), cozinha, 2 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444422034374",
+   "tipo": "casa"
+  },
+  {
+   "id": "8444423025512",
+   "uf": "SC",
+   "cidade": "BRUSQUE",
+   "bairro": "DOM JOAQUIM",
+   "endereco": "RUA BEIRA RIO, N. 400, Apto 301C, BLOCO C",
+   "preco": 350000.0,
+   "valor_avaliacao": 233500.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 54.76 de área total, 54.76 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423025512",
+   "tipo": "apartamento"
   },
   {
    "id": "10321420",
@@ -860,6 +803,36 @@
    "geo_pendente": false
   },
   {
+   "id": "1444415622452",
+   "uf": "SC",
+   "cidade": "CAMPOS NOVOS",
+   "bairro": "BOA VISTA",
+   "endereco": "RUA PROJETADA J, N. 400, CASA 01",
+   "preco": 182271.89,
+   "valor_avaliacao": 286000.0,
+   "desconto": 36.27,
+   "financiamento": "Não",
+   "descricao": "Casa, 77.67 de área total, 74.97 de área privativa, 150.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444415622452",
+   "tipo": "casa"
+  },
+  {
+   "id": "1444419015291",
+   "uf": "SC",
+   "cidade": "CAMPOS NOVOS",
+   "bairro": "N Sra Lourdes",
+   "endereco": "RUA FREI ROGÉRIO, N. 94, QD 05 LT 02  LOT VITOR MENEGOTTO",
+   "preco": 228158.52,
+   "valor_avaliacao": 358000.0,
+   "desconto": 36.27,
+   "financiamento": "Não",
+   "descricao": "Casa, 89.08 de área total, 89.08 de área privativa, 375.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419015291",
+   "tipo": "casa"
+  },
+  {
    "id": "8444417605510",
    "uf": "SC",
    "cidade": "CAPIVARI DE BAIXO",
@@ -886,9 +859,9 @@
    "cidade": "CHAPECO",
    "bairro": "SEMINARIO",
    "endereco": "RUA CANARIOS DA TERRA, N. 468-D, Apto 104, BL 43 TERREO",
-   "preco": 206730.0,
+   "preco": 124038.0,
    "valor_avaliacao": 206730.0,
-   "desconto": 0.0,
+   "desconto": 40.0,
    "financiamento": "Não",
    "descricao": "Apartamento, 49.75 de área total, 48.04 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -898,6 +871,27 @@
     "fonte": "google",
     "lat": -27.1392963,
     "lng": -52.6055925
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1444421143358",
+   "uf": "SC",
+   "cidade": "CHAPECO",
+   "bairro": "CENTRO",
+   "endereco": "RUA ITAPETININGA, N. 165E, LT 23 QD 853",
+   "preco": 2030694.19,
+   "valor_avaliacao": 2100000.0,
+   "desconto": 3.31,
+   "financiamento": "Não",
+   "descricao": "Casa, 220.40 de área total, 220.40 de área privativa, 306.00 de área do terreno,  3 qto(s), a.serv, WC, 2 sala(s), 1 lavabo(s), cozinha, 2 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444421143358",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -27.1123041,
+    "lng": -52.6105814
    },
    "geo_pendente": false
   },
@@ -944,25 +938,34 @@
    "geo_pendente": false
   },
   {
-   "id": "1444421143358",
+   "id": "1444425278843",
    "uf": "SC",
    "cidade": "CHAPECO",
-   "bairro": "CENTRO",
-   "endereco": "RUA ITAPETININGA, N. 165E, LT 23 QD 853",
-   "preco": 2191952.5,
-   "valor_avaliacao": 2100000.0,
+   "bairro": "ARARAS",
+   "endereco": "RUA PEDRO BALDO, N. 53-D, LT 14 QD 5386",
+   "preco": 170000.0,
+   "valor_avaliacao": 170000.0,
    "desconto": 0.0,
    "financiamento": "Não",
-   "descricao": "Casa, 220.40 de área total, 220.40 de área privativa, 306.00 de área do terreno,  3 qto(s), a.serv, WC, 2 sala(s), 1 lavabo(s), cozinha, 2 vaga(s) de garagem.",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 252.00 de área do terreno.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444421143358",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -27.1123041,
-    "lng": -52.6105814
-   },
-   "geo_pendente": false
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444425278843",
+   "tipo": "terreno"
+  },
+  {
+   "id": "8787720101402",
+   "uf": "SC",
+   "cidade": "CHAPECO",
+   "bairro": "PALMITAL",
+   "endereco": "RUA ASSIS PROCOPIO DOS SANTOS, N. 89D, Apto 308, VAGA 22",
+   "preco": 374892.25,
+   "valor_avaliacao": 350000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 82.83 de área total, 54.93 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787720101402",
+   "tipo": "apartamento"
   },
   {
    "id": "10003975",
@@ -991,9 +994,9 @@
    "cidade": "CONCORDIA",
    "bairro": "ARVOREDO",
    "endereco": "RUA NEVIO BONASSI, N. 20, LOT 04 QD I",
-   "preco": 840000.0,
+   "preco": 598201.25,
    "valor_avaliacao": 660000.0,
-   "desconto": 0.0,
+   "desconto": 9.37,
    "financiamento": "Não",
    "descricao": "Casa, 159.22 de área total, 159.22 de área privativa, 614.48 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -1005,6 +1008,51 @@
     "lng": -52.0331522
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444404498303",
+   "uf": "SC",
+   "cidade": "CONCORDIA",
+   "bairro": "ITAIBA",
+   "endereco": "RUA TUPINAMBAS, N. 280, Apto 102, 2º PAV BOX Nº 102",
+   "preco": 270000.0,
+   "valor_avaliacao": 270000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 87.13 de área total, 51.26 de área privativa, 0.00 de área do terreno, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404498303",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8787703585200",
+   "uf": "SC",
+   "cidade": "CONCORDIA",
+   "bairro": "PARQUE DE EXPOSICOES",
+   "endereco": "RUA ALEXANDRE LORENZET, N. 135, Apto 102, BL 10",
+   "preco": 275000.0,
+   "valor_avaliacao": 275000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 77.20 de área total, 55.91 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703585200",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "10322996",
+   "uf": "SC",
+   "cidade": "CONCORDIA",
+   "bairro": "INDUSTRIARIOS",
+   "endereco": "RUA JULIO ROSIAK (ANTIGA RUA A), N. 41, QD C, LT 03",
+   "preco": 634343.68,
+   "valor_avaliacao": 620000.0,
+   "desconto": 0.0,
+   "financiamento": "Sim",
+   "descricao": "Casa, 0.00 de área total, 112.98 de área privativa, 477.74 de área do terreno.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10322996",
+   "tipo": "casa"
   },
   {
    "id": "1444417963958",
@@ -1028,27 +1076,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444437317260",
-   "uf": "SC",
-   "cidade": "CRICIUMA",
-   "bairro": "QUARTA LINHA",
-   "endereco": "RUA SD 368096, N. 98, Apto AP 44, BL 01",
-   "preco": 78201.87,
-   "valor_avaliacao": 135000.0,
-   "desconto": 42.08,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 49.90 de área total, 44.15 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444437317260",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -28.7887242,
-    "lng": -49.3678533
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787720158048",
    "uf": "SC",
    "cidade": "CRICIUMA",
@@ -1068,6 +1095,21 @@
     "lng": -49.3428833
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444431636487",
+   "uf": "SC",
+   "cidade": "CRICIUMA",
+   "bairro": "CENTRO",
+   "endereco": "RUA CORONEL MARCOS ROVARIS, N. 214, Apto 104,",
+   "preco": 156749.95,
+   "valor_avaliacao": 256000.0,
+   "desconto": 38.77,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 104.40 de área total, 94.00 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444431636487",
+   "tipo": "apartamento"
   },
   {
    "id": "10305191",
@@ -1101,13 +1143,34 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Casa, 194.37 de área total, 194.37 de área privativa, 672.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444412774456",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -28.7019206,
     "lng": -49.3624224
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787714149881",
+   "uf": "SC",
+   "cidade": "CRICIUMA",
+   "bairro": "MINA UNIAO",
+   "endereco": "RUA LIBANO JOSE GOMES, N. 715, Apto 302, BL 11",
+   "preco": 167797.19,
+   "valor_avaliacao": 202500.0,
+   "desconto": 17.14,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 50.20 de área total, 43.52 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714149881",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -28.6971427,
+    "lng": -49.4331107
    },
    "geo_pendente": false
   },
@@ -1150,27 +1213,6 @@
     "fonte": "google",
     "lat": -28.6948959,
     "lng": -49.4345923
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714149881",
-   "uf": "SC",
-   "cidade": "CRICIUMA",
-   "bairro": "MINA UNIAO",
-   "endereco": "RUA LIBANO JOSE GOMES, N. 715, Apto 302, BL 11",
-   "preco": 202500.0,
-   "valor_avaliacao": 202500.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 50.20 de área total, 43.52 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714149881",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -28.6971427,
-    "lng": -49.4331107
    },
    "geo_pendente": false
   },
@@ -1264,9 +1306,9 @@
    "cidade": "CUNHATAI",
    "bairro": "LOT ERNESTO DIEL",
    "endereco": "RUA MATHIAS THEISEN, N. SN, LT 06 QD 63",
-   "preco": 550000.0,
+   "preco": 330000.0,
    "valor_avaliacao": 550000.0,
-   "desconto": 0.0,
+   "desconto": 40.0,
    "financiamento": "Não",
    "descricao": "Casa, 156.21 de área total, 156.21 de área privativa, 421.97 de área do terreno, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -1285,12 +1327,12 @@
    "cidade": "CURITIBANOS",
    "bairro": "GETULIO VARGAS",
    "endereco": "RUA  AURACELIA ANDRADE LEMOS, N. 723, LT 17 QD 06A",
-   "preco": 108416.67,
+   "preco": 105319.05,
    "valor_avaliacao": 205000.0,
-   "desconto": 47.12,
+   "desconto": 48.63,
    "financiamento": "Não",
    "descricao": "Casa, 61.13 de área total, 61.13 de área privativa, 300.00 de área do terreno,  1 qto(s).",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444402334443",
    "tipo": "casa",
    "geo": {
@@ -1318,48 +1360,6 @@
     "fonte": "google",
     "lat": -27.2776171,
     "lng": -50.5747572
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10286344",
-   "uf": "SC",
-   "cidade": "FLORIANOPOLIS",
-   "bairro": "ESTREITO",
-   "endereco": "AVENIDA GOVERNADOR IVO SILVEIRA, N. 2487",
-   "preco": 1885892.67,
-   "valor_avaliacao": 3035000.0,
-   "desconto": 37.87,
-   "financiamento": "Sim",
-   "descricao": "Comercial, 0.00 de área total, 577.10 de área privativa, 362.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286344",
-   "tipo": "comercial",
-   "geo": {
-    "fonte": "google",
-    "lat": -27.6000431,
-    "lng": -48.59105
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444402998416",
-   "uf": "SC",
-   "cidade": "FLORIANOPOLIS",
-   "bairro": "CENTRO",
-   "endereco": "RUA DESEMBARGADOR ARNO HOESCHL, N. 121, Apto 102,",
-   "preco": 809389.16,
-   "valor_avaliacao": 1270000.0,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 149.18 de área total, 115.49 de área privativa, 0.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444402998416",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -27.5914017,
-    "lng": -48.5574342
    },
    "geo_pendente": false
   },
@@ -1469,27 +1469,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444439020566",
-   "uf": "SC",
-   "cidade": "GUARAMIRIM",
-   "bairro": "BEIRA RIO",
-   "endereco": "RUA MARIA PETRI ZANOTTI, N. 714, UN 2",
-   "preco": 224334.63,
-   "valor_avaliacao": 352000.0,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Casa, 61.39 de área total, 60.83 de área privativa, 65.87 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444439020566",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -26.4836731,
-    "lng": -48.9861789
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444405801697",
    "uf": "SC",
    "cidade": "HERVAL D'OESTE",
@@ -1500,55 +1479,13 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 696.50 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405801697",
    "tipo": "terreno",
    "geo": {
     "fonte": "google",
     "lat": -27.1529397,
     "lng": -51.4809115
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10309112",
-   "uf": "SC",
-   "cidade": "HERVAL D'OESTE",
-   "bairro": "ESTAÇÃO LUZERNA",
-   "endereco": "AVENIDA IVONEI ROQUE FIORENTIN, N. 10, ST 08, QD 12, LT 136",
-   "preco": 223060.01,
-   "valor_avaliacao": 350000.0,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 110.51 de área privativa, 360.00 de área do terreno.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10309112",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -27.1434523,
-    "lng": -51.4775247
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444423108850",
-   "uf": "SC",
-   "cidade": "ICARA",
-   "bairro": "BOA VISTA",
-   "endereco": "RUA JACARANDA, N. 156, SN  D240LOTEAMENTO RESERVA DA MATA  LO",
-   "preco": 88990.38,
-   "valor_avaliacao": 152000.0,
-   "desconto": 41.46,
-   "financiamento": "Não",
-   "descricao": "Casa, 52.08 de área total, 52.08 de área privativa, 360.19 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423108850",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -28.7957429,
-    "lng": -49.2969573
    },
    "geo_pendente": false
   },
@@ -1572,6 +1509,21 @@
     "lng": -49.3192792
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444418655309",
+   "uf": "SC",
+   "cidade": "ICARA",
+   "bairro": "ELLEDIO CECHINEL",
+   "endereco": "RUA PEDRO ANTONIO RODRIGUES, N. SN, QD 05 LT 02",
+   "preco": 260000.0,
+   "valor_avaliacao": 260000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 49.95 de área total, 49.95 de área privativa, 456.50 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444418655309",
+   "tipo": "casa"
   },
   {
    "id": "1444420089724",
@@ -1637,6 +1589,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444423062108",
+   "uf": "SC",
+   "cidade": "INDAIAL",
+   "bairro": "JOAO PAULO II",
+   "endereco": "RUA SANTA LURDES, N. 41, CS 03",
+   "preco": 153293.22,
+   "valor_avaliacao": 245000.0,
+   "desconto": 37.44,
+   "financiamento": "Não",
+   "descricao": "Casa, 51.52 de área total, 50.38 de área privativa, 352.34 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423062108",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -26.8911891,
+    "lng": -49.2638282
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787714107046",
    "uf": "SC",
    "cidade": "INDAIAL",
@@ -1654,27 +1627,6 @@
     "fonte": "google",
     "lat": -26.9176951,
     "lng": -49.2729601
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444423062108",
-   "uf": "SC",
-   "cidade": "INDAIAL",
-   "bairro": "JOAO PAULO II",
-   "endereco": "RUA SANTA LURDES, N. 41, CS 03",
-   "preco": 245000.0,
-   "valor_avaliacao": 245000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 51.52 de área total, 50.38 de área privativa, 352.34 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423062108",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -26.8911891,
-    "lng": -49.2638282
    },
    "geo_pendente": false
   },
@@ -1700,25 +1652,19 @@
    "geo_pendente": false
   },
   {
-   "id": "8555530894176",
+   "id": "8444423676394",
    "uf": "SC",
    "cidade": "ITAJAI",
-   "bairro": "ESPINHEIROS",
-   "endereco": "RUA FERMINO VIEIRA CORDEIRO, N. 1200, Apto 302, PAV 3 BL J",
-   "preco": 225328.06,
-   "valor_avaliacao": 368000.0,
-   "desconto": 38.77,
+   "bairro": "SAO VICENTE",
+   "endereco": "RUA ISRAEL DE ALMEIDA, N. 382, Apto 101,",
+   "preco": 309651.24,
+   "valor_avaliacao": 309651.24,
+   "desconto": 0.0,
    "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 56.16 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555530894176",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -26.8960595,
-    "lng": -48.7307556
-   },
-   "geo_pendente": false
+   "descricao": "Apartamento, 53.88 de área total, 47.50 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423676394",
+   "tipo": "apartamento"
   },
   {
    "id": "1444417115809",
@@ -1731,7 +1677,7 @@
    "desconto": 40.47,
    "financiamento": "Não",
    "descricao": "Apartamento, 416.88 de área total, 234.40 de área privativa, 0.00 de área do terreno,  4 qto(s), a.serv, WC, 2 sala(s), 2 lavabo(s), 4 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444417115809",
    "tipo": "apartamento",
    "geo": {
@@ -1763,44 +1709,23 @@
    "geo_pendente": false
   },
   {
-   "id": "1444418401155",
-   "uf": "SC",
-   "cidade": "ITUPORANGA",
-   "bairro": "CERRO NEGRO",
-   "endereco": "RODOVIA SC 350, N. SN, AREA 13",
-   "preco": 135011.3,
-   "valor_avaliacao": 220000.0,
-   "desconto": 38.64,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 800.22 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418401155",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -27.4705759,
-    "lng": -49.5746768
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787709370206",
+   "id": "8787709081603",
    "uf": "SC",
    "cidade": "JARAGUA DO SUL",
-   "bairro": "ILHA DA FIGUEIRA",
-   "endereco": "RUA MARTIM KOCHELLA, N. 350, Apto 706, BLOCO B",
-   "preco": 212469.66,
-   "valor_avaliacao": 347000.0,
-   "desconto": 38.77,
+   "bairro": "JARAGUA 99",
+   "endereco": "RUA 502  BERTHA WEEGE, N. 1550, Apto 302, BL 05 VG 32",
+   "preco": 132000.0,
+   "valor_avaliacao": 220000.0,
+   "desconto": 40.0,
    "financiamento": "Não",
-   "descricao": "Apartamento, 55.84 de área total, 46.92 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709370206",
+   "descricao": "Apartamento, 45.66 de área total, 38.40 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709081603",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -26.4925612,
-    "lng": -49.0405138
+    "lat": -26.5045821,
+    "lng": -49.13858399999999
    },
    "geo_pendente": false
   },
@@ -1817,27 +1742,6 @@
    "descricao": "Apartamento, 45.66 de área total, 38.40 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Licitação Aberta",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444437211615",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -26.5045821,
-    "lng": -49.13858399999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787709081603",
-   "uf": "SC",
-   "cidade": "JARAGUA DO SUL",
-   "bairro": "JARAGUA 99",
-   "endereco": "RUA 502  BERTHA WEEGE, N. 1550, Apto 302, BL 05 VG 32",
-   "preco": 220000.0,
-   "valor_avaliacao": 220000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 45.66 de área total, 38.40 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709081603",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -1885,6 +1789,48 @@
     "fonte": "google",
     "lat": -26.2648937,
     "lng": -48.8924604
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555525893450",
+   "uf": "SC",
+   "cidade": "JOINVILLE",
+   "bairro": "VILA NOVA",
+   "endereco": "RUA ROLF F PENSKY, N. 220, Apto 306, BL B VG 73",
+   "preco": 136800.0,
+   "valor_avaliacao": 228000.0,
+   "desconto": 40.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 62.64 de área total, 51.56 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555525893450",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -26.2853179,
+    "lng": -48.9008996
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555534546016",
+   "uf": "SC",
+   "cidade": "JOINVILLE",
+   "bairro": "VILA NOVA",
+   "endereco": "RUA SAO FIRMINO, N. 602, Apto 302, BL 06 VG 344",
+   "preco": 144000.0,
+   "valor_avaliacao": 240000.0,
+   "desconto": 40.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 60.77 de área total, 41.85 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555534546016",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -26.29168,
+    "lng": -48.9110112
    },
    "geo_pendente": false
   },
@@ -1973,46 +1919,19 @@
    "geo_pendente": false
   },
   {
-   "id": "8555525893450",
+   "id": "8555534493192",
    "uf": "SC",
    "cidade": "JOINVILLE",
    "bairro": "VILA NOVA",
-   "endereco": "RUA ROLF F PENSKY, N. 220, Apto 306, BL B VG 73",
-   "preco": 228000.0,
-   "valor_avaliacao": 228000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 62.64 de área total, 51.56 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555525893450",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -26.2853179,
-    "lng": -48.9008996
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555534546016",
-   "uf": "SC",
-   "cidade": "JOINVILLE",
-   "bairro": "VILA NOVA",
-   "endereco": "RUA SAO FIRMINO, N. 602, Apto 302, BL 06 VG 344",
+   "endereco": "RUA SAO FIRMINO, N. 602, Apto 501, BL 06 PAV 5 VG 341",
    "preco": 240000.0,
    "valor_avaliacao": 240000.0,
    "desconto": 0.0,
    "financiamento": "Não",
-   "descricao": "Apartamento, 60.77 de área total, 41.85 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "descricao": "Apartamento, 60.77 de área total, 41.85 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555534546016",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -26.29168,
-    "lng": -48.9110112
-   },
-   "geo_pendente": false
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555534493192",
+   "tipo": "apartamento"
   },
   {
    "id": "1444412780537",
@@ -2162,6 +2081,36 @@
    "geo_pendente": false
   },
   {
+   "id": "1444418382908",
+   "uf": "SC",
+   "cidade": "JOINVILLE",
+   "bairro": "FLORESTA",
+   "endereco": "RUA IPANEMA, N. 109,",
+   "preco": 1017406.56,
+   "valor_avaliacao": 975000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 287.00 de área total, 287.00 de área privativa, 480.00 de área do terreno,  6 qto(s), a.serv, WC, 2 sala(s), 1 lavabo(s).",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418382908",
+   "tipo": "casa"
+  },
+  {
+   "id": "8787713097195",
+   "uf": "SC",
+   "cidade": "JOINVILLE",
+   "bairro": "JOAO COSTA",
+   "endereco": "RUA ISRAEL, N. 68, Apto 201, BL 05",
+   "preco": 215930.0,
+   "valor_avaliacao": 200000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 64.72 de área total, 39.30 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713097195",
+   "tipo": "apartamento"
+  },
+  {
    "id": "1444415154335",
    "uf": "SC",
    "cidade": "JOINVILLE",
@@ -2223,6 +2172,21 @@
     "lng": -48.7970218
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444435635787",
+   "uf": "SC",
+   "cidade": "LAGES",
+   "bairro": "PROMORAR",
+   "endereco": "RUA JOSE MARIA RIBAS PINTO, N. 610, Apto 304, BL F",
+   "preco": 81964.82,
+   "valor_avaliacao": 140000.0,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 53.42 de área total, 46.50 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435635787",
+   "tipo": "apartamento"
   },
   {
    "id": "8444411253396",
@@ -2293,7 +2257,7 @@
    "cidade": "LAGUNA",
    "bairro": "LOT PRAIA DO SOL",
    "endereco": "AVENIDA NILO BELLO, N. SN, LT 01 QD Q19 N",
-   "preco": 911092.03,
+   "preco": 399484.78,
    "valor_avaliacao": 220000.0,
    "desconto": 0.0,
    "financiamento": "Não",
@@ -2335,12 +2299,12 @@
    "cidade": "MAFRA",
    "bairro": "VILA FERROVIARIA",
    "endereco": "RUA VICTOR CELESTINO DE OLIVEIRA, N. 246, LT 55",
-   "preco": 426656.26,
+   "preco": 393836.55,
    "valor_avaliacao": 1075000.0,
-   "desconto": 60.32,
-   "financiamento": "Sim",
+   "desconto": 63.37,
+   "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 70.00 de área privativa, 639.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419619510",
    "tipo": "casa",
    "geo": {
@@ -2361,7 +2325,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Loja, 0.00 de área total, 82.43 de área privativa, 500.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10303625",
    "tipo": "loja",
    "geo": {
@@ -2414,27 +2378,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444418848397",
-   "uf": "SC",
-   "cidade": "MORRO DA FUMACA",
-   "bairro": "MORRO MACCARI",
-   "endereco": "RUA ANTONIO TEIXEIRA GOULART, N. SN, LT 23 QD F",
-   "preco": 114759.6,
-   "valor_avaliacao": 187000.0,
-   "desconto": 38.64,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 390.79 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418848397",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -28.6516014,
-    "lng": -49.2133021
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444419173903",
    "uf": "SC",
    "cidade": "MORRO DA FUMACA",
@@ -2445,7 +2388,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 127.58 de área privativa, 2074.84 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419173903",
    "tipo": "casa",
    "geo": {
@@ -2454,6 +2397,21 @@
     "lng": -49.251151
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444422708942",
+   "uf": "SC",
+   "cidade": "NAVEGANTES",
+   "bairro": "SAO DOMINGOS",
+   "endereco": "TRAVESSA BORNHAUSEN, N. 145, Apto 104,",
+   "preco": 238798.76,
+   "valor_avaliacao": 390000.0,
+   "desconto": 38.77,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 56.89 de área total, 50.90 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444422708942",
+   "tipo": "apartamento"
   },
   {
    "id": "10314515",
@@ -2477,6 +2435,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787716749983",
+   "uf": "SC",
+   "cidade": "PALHOCA",
+   "bairro": "SAO SEBASTIAO",
+   "endereco": "RUA RAULINO MARTINS DIAS, N. 29, Apto 103, BL 09 VG 128",
+   "preco": 198067.83,
+   "valor_avaliacao": 288000.0,
+   "desconto": 31.23,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 95.42 de área total, 71.89 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716749983",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -27.64644,
+    "lng": -48.7068479
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787703556634",
    "uf": "SC",
    "cidade": "PALHOCA",
@@ -2494,27 +2473,6 @@
     "fonte": "google",
     "lat": -27.6398784,
     "lng": -48.7146299
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787716749983",
-   "uf": "SC",
-   "cidade": "PALHOCA",
-   "bairro": "SAO SEBASTIAO",
-   "endereco": "RUA RAULINO MARTINS DIAS, N. 29, Apto 103, BL 09 VG 128",
-   "preco": 288000.0,
-   "valor_avaliacao": 288000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 95.42 de área total, 71.89 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716749983",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -27.64644,
-    "lng": -48.7068479
    },
    "geo_pendente": false
   },
@@ -2601,6 +2559,21 @@
     "lng": -48.7015121
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8787705170610",
+   "uf": "SC",
+   "cidade": "PALHOCA",
+   "bairro": "BELA VISTA",
+   "endereco": "RUA SEBASTIAO ALZEMIRO DOS SANTOS, N. 387, Apto 403, BL 30",
+   "preco": 260000.0,
+   "valor_avaliacao": 260000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 80.51 de área total, 43.80 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705170610",
+   "tipo": "apartamento"
   },
   {
    "id": "8787712301635",
@@ -2708,14 +2681,29 @@
    "geo_pendente": false
   },
   {
+   "id": "8444434850862",
+   "uf": "SC",
+   "cidade": "PALHOCA",
+   "bairro": "CAMINHO NOVO",
+   "endereco": "RUA DOM AFONSO, N. 48, Apto 003, BL A",
+   "preco": 310325.47,
+   "valor_avaliacao": 300000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 58.25 de área total, 50.80 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434850862",
+   "tipo": "apartamento"
+  },
+  {
    "id": "1444413672126",
    "uf": "SC",
    "cidade": "PASSO DE TORRES",
    "bairro": "LOT MORADA DO SOL",
    "endereco": "AVENIDA TOMAZ ALCANTARA DE SOUZA, N. 765, CS 02",
-   "preco": 370000.0,
+   "preco": 283726.58,
    "valor_avaliacao": 370000.0,
-   "desconto": 0.0,
+   "desconto": 23.32,
    "financiamento": "Não",
    "descricao": "Casa, 88.12 de área total, 81.61 de área privativa, 152.83 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -2792,14 +2780,29 @@
    "geo_pendente": false
   },
   {
+   "id": "10322393",
+   "uf": "SC",
+   "cidade": "PRINCESA",
+   "bairro": "CENTRO",
+   "endereco": "RUA VOLUNTÁRIOS DA PÁTRIA, N. 00, PARTE DO LT 213 E PARTE DO LT 215",
+   "preco": 140000.0,
+   "valor_avaliacao": 140000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 500.00 de área do terreno.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10322393",
+   "tipo": "terreno"
+  },
+  {
    "id": "8555516831138",
    "uf": "SC",
    "cidade": "QUILOMBO",
    "bairro": "LOT COLINA DO SOL",
    "endereco": "RUA DAS CAMÉLIAS, N. 475, LT 08 QD 103",
-   "preco": 400000.0,
+   "preco": 240000.0,
    "valor_avaliacao": 400000.0,
-   "desconto": 0.0,
+   "desconto": 40.0,
    "financiamento": "Não",
    "descricao": "Casa, 70.00 de área total, 70.00 de área privativa, 388.11 de área do terreno, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -2839,12 +2842,12 @@
    "cidade": "SAO CRISTOVAO DO SUL",
    "bairro": "centro",
    "endereco": "R AFONSO FAEDO, N. SN, 0",
-   "preco": 383185.22,
+   "preco": 372828.87,
    "valor_avaliacao": 650000.0,
-   "desconto": 41.05,
+   "desconto": 42.65,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 194.02 de área privativa, 525.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419482868",
    "tipo": "casa",
    "geo": {
@@ -2876,23 +2879,44 @@
    "geo_pendente": false
   },
   {
-   "id": "8444428155864",
+   "id": "10003047",
    "uf": "SC",
    "cidade": "SAO JOAO BATISTA",
-   "bairro": "Ribanceira do Sul",
-   "endereco": "RUA VANDERLI FRANCO, N. 350, CASA 3",
-   "preco": 152463.82,
-   "valor_avaliacao": 249000.0,
-   "desconto": 38.77,
+   "bairro": "Jd Sao Paulo",
+   "endereco": "RUA MALAQUIAS BOZZANO, N. 110, ACESSO PELA RUA OTHILIA PISTUM CUQUE",
+   "preco": 377804.48,
+   "valor_avaliacao": 750000.0,
+   "desconto": 49.63,
    "financiamento": "Não",
-   "descricao": "Casa, 67.78 de área total, 56.26 de área privativa, 113.60 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428155864",
+   "descricao": "Casa, 0.00 de área total, 199.00 de área privativa, 780.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), 1 lavabo(s).",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10003047",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -27.2696357,
-    "lng": -48.821319
+    "lat": -27.2922185,
+    "lng": -48.8522688
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "10181279",
+   "uf": "SC",
+   "cidade": "SAO JOSE",
+   "bairro": "KOBRASOL",
+   "endereco": "AVENIDA LEDIO JOAO MARTINS, N. 554, SL 106 ED DOM ALEXANDRE",
+   "preco": 145971.08,
+   "valor_avaliacao": 250000.0,
+   "desconto": 41.62,
+   "financiamento": "Não",
+   "descricao": "Sala, 0.00 de área total, 33.30 de área privativa, 0.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10181279",
+   "tipo": "sala",
+   "geo": {
+    "fonte": "google",
+    "lat": -27.5966241,
+    "lng": -48.6139815
    },
    "geo_pendente": false
   },
@@ -2914,6 +2938,27 @@
     "fonte": "google",
     "lat": -27.6302107,
     "lng": -48.6404781
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787713702323",
+   "uf": "SC",
+   "cidade": "SAO JOSE",
+   "bairro": "SERTAO DO MARUIM",
+   "endereco": "RUA VIDAL VICENTE ANDRADE, N. 1171, Apto 302, BL 06",
+   "preco": 148800.0,
+   "valor_avaliacao": 248000.0,
+   "desconto": 40.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 76.62 de área total, 40.28 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713702323",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -27.5994901,
+    "lng": -48.6595282
    },
    "geo_pendente": false
   },
@@ -3023,27 +3068,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444423324740",
-   "uf": "SC",
-   "cidade": "SAO JOSE",
-   "bairro": "POTECAS",
-   "endereco": "RUA HELMUTH FETT, N. 254, CASA 03",
-   "preco": 229433.15,
-   "valor_avaliacao": 360000.0,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Casa, 73.87 de área total, 71.43 de área privativa, 81.23 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444423324740",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -27.5618123,
-    "lng": -48.6597991
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787715562090",
    "uf": "SC",
    "cidade": "SAO JOSE",
@@ -3140,27 +3164,6 @@
    "descricao": "Apartamento, 76.62 de área total, 40.28 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712889489",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -27.5994901,
-    "lng": -48.6595282
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787713702323",
-   "uf": "SC",
-   "cidade": "SAO JOSE",
-   "bairro": "SERTAO DO MARUIM",
-   "endereco": "RUA VIDAL VICENTE ANDRADE, N. 1171, Apto 302, BL 06",
-   "preco": 248000.0,
-   "valor_avaliacao": 248000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 76.62 de área total, 40.28 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713702323",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -3275,25 +3278,19 @@
    "geo_pendente": false
   },
   {
-   "id": "1555536433040",
+   "id": "10142937",
    "uf": "SC",
-   "cidade": "SEARA",
-   "bairro": "CENTRO",
-   "endereco": "RUA PADRE ANCHIETA, N. S/N°., LT 06",
-   "preco": 387487.09,
-   "valor_avaliacao": 608000.0,
-   "desconto": 36.27,
+   "cidade": "SAUDADES",
+   "bairro": "SAUDADES",
+   "endereco": "AVENIDA INDEPENDÊNCIA, N. SN, LOTE 202",
+   "preco": 707626.04,
+   "valor_avaliacao": 1334000.0,
+   "desconto": 46.96,
    "financiamento": "Sim",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 23311.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555536433040",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -27.1482466,
-    "lng": -52.3042686
-   },
-   "geo_pendente": false
+   "descricao": "Galpão, 0.00 de área total, 887.00 de área privativa, 1750.00 de área do terreno.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10142937",
+   "tipo": "galpao"
   },
   {
    "id": "8444430276487",
@@ -3357,6 +3354,21 @@
     "lng": -48.6459884
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8555521925773",
+   "uf": "SC",
+   "cidade": "TIMBO",
+   "bairro": "CAPITAIS",
+   "endereco": "RUA TIROLESES, N. 1174, Apto 401, BL 01 VG 13 4º PAV",
+   "preco": 245000.0,
+   "valor_avaliacao": 230000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 103.41 de área total, 46.48 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555521925773",
+   "tipo": "apartamento"
   },
   {
    "id": "8444423569768",
@@ -3474,7 +3486,7 @@
    "desconto": 57.26,
    "financiamento": "Não",
    "descricao": "Casa, 158.78 de área total, 48.78 de área privativa, 250.66 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417043210",
    "tipo": "casa",
    "geo": {
@@ -3490,9 +3502,9 @@
    "cidade": "XANXERE",
    "bairro": "LEANDRO",
    "endereco": "RUA SANTA TEREZINHA, N. 1014, LT 23 QD C LOT BEIJA FLOR",
-   "preco": 350000.0,
+   "preco": 210000.0,
    "valor_avaliacao": 350000.0,
-   "desconto": 0.0,
+   "desconto": 40.0,
    "financiamento": "Não",
    "descricao": "Casa, 115.00 de área total, 49.60 de área privativa, 207.48 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",

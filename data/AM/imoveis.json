@@ -1,9 +1,9 @@
 {
  "uf": "AM",
- "data_geracao_caixa": "09/12/2026",
- "coletado_em": "10/12/2026 03:17",
+ "data_geracao_caixa": "11/12/2026",
+ "coletado_em": "12/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_AM.csv",
- "total": 169,
+ "total": 138,
  "colunas": [
   "id",
   "uf",
@@ -20,27 +20,6 @@
  ],
  "imoveis": [
   {
-   "id": "1555528096197",
-   "uf": "AM",
-   "cidade": "AUTAZES",
-   "bairro": "APARECIDA",
-   "endereco": "R JULIO LOBO, N. 173,",
-   "preco": 62510.86,
-   "valor_avaliacao": 125000.0,
-   "desconto": 50.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 84.00 de área privativa, 812.42 de área do terreno,  4 qto(s), varanda, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555528096197",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.5759371,
-    "lng": -59.12792659999999
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444408437317",
    "uf": "AM",
    "cidade": "COARI",
@@ -51,7 +30,7 @@
    "desconto": 39.41,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 86.00 de área privativa, 117.30 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408437317",
    "tipo": "casa",
    "geo": {
@@ -72,7 +51,7 @@
    "desconto": 74.94,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 180.00 de área privativa, 1125.00 de área do terreno,  3 qto(s), varanda, a.serv, WC, 2 sala(s), cozinha, 5 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555526643620",
    "tipo": "casa",
    "geo": {
@@ -83,23 +62,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787714509934",
+   "id": "8787711213570",
    "uf": "AM",
    "cidade": "IRANDUBA",
-   "bairro": "KM 08",
-   "endereco": "RUA ACAJATUBA, N. 10, QD 41",
-   "preco": 93333.65,
+   "bairro": "LOT NOVA AMAZONAS I",
+   "endereco": "RUA LAGO DO GUEDES, N. SN, LT 29 QD 37",
+   "preco": 94218.95,
    "valor_avaliacao": 180000.0,
-   "desconto": 48.15,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714509934",
+   "desconto": 47.66,
+   "financiamento": "Não",
+   "descricao": "Casa, 52.30 de área total, 52.30 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711213570",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -3.214221,
-    "lng": -60.1785131
+    "lat": -3.2126094,
+    "lng": -60.1813034
    },
    "geo_pendente": false
   },
@@ -125,233 +104,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787714315161",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "LOT NOVA AMAZONAS I",
-   "endereco": "RUA AÇUTUBA, N. SN, LOTE 28 QUADRA 12",
-   "preco": 101530.51,
-   "valor_avaliacao": 190000.0,
-   "desconto": 46.57,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714315161",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.2762336,
-    "lng": -60.1827884
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714661736",
+   "id": "8787711809589",
    "uf": "AM",
    "cidade": "IRANDUBA",
    "bairro": "EST CARLOS BRAGA",
-   "endereco": "RUA DO INGLÊS, N. SN, QD 17 LT 31 ESTRADA CARLOS BRAGA KM 08",
-   "preco": 101530.51,
-   "valor_avaliacao": 190000.0,
-   "desconto": 46.57,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714661736",
+   "endereco": "RUA LAGO DOS GUEDES, N. 09, QUADRA 35",
+   "preco": 116464.43,
+   "valor_avaliacao": 214100.0,
+   "desconto": 45.61,
+   "financiamento": "Não",
+   "descricao": "Casa, 52.30 de área total, 52.30 de área privativa, 200.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711809589",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -3.2481168,
-    "lng": -60.16304839999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714129759",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "LOT NOVA AMAZONAS I",
-   "endereco": "RUA ACUTUBA, N. SN, LT 24 QD 12",
-   "preco": 99763.3,
-   "valor_avaliacao": 182000.0,
-   "desconto": 45.19,
-   "financiamento": "Sim",
-   "descricao": "Casa, 0.00 de área total, 54.09 de área privativa, 200.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714129759",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.2762336,
-    "lng": -60.1827884
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714264702",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "LOT NOVA AMAZONAS I",
-   "endereco": "RUA PARICATUBA, N. SN, LT 22 QD 13 KM 08",
-   "preco": 89896.59,
-   "valor_avaliacao": 164000.0,
-   "desconto": 45.19,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714264702",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.215323,
-    "lng": -60.168204
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787715661624",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "LOT NOVA AMAZONAS I",
-   "endereco": "ESTRADA CARLOS BRAGA KM 8, (RUA UÇUTUBA), N. 45, QD. 43 N. 45",
-   "preco": 80647.53,
-   "valor_avaliacao": 145000.0,
-   "desconto": 44.39,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715661624",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.2764781,
-    "lng": -60.18306369999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555529892815",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "ZONA RURAL",
-   "endereco": "ESTRADA MANOEL URBANO, N. S/N, Apto 103, BL P",
-   "preco": 114667.81,
-   "valor_avaliacao": 205100.0,
-   "desconto": 44.1,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 59.86 de área total, 59.86 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555529892815",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.1676371,
-    "lng": -60.0865858
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714266829",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "LOT NOVA AMAZONAS I",
-   "endereco": "RUA JANAUARIZINHO, N. SN, LT 25 QD 16 KM 08",
-   "preco": 106225.67,
-   "valor_avaliacao": 190000.0,
-   "desconto": 44.1,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 200.55 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714266829",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.215323,
-    "lng": -60.168204
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714689525",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "LOT NOVA AMAZONAS I",
-   "endereco": "RUA LAGO DO LESTE, N. SN, LT 09 QD 38 KM 08",
-   "preco": 106225.67,
-   "valor_avaliacao": 190000.0,
-   "desconto": 44.1,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714689525",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.215323,
-    "lng": -60.168204
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714960385",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "LOT NOVA AMAZONAS I",
-   "endereco": "RUA PARICATUBA, N. SN, LT 12 QD 42 KM 08",
-   "preco": 106225.67,
-   "valor_avaliacao": 190000.0,
-   "desconto": 44.1,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714960385",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.215323,
-    "lng": -60.168204
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787715795710",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "LOT NOVA AMAZONAS I",
-   "endereco": "RUA PARICATUBA, N. SN, LT 07 QD 42 KM 08",
-   "preco": 104548.42,
-   "valor_avaliacao": 187000.0,
-   "desconto": 44.1,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715795710",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.215323,
-    "lng": -60.168204
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787716543234",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "LOT NOVA AMAZONAS I",
-   "endereco": "RUA ACUTUBA, N. SN, LT 39 QD 43",
-   "preco": 106225.67,
-   "valor_avaliacao": 190000.0,
-   "desconto": 44.1,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716543234",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.2762336,
-    "lng": -60.1827884
+    "lat": -3.2481227,
+    "lng": -60.1630444
    },
    "geo_pendente": false
   },
@@ -361,12 +130,12 @@
    "cidade": "IRANDUBA",
    "bairro": "GLEBA CACAU PIREIRA",
    "endereco": "RODOVIA MANOEL URBANO AM-070, N. 77, QD 29",
-   "preco": 31386.67,
+   "preco": 30538.38,
    "valor_avaliacao": 56000.0,
-   "desconto": 43.96,
+   "desconto": 45.47,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 200.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444414961296",
    "tipo": "terreno",
    "geo": {
@@ -377,23 +146,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787716479250",
+   "id": "1444415385477",
    "uf": "AM",
    "cidade": "IRANDUBA",
-   "bairro": "LOT NOVA AMAZONAS I",
-   "endereco": "ESTRADA CARLOS BRAGA, N. SN, QD 42 LT 06 KM 08 RUA PARICATUBA",
-   "preco": 102459.6,
-   "valor_avaliacao": 182000.0,
-   "desconto": 43.71,
-   "financiamento": "Sim",
-   "descricao": "Casa, 0.00 de área total, 54.09 de área privativa, 200.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716479250",
-   "tipo": "casa",
+   "bairro": "KM 11",
+   "endereco": "RODOVIA MANOEL URBANO, N. SN, LT 05 QD 45 KM 11",
+   "preco": 37610.7,
+   "valor_avaliacao": 66600.0,
+   "desconto": 43.53,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 200.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444415385477",
+   "tipo": "terreno",
    "geo": {
     "fonte": "google",
-    "lat": -3.2369076,
-    "lng": -60.1666773
+    "lat": -3.1683588,
+    "lng": -60.2278905
    },
    "geo_pendente": false
   },
@@ -419,48 +188,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787714466607",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "LOT NOVA AMAZONAS I",
-   "endereco": "RUA LAGO DO TESTE, N. SN, QD 37, LT 13",
-   "preco": 105155.91,
-   "valor_avaliacao": 182000.0,
-   "desconto": 42.23,
-   "financiamento": "Sim",
-   "descricao": "Casa, 0.00 de área total, 54.09 de área privativa, 200.00 de área do terreno,  2 qto(s), WC, 1 sala(s).",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714466607",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.2125966,
-    "lng": -60.1817553
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1787702033052",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "LOT NOVA AMAZONAS I",
-   "endereco": "RUA ACAJATUBA, N. SN, LT 15 QD 41",
-   "preco": 110621.14,
-   "valor_avaliacao": 190000.0,
-   "desconto": 41.78,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787702033052",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.214221,
-    "lng": -60.1785131
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8555533151476",
    "uf": "AM",
    "cidade": "IRANDUBA",
@@ -478,111 +205,6 @@
     "fonte": "google",
     "lat": -3.2799345,
     "lng": -60.18559990000001
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714430149",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "LOT NOVA AMAZONAS I",
-   "endereco": "RUA ACAJATUBA, N. SN, LT 02 QD 41",
-   "preco": 111967.6,
-   "valor_avaliacao": 190000.0,
-   "desconto": 41.07,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714430149",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.214221,
-    "lng": -60.1785131
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714430327",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "NOVA AMAZONAS I",
-   "endereco": "ESTRADA CARLOS BRAGA, N. SN, RUA AÇUTUBA QD.12 LT26",
-   "preco": 110788.99,
-   "valor_avaliacao": 188000.0,
-   "desconto": 41.07,
-   "financiamento": "Sim",
-   "descricao": "Casa, 0.00 de área total, 54.09 de área privativa, 200.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714430327",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.2683032,
-    "lng": -60.1691677
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714937618",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "NOVA AMAZONAS I",
-   "endereco": "RUA PARICATUBA, N. SN, QD 13, LT 11",
-   "preco": 111967.6,
-   "valor_avaliacao": 190000.0,
-   "desconto": 41.07,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714937618",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.2147435,
-    "lng": -60.1785333
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787717670752",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "LOT NOVA AMAZONAS I",
-   "endereco": "ESTRADA CARLOS BRAGA KM 08, N. SN, RUA PARICATUBA LT 11 QD 42",
-   "preco": 110199.68,
-   "valor_avaliacao": 187000.0,
-   "desconto": 41.07,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717670752",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.2147279,
-    "lng": -60.1817489
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714278240",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "EST CARLOS BRAGA",
-   "endereco": "RUA LAGO DO SANTO ANTONIO, N. SN, LT 12 QD 32",
-   "preco": 117860.63,
-   "valor_avaliacao": 195000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 232.79 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714278240",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.2482406,
-    "lng": -60.16332490000001
    },
    "geo_pendente": false
   },
@@ -608,48 +230,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444419472110",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "RECANTO DA SERRA",
-   "endereco": "RUA SERRA DOS CARAJÁS, N. SN, LT 280 QD 14",
-   "preco": 19389.45,
-   "valor_avaliacao": 32000.0,
-   "desconto": 39.41,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 1000.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419472110",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.2799526,
-    "lng": -60.1855862
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1555530084400",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "ZONA RURAL",
-   "endereco": "ESTRADA MANOEL URBANO, N. SN, Apto 402, BLOCO G",
-   "preco": 103634.02,
-   "valor_avaliacao": 167800.0,
-   "desconto": 38.24,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 73.62 de área total, 59.86 de área privativa, 0.00 de área do terreno,  3 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555530084400",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.1676371,
-    "lng": -60.0865858
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1787701790283",
    "uf": "AM",
    "cidade": "IRANDUBA",
@@ -667,27 +247,6 @@
     "fonte": "google",
     "lat": -3.2480297,
     "lng": -60.1632238
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1787701738150",
-   "uf": "AM",
-   "cidade": "IRANDUBA",
-   "bairro": "CAREIRO",
-   "endereco": "RUA PARÍCATUBA, N. 06, LT 06 QD 13",
-   "preco": 117702.16,
-   "valor_avaliacao": 187000.0,
-   "desconto": 37.06,
-   "financiamento": "Sim",
-   "descricao": "Casa, 54.09 de área total, 54.09 de área privativa, 200.00 de área do terreno,  2 qto(s), WC, 1 sala(s).",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701738150",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.2147279,
-    "lng": -60.1817489
    },
    "geo_pendente": false
   },
@@ -797,6 +356,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8555506042211",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "LAGO AZUL",
+   "endereco": "AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 104, BL 76",
+   "preco": 56712.92,
+   "valor_avaliacao": 145000.0,
+   "desconto": 60.89,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 40.39 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555506042211",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -2.958359,
+    "lng": -60.0236955
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8555514229988",
    "uf": "AM",
    "cidade": "MANAUS",
@@ -872,27 +452,6 @@
    "descricao": "Apartamento, 165.29 de área total, 40.39 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, cozinha.",
    "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555518405683",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.958359,
-    "lng": -60.0236955
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555506233319",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "LAGO AZUL",
-   "endereco": "AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 101, BL 40",
-   "preco": 66650.61,
-   "valor_avaliacao": 130000.0,
-   "desconto": 48.74,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 40.39 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555506233319",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -1049,59 +608,17 @@
    "geo_pendente": false
   },
   {
-   "id": "8555500570380",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "LAGO AZUL",
-   "endereco": "AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 73",
-   "preco": 89348.45,
-   "valor_avaliacao": 163000.0,
-   "desconto": 45.19,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 165.29 de área total, 40.39 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555500570380",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.958359,
-    "lng": -60.0236955
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1555505316778",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "TARUMA",
-   "endereco": "RUA PRAIA DE CANOA QUEBRADA, N. 262, Apto 102, BL15 ENTRADA A",
-   "preco": 86711.66,
-   "valor_avaliacao": 156000.0,
-   "desconto": 44.42,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 116.26 de área total, 42.84 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555505316778",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.0001255,
-    "lng": -60.0451927
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1555532688206",
    "uf": "AM",
    "cidade": "MANAUS",
    "bairro": "SAO JOSE OPERARIO",
    "endereco": "RUA JOSE ROMAO, N. 479, Apto 702, TORRE 01",
-   "preco": 472329.55,
+   "preco": 458834.42,
    "valor_avaliacao": 847000.0,
-   "desconto": 44.24,
+   "desconto": 45.83,
    "financiamento": "Não",
    "descricao": "Apartamento, 249.36 de área total, 131.58 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, WC Emp, 1 lavabo(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555532688206",
    "tipo": "apartamento",
    "geo": {
@@ -1117,12 +634,12 @@
    "cidade": "MANAUS",
    "bairro": "PONTA NEGRA",
    "endereco": "AVENIDA DO TURISMO, N. SN, QD E LT 02",
-   "preco": 334924.59,
+   "preco": 325355.32,
    "valor_avaliacao": 600600.0,
-   "desconto": 44.24,
-   "financiamento": "Sim",
+   "desconto": 45.83,
+   "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 794.40 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444401888412",
    "tipo": "terreno",
    "geo": {
@@ -1133,39 +650,39 @@
    "geo_pendente": false
   },
   {
-   "id": "8555511704839",
+   "id": "1002020002094",
    "uf": "AM",
    "cidade": "MANAUS",
-   "bairro": "LAGO AZUL",
-   "endereco": "AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 202, BL 103",
-   "preco": 66509.37,
-   "valor_avaliacao": 119000.0,
-   "desconto": 44.11,
+   "bairro": "PONTA NEGRA",
+   "endereco": "RUA H, N. 29, LT 29 QD 23 NUCLEO II",
+   "preco": 1070869.04,
+   "valor_avaliacao": 1896000.0,
+   "desconto": 43.52,
    "financiamento": "Não",
-   "descricao": "Apartamento, 165.29 de área total, 40.39 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555511704839",
-   "tipo": "apartamento",
+   "descricao": "Casa, 0.00 de área total, 340.40 de área privativa, 600.00 de área do terreno,  4 qto(s), varanda, a.serv, WC, WC Emp, 2 sala(s), 1 lavabo(s), DCE, cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1002020002094",
+   "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -2.958359,
-    "lng": -60.0236955
+    "lat": -3.0541427,
+    "lng": -60.09396719999999
    },
    "geo_pendente": false
   },
   {
-   "id": "8555519335816",
+   "id": "1555530072909",
    "uf": "AM",
    "cidade": "MANAUS",
    "bairro": "TARUMA-ACU",
-   "endereco": "RUA MUTUM DO NORTE, N. 35, Apto 301, BL 20",
-   "preco": 109021.08,
+   "endereco": "RUA MUTUM DO NORTE, N. 35, Apto 301, BL 02",
+   "preco": 110463.78,
    "valor_avaliacao": 195000.0,
-   "desconto": 44.1,
-   "financiamento": "Sim",
+   "desconto": 43.36,
+   "financiamento": "Não",
    "descricao": "Apartamento, 142.86 de área total, 49.82 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555519335816",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555530072909",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -1196,81 +713,18 @@
    "geo_pendente": false
   },
   {
-   "id": "8555522313941",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "TARUMA-ACU",
-   "endereco": "RUA MUTUM DO NORTE, N. 35, Apto 403, COND 04 BL 08",
-   "preco": 91866.97,
-   "valor_avaliacao": 159000.0,
-   "desconto": 42.23,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 123.86 de área total, 42.02 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555522313941",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.9771072,
-    "lng": -60.0280153
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555525020740",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "TARUMA-ACU",
-   "endereco": "RUA MUTUM DO NORTE, N. 35, Apto 302, BL 32",
-   "preco": 93022.53,
-   "valor_avaliacao": 161000.0,
-   "desconto": 42.23,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 42.02 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555525020740",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.9771072,
-    "lng": -60.0280153
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555527518320",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "TARUMA-ACU",
-   "endereco": "AVENIDA TORQUATO TAPAJOS, N. 11675, Apto 303, BL 07",
-   "preco": 103422.56,
-   "valor_avaliacao": 179000.0,
-   "desconto": 42.23,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 97.38 de área total, 42.02 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555527518320",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.9783476,
-    "lng": -60.0173517
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555508407810",
+   "id": "8555503747397",
    "uf": "AM",
    "cidade": "MANAUS",
    "bairro": "LAGO AZUL",
-   "endereco": "AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 101, BL 41",
-   "preco": 94755.87,
-   "valor_avaliacao": 164000.0,
-   "desconto": 42.23,
-   "financiamento": "Sim",
+   "endereco": "AVENIDA PROFESSOR PAULO GRAÇA, N. 1302, Apto 104, BL134",
+   "preco": 71080.9,
+   "valor_avaliacao": 124000.0,
+   "desconto": 42.68,
+   "financiamento": "Não",
    "descricao": "Apartamento, 165.29 de área total, 40.39 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555508407810",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555503747397",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -1297,27 +751,6 @@
     "fonte": "google",
     "lat": -2.958359,
     "lng": -60.0236955
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1002020002094",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "PONTA NEGRA",
-   "endereco": "RUA H, N. 29, LT 29 QD 23 NUCLEO II",
-   "preco": 1099811.45,
-   "valor_avaliacao": 1896000.0,
-   "desconto": 42.0,
-   "financiamento": "Sim",
-   "descricao": "Casa, 0.00 de área total, 340.40 de área privativa, 600.00 de área do terreno,  4 qto(s), varanda, a.serv, WC, WC Emp, 2 sala(s), 1 lavabo(s), DCE, cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1002020002094",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.0541427,
-    "lng": -60.09396719999999
    },
    "geo_pendente": false
   },
@@ -1406,23 +839,44 @@
    "geo_pendente": false
   },
   {
-   "id": "8444400208734",
+   "id": "8787704427749",
    "uf": "AM",
    "cidade": "MANAUS",
-   "bairro": "TARUMA",
-   "endereco": "RUA PRAIA DE CANOA QUEBRADA, N. 262, Apto 402, BL 13B",
-   "preco": 93629.95,
-   "valor_avaliacao": 158000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 116.26 de área total, 42.84 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444400208734",
+   "bairro": "COLONIA TERRA NOVA",
+   "endereco": "AVENIDA TORQUATO TAPAJOS, N. 7080, Apto 202, TORRE 18",
+   "preco": 120217.84,
+   "valor_avaliacao": 204000.0,
+   "desconto": 41.07,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 41.46 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787704427749",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -3.0001255,
-    "lng": -60.0451927
+    "lat": -3.0222891,
+    "lng": -60.02394340000001
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787706546346",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "COLONIA TERRA NOVA",
+   "endereco": "AVENIDA TORQUATO TAPAJOS, N. 7080, Apto 402, TORRE 13",
+   "preco": 123753.66,
+   "valor_avaliacao": 210000.0,
+   "desconto": 41.07,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 41.46 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787706546346",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.0222891,
+    "lng": -60.02394340000001
    },
    "geo_pendente": false
   },
@@ -1637,44 +1091,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787712134704",
+   "id": "8555529734632",
    "uf": "AM",
    "cidade": "MANAUS",
-   "bairro": "TARUMA",
-   "endereco": "AVENIDA DO TURISMO, N. 13830, Apto 202, BL 23",
-   "preco": 99555.89,
-   "valor_avaliacao": 168000.0,
+   "bairro": "TARUMA-ACU",
+   "endereco": "AVENIDA TORQUATO TAPAJOS, N. 11675, Apto 202, BL 07",
+   "preco": 106074.43,
+   "valor_avaliacao": 179000.0,
    "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 76.06 de área total, 41.12 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712134704",
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 42.02 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555529734632",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -2.9883731,
-    "lng": -60.03835909999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555506830104",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "SANTA ETELVINA",
-   "endereco": "RUA NOSSA SENHORA DE FATIMA, N. 950, Apto 104, BL 13",
-   "preco": 93629.95,
-   "valor_avaliacao": 158000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 43.95 de área total, 43.95 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555506830104",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.9859047,
-    "lng": -60.0110341
+    "lat": -2.9783476,
+    "lng": -60.0173517
    },
    "geo_pendente": false
   },
@@ -1731,7 +1164,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 84.13 de área total, 41.51 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787707661190",
    "tipo": "apartamento",
    "geo": {
@@ -1784,65 +1217,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787712355778",
+   "id": "8787715245337",
    "uf": "AM",
    "cidade": "MANAUS",
    "bairro": "LAGO AZUL",
-   "endereco": "AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 505, BL 09",
-   "preco": 98370.7,
-   "valor_avaliacao": 166000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 41.36 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712355778",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.972077,
-    "lng": -60.0055558
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787713934712",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "LAGO AZUL",
-   "endereco": "AVENIDA DAS TORRES, N. 8292, Apto AP 30, BL 2",
-   "preco": 103111.46,
-   "valor_avaliacao": 174000.0,
+   "endereco": "RUA DONA DEBLA HENRIQUES, N. 244, Apto 304, BL 02 LT REM1",
+   "preco": 102518.87,
+   "valor_avaliacao": 173000.0,
    "desconto": 40.75,
    "financiamento": "Não",
-   "descricao": "Apartamento, 83.36 de área total, 41.57 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713934712",
+   "descricao": "Apartamento, 81.73 de área total, 41.37 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715245337",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -2.9679797,
-    "lng": -60.0018616
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444413083350",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "TARUMA",
-   "endereco": "RUA PRAIA CANOA QUEBRADA, N. 262, Apto 403, BL 15 ENTRADA B",
-   "preco": 93937.63,
-   "valor_avaliacao": 156000.0,
-   "desconto": 39.79,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 42.84 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444413083350",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.0071132,
-    "lng": -60.0436448
+    "lat": -3.0640064,
+    "lng": -60.0275223
    },
    "geo_pendente": false
   },
@@ -1889,23 +1280,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787702754815",
+   "id": "8787713536610",
    "uf": "AM",
    "cidade": "MANAUS",
-   "bairro": "COLONIA TERRA NOVA",
-   "endereco": "AVENIDA TORQUATO TAPAJOS, N. 7080, Apto 504, TORRE 45 KM 11,6",
-   "preco": 133575.38,
-   "valor_avaliacao": 221000.0,
+   "bairro": "PONTA NEGRA",
+   "endereco": "AVENIDA FREDERICO BAIRD, N. 2880, Apto 305, BL 04",
+   "preco": 113025.32,
+   "valor_avaliacao": 187000.0,
    "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 83.86 de área total, 42.40 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787702754815",
+   "financiamento": "Não",
+   "descricao": "Apartamento, 101.79 de área total, 41.51 de área privativa, 0.00 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713536610",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -3.0222891,
-    "lng": -60.02394340000001
+    "lat": -3.0405767,
+    "lng": -60.0816448
    },
    "geo_pendente": false
   },
@@ -1943,27 +1334,6 @@
    "descricao": "Apartamento, 83.86 de área total, 41.46 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha.",
    "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787704633713",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.0222891,
-    "lng": -60.02394340000001
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787705215907",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "COLONIA TERRA NOVA",
-   "endereco": "AVENIDA TORQUATO TAPAJOS, N. 7080, Apto 401, TORRE 10",
-   "preco": 131762.14,
-   "valor_avaliacao": 218000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 83.86 de área total, 41.46 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705215907",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -2036,86 +1406,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787712172169",
+   "id": "8787720451144",
    "uf": "AM",
    "cidade": "MANAUS",
    "bairro": "LAGO AZUL",
-   "endereco": "AVENIDA DAS TORRES, N. 8292, Apto 409, BL 03 4° PAVIMENTO",
-   "preco": 111212.08,
-   "valor_avaliacao": 184000.0,
+   "endereco": "RUA DONA DEBLA HENRIQUES, N. 244, Apto 101, BL 08 LT REM1",
+   "preco": 139619.52,
+   "valor_avaliacao": 231000.0,
    "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 82.96 de área total, 41.37 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712172169",
+   "financiamento": "Não",
+   "descricao": "Apartamento, 102.97 de área total, 57.67 de área privativa, 0.00 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787720451144",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -2.9679797,
-    "lng": -60.0018616
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787713641774",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "LAGO AZUL",
-   "endereco": "AVENIDA DAS TORRES, N. 8280, Apto 306, BL 01 PAV 03",
-   "preco": 112420.91,
-   "valor_avaliacao": 186000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 82.96 de área total, 41.37 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713641774",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.9674211,
-    "lng": -60.00129599999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787717133129",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "LAGO AZUL",
-   "endereco": "RUA DONA DEBLA HENRIQUES, N. 244, Apto 212, BL 07",
-   "preco": 130553.32,
-   "valor_avaliacao": 216000.0,
-   "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 82.13 de área total, 41.57 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717133129",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.0608579,
-    "lng": -60.02362189999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1555524309714",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "TARUMA-ACU",
-   "endereco": "AVENIDA TORQUATO TAPAJOS, N. 11675, Apto 401, BL 18",
-   "preco": 130715.48,
-   "valor_avaliacao": 213000.0,
-   "desconto": 38.64,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 126.62 de área total, 49.82 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555524309714",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.9783476,
-    "lng": -60.0173517
+    "lat": -3.0639611,
+    "lng": -60.02818249999999
    },
    "geo_pendente": false
   },
@@ -2132,90 +1439,6 @@
    "descricao": "Apartamento, 76.06 de área total, 41.12 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701252648",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.9883731,
-    "lng": -60.03835909999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555535888956",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "TARUMA-ACU",
-   "endereco": "RUA MUTUM DO NORTE, N. 35, Apto 103, BL 16",
-   "preco": 109315.98,
-   "valor_avaliacao": 177000.0,
-   "desconto": 38.24,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 123.86 de área total, 42.02 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555535888956",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.9771072,
-    "lng": -60.0280153
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1555533489673",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "LAGO AZUL",
-   "endereco": "AVENIDA COMENDADOR JOSE CRUZ, N. 165, Apto 406, BL  09  4° PAVIMENTO",
-   "preco": 101904.73,
-   "valor_avaliacao": 165000.0,
-   "desconto": 38.24,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 63.29 de área total, 44.42 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555533489673",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.9667134,
-    "lng": -59.9928308
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1787700825326",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "LAGO AZUL",
-   "endereco": "AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 510, BL 10",
-   "preco": 112404.0,
-   "valor_avaliacao": 182000.0,
-   "desconto": 38.24,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 90.76 de área total, 41.37 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787700825326",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.972077,
-    "lng": -60.0055558
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1787702019530",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "TARUMA",
-   "endereco": "AVENIDA DO TURISMO, N. 13830, Apto 404, BL.16",
-   "preco": 120219.85,
-   "valor_avaliacao": 191000.0,
-   "desconto": 37.06,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 41.12 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787702019530",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -2242,90 +1465,6 @@
     "fonte": "google",
     "lat": -3.0222891,
     "lng": -60.02394340000001
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1555523556556",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "TARUMA-ACU",
-   "endereco": "RUA MUTUM DO NORTE, N. 36, Apto 304, BL  27",
-   "preco": 130290.62,
-   "valor_avaliacao": 207000.0,
-   "desconto": 37.06,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 123.17 de área total, 49.60 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555523556556",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.9774296,
-    "lng": -60.024185
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1787700978149",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "LAGO AZUL",
-   "endereco": "AVENIDA DAS TORRES, N. 8120, Apto 105, BL 04",
-   "preco": 122108.12,
-   "valor_avaliacao": 194000.0,
-   "desconto": 37.06,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 57.16 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787700978149",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.968423,
-    "lng": -60.00115169999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1787701115721",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "LAGO AZUL",
-   "endereco": "AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 412, BL 10",
-   "preco": 116443.31,
-   "valor_avaliacao": 185000.0,
-   "desconto": 37.06,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 91.20 de área total, 41.57 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701115721",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.972077,
-    "lng": -60.0055558
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1787701126294",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "LAGO AZUL",
-   "endereco": "AVENIDA COMENDADOR JOSE CRUZ, N. 1081, Apto 208, BL 04",
-   "preco": 118331.58,
-   "valor_avaliacao": 188000.0,
-   "desconto": 37.06,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 90.75 de área total, 41.36 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701126294",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.972077,
-    "lng": -60.0055558
    },
    "geo_pendente": false
   },
@@ -2435,23 +1574,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8555525378505",
+   "id": "1787701409733",
    "uf": "AM",
    "cidade": "MANAUS",
-   "bairro": "LAGO AZUL",
-   "endereco": "AVENIDA COMENDADOR JOSE CRUZ, N. 386, Apto 201, BL 16",
-   "preco": 155504.69,
-   "valor_avaliacao": 244000.0,
+   "bairro": "PLANALTO",
+   "endereco": "RUA WALDIR NORMANDO, N. 170, Apto 708, TORRE 01",
+   "preco": 204577.89,
+   "valor_avaliacao": 321000.0,
    "desconto": 36.27,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 70.53 de área total, 60.80 de área privativa, 0.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555525378505",
+   "financiamento": "Não",
+   "descricao": "Apartamento, 101.61 de área total, 51.26 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701409733",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -2.974166,
-    "lng": -60.0124216
+    "lat": -3.0655257,
+    "lng": -60.06530129999999
    },
    "geo_pendente": false
   },
@@ -2477,6 +1616,69 @@
    "geo_pendente": false
   },
   {
+   "id": "8555530022594",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "TARUMA-ACU",
+   "endereco": "RUA MUTUM DO NORTE, N. 35, Apto 103, BL 14 COND LIRIO",
+   "preco": 111765.94,
+   "valor_avaliacao": 174000.0,
+   "desconto": 35.77,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 123.86 de área total, 42.02 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555530022594",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -2.9767933,
+    "lng": -60.02798959999999
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444416093869",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "TARUMA-ACU",
+   "endereco": "RUA MUTUM DO NORTE, N. 36, Apto 202, BL 22",
+   "preco": 151999.09,
+   "valor_avaliacao": 204000.0,
+   "desconto": 25.5,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 106.97 de área total, 41.86 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416093869",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -2.9774296,
+    "lng": -60.024185
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1787701325882",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "PLANALTO",
+   "endereco": "RUA JEQUIE, N. 965, Apto 50, BL 15",
+   "preco": 153105.59,
+   "valor_avaliacao": 201000.0,
+   "desconto": 23.83,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 60.32 de área total, 38.40 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701325882",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.0713461,
+    "lng": -60.0648344
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787713491748",
    "uf": "AM",
    "cidade": "MANAUS",
@@ -2498,14 +1700,35 @@
    "geo_pendente": false
   },
   {
+   "id": "8787714397559",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "PONTA NEGRA",
+   "endereco": "AVENIDA FREDERICO BAIRD, N. 2880, Apto 503, BL 07",
+   "preco": 176984.85,
+   "valor_avaliacao": 205000.0,
+   "desconto": 13.67,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 101.44 de área total, 41.37 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714397559",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.0405767,
+    "lng": -60.0816448
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787708908563",
    "uf": "AM",
    "cidade": "MANAUS",
    "bairro": "ALVORADA",
    "endereco": "AVENIDA SENADOR RAIMUNDO PARENTE, N. 417, Apto 502, BL 04 VG 301",
-   "preco": 201000.0,
+   "preco": 179824.54,
    "valor_avaliacao": 201000.0,
-   "desconto": 0.0,
+   "desconto": 10.54,
    "financiamento": "Não",
    "descricao": "Apartamento, 89.21 de área total, 41.12 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -2524,9 +1747,9 @@
    "cidade": "MANAUS",
    "bairro": "CHAPADA",
    "endereco": "RUA PARQUE DOS FRANCESES, N. 736, Apto 404-B, TORRE 01 VG 32",
-   "preco": 310000.0,
+   "preco": 306088.87,
    "valor_avaliacao": 310000.0,
-   "desconto": 0.0,
+   "desconto": 1.27,
    "financiamento": "Não",
    "descricao": "Apartamento, 84.01 de área total, 50.49 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -2536,6 +1759,27 @@
     "fonte": "google",
     "lat": -3.0887622,
     "lng": -60.0297019
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787712465344",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "COLONIA TERRA NOVA",
+   "endereco": "AVENIDA TUDY MOUTINHO, N. 634, Apto 302, BL 05",
+   "preco": 179878.67,
+   "valor_avaliacao": 180000.0,
+   "desconto": 0.07,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 103.96 de área total, 41.37 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712465344",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.0194636,
+    "lng": -60.0188107
    },
    "geo_pendente": false
   },
@@ -2624,27 +1868,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1787700648270",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "DA PAZ",
-   "endereco": "RUA WAGNER, N. 1340, Apto 101, BL 20",
-   "preco": 197000.0,
-   "valor_avaliacao": 197000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 78.09 de área total, 41.69 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787700648270",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.0646768,
-    "lng": -60.02780190000001
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1787700895898",
    "uf": "AM",
    "cidade": "MANAUS",
@@ -2664,6 +1887,51 @@
     "lng": -60.0343734
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8787708238568",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "LIRIO DO VALE",
+   "endereco": "RUA ILHA OREGON, N. 131, Apto 401, BL 01",
+   "preco": 186000.0,
+   "valor_avaliacao": 186000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 89.83 de área total, 41.69 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708238568",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8787710526834",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "LIRIO DO VALE",
+   "endereco": "TRAVESSA NORDESTINA, N. 89, Apto 203, BL 17",
+   "preco": 190000.0,
+   "valor_avaliacao": 190000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 122.06 de área total, 41.69 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710526834",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8787710745013",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "LIRIO DO VALE",
+   "endereco": "RUA ILHA OREGON, N. 131, Apto 403, BLOCO 10",
+   "preco": 178000.0,
+   "valor_avaliacao": 178000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 89.83 de área total, 41.69 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710745013",
+   "tipo": "apartamento"
   },
   {
    "id": "8787713513113",
@@ -2687,25 +1955,49 @@
    "geo_pendente": false
   },
   {
-   "id": "8787712465344",
+   "id": "8787714476815",
    "uf": "AM",
    "cidade": "MANAUS",
-   "bairro": "COLONIA TERRA NOVA",
-   "endereco": "AVENIDA TUDY MOUTINHO, N. 634, Apto 302, BL 05",
-   "preco": 180000.0,
-   "valor_avaliacao": 180000.0,
+   "bairro": "PONTA NEGRA",
+   "endereco": "AVENIDA FREDERICO BAIRD, N. 2880, Apto 504, BL 09",
+   "preco": 178000.0,
+   "valor_avaliacao": 178000.0,
    "desconto": 0.0,
    "financiamento": "Não",
-   "descricao": "Apartamento, 103.96 de área total, 41.37 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "descricao": "Apartamento, 101.79 de área total, 41.51 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712465344",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.0194636,
-    "lng": -60.0188107
-   },
-   "geo_pendente": false
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714476815",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8787714910663",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "PONTA NEGRA",
+   "endereco": "AVENIDA FREDERICO BAIRD, N. 2880, Apto 305, BLOCO 07  3 PAVIMENTO",
+   "preco": 201000.0,
+   "valor_avaliacao": 201000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 101.79 de área total, 41.51 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714910663",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "1787700787351",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "PLANALTO",
+   "endereco": "RUA WALDIR NORMANDO, N. 157, Apto 108, BLOCO 02",
+   "preco": 256000.0,
+   "valor_avaliacao": 256000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 75.55 de área total, 41.12 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787700787351",
+   "tipo": "apartamento"
   },
   {
    "id": "1787700819938",
@@ -2788,48 +2080,6 @@
     "fonte": "google",
     "lat": -3.0635141,
     "lng": -60.0625528
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444416093869",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "TARUMA-ACU",
-   "endereco": "RUA MUTUM DO NORTE, N. 36, Apto 202, BL 22",
-   "preco": 204000.0,
-   "valor_avaliacao": 204000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 106.97 de área total, 41.86 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416093869",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.9774296,
-    "lng": -60.024185
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555530022594",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "TARUMA-ACU",
-   "endereco": "RUA MUTUM DO NORTE, N. 35, Apto 103, BL 14 COND LIRIO",
-   "preco": 174000.0,
-   "valor_avaliacao": 174000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 123.86 de área total, 42.02 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555530022594",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.9767933,
-    "lng": -60.02798959999999
    },
    "geo_pendente": false
   },
@@ -3191,25 +2441,34 @@
    "geo_pendente": false
   },
   {
-   "id": "1787701325882",
+   "id": "1787701403450",
    "uf": "AM",
    "cidade": "MANAUS",
    "bairro": "PLANALTO",
-   "endereco": "RUA JEQUIE, N. 965, Apto 50, BL 15",
-   "preco": 217000.0,
-   "valor_avaliacao": 201000.0,
+   "endereco": "RUA WALDIR NORMANDO, N. 170, Apto 507, BL 03",
+   "preco": 345000.0,
+   "valor_avaliacao": 318000.0,
    "desconto": 0.0,
    "financiamento": "Não",
-   "descricao": "Apartamento, 60.32 de área total, 38.40 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "descricao": "Apartamento, 101.61 de área total, 51.26 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701325882",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.0713461,
-    "lng": -60.0648344
-   },
-   "geo_pendente": false
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701403450",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8787717664515",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "LAGO AZUL",
+   "endereco": "RUA DONA DEBLA HENRIQUES, N. 244, Apto 202, BL 08",
+   "preco": 186430.55,
+   "valor_avaliacao": 171000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 81.72 de área total, 41.36 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717664515",
+   "tipo": "apartamento"
   },
   {
    "id": "8555513437439",
@@ -3233,6 +2492,21 @@
    "geo_pendente": false
   },
   {
+   "id": "1787701403433",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "PLANALTO",
+   "endereco": "RUA WALDIR NORMANDO, N. 170, Apto 107, BL 03 VAGA 72",
+   "preco": 345000.0,
+   "valor_avaliacao": 312000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 101.61 de área total, 51.26 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701403433",
+   "tipo": "apartamento"
+  },
+  {
    "id": "1444401439693",
    "uf": "AM",
    "cidade": "MANAUS",
@@ -3250,27 +2524,6 @@
     "fonte": "google",
     "lat": -3.0782071,
     "lng": -59.978593
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714397559",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "PONTA NEGRA",
-   "endereco": "AVENIDA FREDERICO BAIRD, N. 2880, Apto 503, BL 07",
-   "preco": 230000.0,
-   "valor_avaliacao": 205000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 101.44 de área total, 41.37 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714397559",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.0405767,
-    "lng": -60.0816448
    },
    "geo_pendente": false
   },
@@ -3315,6 +2568,21 @@
     "lng": -60.02213539999999
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8787708398840",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "PLANALTO",
+   "endereco": "AVENIDA JOSE MOACIR TEBERGA DE TOLEDO, N. 1622, Apto 201, BL 03 LT PQ MOSAICO",
+   "preco": 274000.0,
+   "valor_avaliacao": 226000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 62.36 de área total, 38.40 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708398840",
+   "tipo": "apartamento"
   },
   {
    "id": "8787710950741",
@@ -3376,6 +2644,27 @@
     "fonte": "google",
     "lat": -3.0675456,
     "lng": -60.064104
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1787700648270",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "DA PAZ",
+   "endereco": "RUA WAGNER, N. 1340, Apto 101, BL 20",
+   "preco": 250907.02,
+   "valor_avaliacao": 197000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 78.09 de área total, 41.69 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787700648270",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.0646768,
+    "lng": -60.02780190000001
    },
    "geo_pendente": false
   },
@@ -3443,6 +2732,90 @@
    "geo_pendente": false
   },
   {
+   "id": "8444415791430",
+   "uf": "AM",
+   "cidade": "NOVA OLINDA DO NORTE",
+   "bairro": "CENTRO",
+   "endereco": "RUA NOVA ESPERANCA, N. SN, ZONA URBANA",
+   "preco": 52275.28,
+   "valor_avaliacao": 167961.48,
+   "desconto": 68.88,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 77.65 de área privativa, 286.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415791430",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.8884748,
+    "lng": -59.0919786
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444415975507",
+   "uf": "AM",
+   "cidade": "PARINTINS",
+   "bairro": "DISTRITO INDUSTRIAL",
+   "endereco": "RUA PAU DARCO, N. 4761, LADY LAURA",
+   "preco": 51813.14,
+   "valor_avaliacao": 89500.0,
+   "desconto": 42.11,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 49.85 de área privativa, 88.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415975507",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -2.6457127,
+    "lng": -56.7523406
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555508873803",
+   "uf": "AM",
+   "cidade": "PARINTINS",
+   "bairro": "DJARD VIEIRA",
+   "endereco": "ESTRADA DO PARINTINSMACURANY, N. SN, CASA 10  LT 10 QD 03",
+   "preco": 48506.04,
+   "valor_avaliacao": 83500.0,
+   "desconto": 41.91,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 40.33 de área privativa, 366.66 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555508873803",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -2.640221,
+    "lng": -56.7531427
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555509068866",
+   "uf": "AM",
+   "cidade": "PARINTINS",
+   "bairro": "DJARD VIEIRA",
+   "endereco": "ESTRADA DO PARINTINSMACURANY, N. 36, CS 11 QD 06",
+   "preco": 48506.04,
+   "valor_avaliacao": 83500.0,
+   "desconto": 41.91,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 40.33 de área privativa, 366.28 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555509068866",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -2.640221,
+    "lng": -56.7531427
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444405974907",
    "uf": "AM",
    "cidade": "PRESIDENTE FIGUEIREDO",
@@ -3474,97 +2847,13 @@
    "desconto": 60.39,
    "financiamento": "Não",
    "descricao": "Casa, 63.24 de área total, 63.24 de área privativa, 153.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426382367",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -3.0515553,
     "lng": -59.9476306
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444419512252",
-   "uf": "AM",
-   "cidade": "RIO PRETO DA EVA",
-   "bairro": "LOT EL SHADDAI",
-   "endereco": "RUA SEN FABIO LUCENA C/ R PRES CASTELLO BRANCO, N. SN, LT 04-C, QD 13",
-   "preco": 48408.41,
-   "valor_avaliacao": 121000.0,
-   "desconto": 60.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 63.24 de área total, 63.24 de área privativa, 153.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419512252",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.6981994,
-    "lng": -59.69936180000001
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444426228317",
-   "uf": "AM",
-   "cidade": "RIO PRETO DA EVA",
-   "bairro": "LOT EL SHADDAI",
-   "endereco": "RUA SENADOR FABIO LUCENA, N. SN, LT 16-A, QD 36",
-   "preco": 62316.51,
-   "valor_avaliacao": 120025.9,
-   "desconto": 48.09,
-   "financiamento": "Não",
-   "descricao": "Casa, 63.24 de área total, 63.24 de área privativa, 153.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426228317",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.0515553,
-    "lng": -59.9476306
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10004400",
-   "uf": "AM",
-   "cidade": "TEFE",
-   "bairro": "SANTA LUZIA",
-   "endereco": "TRAVESSA SAO BENTO, N. 35",
-   "preco": 145580.66,
-   "valor_avaliacao": 289000.0,
-   "desconto": 49.63,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 216.00 de área privativa, 410.00 de área do terreno,  6 qto(s), a.serv, WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10004400",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.3539045,
-    "lng": -64.7093659
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444411590041",
-   "uf": "AM",
-   "cidade": "TEFE",
-   "bairro": "SANTA ROSA",
-   "endereco": "RUA SAO PEDRO, N. 86, 6 APARTAMENTOS E 1 GALPAO",
-   "preco": 396409.49,
-   "valor_avaliacao": 622000.0,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Comercial, 0.00 de área total, 492.77 de área privativa, 228.00 de área do terreno,  12 qto(s), varanda, WC, 8 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444411590041",
-   "tipo": "comercial",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.3473698,
-    "lng": -64.7091998
    },
    "geo_pendente": false
   }

@@ -1,9 +1,9 @@
 {
  "uf": "DF",
- "data_geracao_caixa": "09/12/2026",
- "coletado_em": "10/12/2026 03:17",
+ "data_geracao_caixa": "11/12/2026",
+ "coletado_em": "12/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_DF.csv",
- "total": 85,
+ "total": 90,
  "colunas": [
   "id",
   "uf",
@@ -19,6 +19,27 @@
   "link"
  ],
  "imoveis": [
+  {
+   "id": "1444400617326",
+   "uf": "DF",
+   "cidade": "BRASILIA",
+   "bairro": "CEILANDIA NORTE",
+   "endereco": "QNN-03, N. S/N, CONJUNTO P, LT 10",
+   "preco": 361474.78,
+   "valor_avaliacao": 640000.0,
+   "desconto": 43.52,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 340.00 de área privativa, 250.00 de área do terreno, 4 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444400617326",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -15.8051898,
+    "lng": -48.11841949999999
+   },
+   "geo_pendente": false
+  },
   {
    "id": "8787716237478",
    "uf": "DF",
@@ -37,48 +58,6 @@
     "fonte": "google",
     "lat": -15.9268107,
     "lng": -48.0644586
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444400617326",
-   "uf": "DF",
-   "cidade": "BRASILIA",
-   "bairro": "CEILANDIA NORTE",
-   "endereco": "QNN-03, N. S/N, CONJUNTO P, LT 10",
-   "preco": 371244.37,
-   "valor_avaliacao": 640000.0,
-   "desconto": 42.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 340.00 de área privativa, 250.00 de área do terreno, 4 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444400617326",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.8051898,
-    "lng": -48.11841949999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787707200788",
-   "uf": "DF",
-   "cidade": "BRASILIA",
-   "bairro": "SETOR MEIRELES (SANTA MARIA)",
-   "endereco": "RUA 200  RESIDENCIAL PORTO PILAR, N. SN, Apto 401, BL.09 LT.RES.201 VG.N°430",
-   "preco": 81379.36,
-   "valor_avaliacao": 139000.0,
-   "desconto": 41.46,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 107.88 de área total, 44.96 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787707200788",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.7826951,
-    "lng": -47.989051
    },
    "geo_pendente": false
   },
@@ -125,23 +104,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787716665020",
+   "id": "10278243",
    "uf": "DF",
    "cidade": "BRASILIA",
-   "bairro": "RECANTO DAS EMAS",
-   "endereco": "RUA 6, N. SN, Apto 709, LT 01 SU 400 600",
-   "preco": 94815.14,
-   "valor_avaliacao": 160000.0,
-   "desconto": 40.75,
+   "bairro": "ASA NORTE",
+   "endereco": "SETOR SRTVN LT P, N. S/N, CJ P, LOJA SS-1",
+   "preco": 1964603.24,
+   "valor_avaliacao": 3300000.0,
+   "desconto": 40.47,
    "financiamento": "Não",
-   "descricao": "Apartamento, 44.58 de área total, 27.79 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716665020",
-   "tipo": "apartamento",
+   "descricao": "Sala, 0.00 de área total, 600.00 de área privativa, 0.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10278243",
+   "tipo": "sala",
    "geo": {
     "fonte": "google",
-    "lat": -15.9268107,
-    "lng": -48.0644586
+    "lat": -15.784567,
+    "lng": -47.889407
    },
    "geo_pendente": false
   },
@@ -156,7 +135,7 @@
    "desconto": 40.21,
    "financiamento": "Não",
    "descricao": "Sala, 0.00 de área total, 32.33 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10290994",
    "tipo": "sala",
    "geo": {
@@ -177,7 +156,7 @@
    "desconto": 40.21,
    "financiamento": "Não",
    "descricao": "Sala, 0.00 de área total, 32.33 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10290995",
    "tipo": "sala",
    "geo": {
@@ -198,29 +177,8 @@
    "desconto": 40.21,
    "financiamento": "Não",
    "descricao": "Sala, 0.00 de área total, 32.90 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10290996",
-   "tipo": "sala",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.8362807,
-    "lng": -48.05667709999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10290997",
-   "uf": "DF",
-   "cidade": "BRASILIA",
-   "bairro": "TAGUATINGA SUL",
-   "endereco": "CSB 2, N. 00, LTS 1 A 4, TR B, SL 323",
-   "preco": 125569.94,
-   "valor_avaliacao": 210000.0,
-   "desconto": 40.21,
-   "financiamento": "Não",
-   "descricao": "Sala, 0.00 de área total, 32.33 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10290997",
    "tipo": "sala",
    "geo": {
     "fonte": "google",
@@ -373,48 +331,6 @@
     "fonte": "google",
     "lat": -15.784567,
     "lng": -47.889407
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10290993",
-   "uf": "DF",
-   "cidade": "BRASILIA",
-   "bairro": "TAGUATINGA SUL",
-   "endereco": "CSB 2, N. 00, LTS 1 A 4, TR B, SL 327",
-   "preco": 133437.74,
-   "valor_avaliacao": 212000.0,
-   "desconto": 37.06,
-   "financiamento": "Não",
-   "descricao": "Sala, 0.00 de área total, 32.90 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10290993",
-   "tipo": "sala",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.8362807,
-    "lng": -48.05667709999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10290998",
-   "uf": "DF",
-   "cidade": "BRASILIA",
-   "bairro": "TAGUATINGA SUL",
-   "endereco": "CSB 2, N. 00, LTS 1 A 4, TR B, SL 331",
-   "preco": 132178.89,
-   "valor_avaliacao": 210000.0,
-   "desconto": 37.06,
-   "financiamento": "Não",
-   "descricao": "Sala, 0.00 de área total, 32.33 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10290998",
-   "tipo": "sala",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.8362807,
-    "lng": -48.05667709999999
    },
    "geo_pendente": false
   },
@@ -629,6 +545,51 @@
    "geo_pendente": false
   },
   {
+   "id": "8787712860324",
+   "uf": "DF",
+   "cidade": "BRASILIA",
+   "bairro": "SAMAMBAIA SUL",
+   "endereco": "QUADRA 301, N. SN, Apto 1607, TORRE B LT 01 CJ 08 VG 179",
+   "preco": 340000.0,
+   "valor_avaliacao": 340000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 84.36 de área total, 48.56 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712860324",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8787700089601",
+   "uf": "DF",
+   "cidade": "BRASILIA",
+   "bairro": "RIACHO FUNDO II",
+   "endereco": "LOTES 01  02  03  04 E 05 DO CONJUNTO 03  DA QN 22, N. SN, Apto 303, BLOCO 17",
+   "preco": 155973.69,
+   "valor_avaliacao": 155973.69,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 97.73 de área total, 50.10 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787700089601",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8787717984404",
+   "uf": "DF",
+   "cidade": "BRASILIA",
+   "bairro": "RIACHO FUNDO II",
+   "endereco": "LOTE 02  DO CONJUNTO 02  DA QUADRA QS12, N. SN, Apto 203, BLOCO C  2 PAV.",
+   "preco": 198000.0,
+   "valor_avaliacao": 198000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 86.27 de área total, 49.35 de área privativa, 0.00 de área do terreno.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717984404",
+   "tipo": "apartamento"
+  },
+  {
    "id": "1787701812589",
    "uf": "DF",
    "cidade": "BRASILIA",
@@ -671,6 +632,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8787720772315",
+   "uf": "DF",
+   "cidade": "BRASILIA",
+   "bairro": "ITAPOA PARQUE (ITAPOA)",
+   "endereco": "QUADRA 401, N. SN, Apto 03, BL E 01 LT 06 CJ 02",
+   "preco": 173590.55,
+   "valor_avaliacao": 160000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 46.40 de área total, 46.40 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787720772315",
+   "tipo": "apartamento"
+  },
+  {
    "id": "1444403310957",
    "uf": "DF",
    "cidade": "BRASILIA",
@@ -711,6 +687,21 @@
     "lng": -48.0644586
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8787717615824",
+   "uf": "DF",
+   "cidade": "BRASILIA",
+   "bairro": "RECANTO DAS EMAS",
+   "endereco": "RUA 06, N. SN, Apto 239, LT 01 SUBCENTRO URBANO 400 600",
+   "preco": 344691.29,
+   "valor_avaliacao": 272000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 72.73 de área total, 45.34 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717615824",
+   "tipo": "apartamento"
   },
   {
    "id": "8787716230694",
@@ -818,48 +809,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555518781405",
-   "uf": "DF",
-   "cidade": "CEILANDIA",
-   "bairro": "CEILANDIA NORTE",
-   "endereco": "QUADRA NORTE N, N. SN, Apto 201, LOTE 43",
-   "preco": 96134.19,
-   "valor_avaliacao": 162225.9,
-   "desconto": 40.75,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 35.79 de área total, 23.45 de área privativa, 0.00 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555518781405",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.8051898,
-    "lng": -48.11841949999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444416889304",
-   "uf": "DF",
-   "cidade": "CEILANDIA",
-   "bairro": "CEILANDIA NORTE",
-   "endereco": "QNO 19, N. SN, CJ 33  LOT 11",
-   "preco": 165701.72,
-   "valor_avaliacao": 260000.0,
-   "desconto": 36.27,
-   "financiamento": "Sim",
-   "descricao": "Casa, 115.00 de área total, 115.00 de área privativa, 126.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444416889304",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.7923664,
-    "lng": -48.1385915
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1555515916255",
    "uf": "DF",
    "cidade": "CEILANDIA",
@@ -923,6 +872,27 @@
    "geo_pendente": false
   },
   {
+   "id": "10182242",
+   "uf": "DF",
+   "cidade": "GAMA",
+   "bairro": "SETOR SUL",
+   "endereco": "QUADRA 1, N. S/N, LT 18 LJ 02",
+   "preco": 426235.54,
+   "valor_avaliacao": 730000.0,
+   "desconto": 41.62,
+   "financiamento": "Não",
+   "descricao": "Loja, 0.00 de área total, 308.10 de área privativa, 156.25 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10182242",
+   "tipo": "loja",
+   "geo": {
+    "fonte": "google",
+    "lat": -16.0270651,
+    "lng": -48.0669583
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1444409503692",
    "uf": "DF",
    "cidade": "GAMA",
@@ -954,7 +924,7 @@
    "desconto": 37.06,
    "financiamento": "Não",
    "descricao": "Sala, 52.06 de área total, 30.66 de área privativa, 0.00 de área do terreno, WC, 1 sala(s).",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444415874940",
    "tipo": "sala",
    "geo": {
@@ -1322,6 +1292,21 @@
    "geo_pendente": false
   },
   {
+   "id": "1444419335067",
+   "uf": "DF",
+   "cidade": "LAGO SUL",
+   "bairro": "SETOR HABITACIONAL JARDIM BOTANICO",
+   "endereco": "AVENIDA SERRA VERDE, N. SN, LT 101",
+   "preco": 2057075.5,
+   "valor_avaliacao": 331000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 526.15 de área do terreno.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419335067",
+   "tipo": "terreno"
+  },
+  {
    "id": "8787716250849",
    "uf": "DF",
    "cidade": "RECANTO DAS EMAS",
@@ -1360,27 +1345,6 @@
     "fonte": "google",
     "lat": -15.8410941,
     "lng": -48.0584804
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787712173300",
-   "uf": "DF",
-   "cidade": "SAMAMBAIA",
-   "bairro": "SAMAMBAIA NORTE",
-   "endereco": "QUADRA QS 423, N. SN, Apto AP 31, LT 2 CJ M QD QS 423",
-   "preco": 137201.86,
-   "valor_avaliacao": 227000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 39.85 de área total, 32.20 de área privativa, 0.00 de área do terreno,  2 qto(s), 1 sala(s), 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712173300",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.8560872,
-    "lng": -48.1113346
    },
    "geo_pendente": false
   },
@@ -1448,6 +1412,27 @@
    "geo_pendente": false
   },
   {
+   "id": "1444402427230",
+   "uf": "DF",
+   "cidade": "SAMAMBAIA",
+   "bairro": "SAMAMBAIA NORTE",
+   "endereco": "QR-402 Cj-22, N. 12",
+   "preco": 520000.0,
+   "valor_avaliacao": 520000.0,
+   "desconto": 0.0,
+   "financiamento": "Sim",
+   "descricao": "Casa, 0.00 de área total, 42.00 de área privativa, 120.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444402427230",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -15.8662428,
+    "lng": -48.0905259
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1444407538332",
    "uf": "DF",
    "cidade": "SAMAMBAIA",
@@ -1467,6 +1452,21 @@
     "lng": -48.1113346
    },
    "geo_pendente": false
+  },
+  {
+   "id": "1444413114891",
+   "uf": "DF",
+   "cidade": "SAMAMBAIA",
+   "bairro": "SAMAMBAIA NORTE",
+   "endereco": "LOTES 01 E 02  CONJUNTO B  QUADRA QS 421, N. SN, Apto 309,",
+   "preco": 215000.0,
+   "valor_avaliacao": 215000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 75.26 de área total, 41.67 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444413114891",
+   "tipo": "apartamento"
   },
   {
    "id": "1444413537040",
@@ -1637,6 +1637,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8444428738592",
+   "uf": "DF",
+   "cidade": "SAMAMBAIA",
+   "bairro": "SAMAMBAIA SUL",
+   "endereco": "LOTE 01  CONJUNTO 4A  QUADRA QR 314, N. SN, Apto 402,",
+   "preco": 287438.24,
+   "valor_avaliacao": 240000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 92.61 de área total, 50.78 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428738592",
+   "tipo": "apartamento"
+  },
+  {
    "id": "1787702493746",
    "uf": "DF",
    "cidade": "SAMAMBAIA",
@@ -1658,25 +1673,76 @@
    "geo_pendente": false
   },
   {
-   "id": "1555517622224",
+   "id": "8787707195288",
    "uf": "DF",
-   "cidade": "TAGUATINGA",
-   "bairro": "TAGUATINGA NORTE",
-   "endereco": "QUADRA CNB 14, N. SN, Apto AP 11, LT 10 QD CNB 14",
-   "preco": 231982.41,
-   "valor_avaliacao": 364000.0,
-   "desconto": 36.27,
+   "cidade": "SANTA MARIA",
+   "bairro": "SANTA MARIA",
+   "endereco": "RUA 200  RAXIIIDF, N. SN, Apto 403, BL 02 LT 201 VG  24 RES PORTO PILAR",
+   "preco": 96242.47,
+   "valor_avaliacao": 162408.61,
+   "desconto": 40.75,
    "financiamento": "Não",
-   "descricao": "Apartamento, 99.33 de área total, 67.72 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555517622224",
+   "descricao": "Apartamento, 107.88 de área total, 44.96 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787707195288",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -15.8208821,
-    "lng": -48.0642254
+    "lat": -16.031069,
+    "lng": -47.9875602
    },
    "geo_pendente": false
+  },
+  {
+   "id": "1444418745490",
+   "uf": "DF",
+   "cidade": "TAGUATINGA",
+   "bairro": "TAGUATINGA NORTE",
+   "endereco": "QUADRA QNL 01, N. SN, Apto 309, BL D",
+   "preco": 260358.82,
+   "valor_avaliacao": 419000.0,
+   "desconto": 37.87,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 63.64 de área total, 63.64 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418745490",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -15.8255446,
+    "lng": -48.0549306
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1555519849790",
+   "uf": "DF",
+   "cidade": "TAGUATINGA",
+   "bairro": "SETOR INDUSTRIAL",
+   "endereco": "LOTES 14 A 27  QUADRA QI 24, N. SN, Apto 1102, TORRE A",
+   "preco": 259000.0,
+   "valor_avaliacao": 259000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 74.18 de área total, 44.97 de área privativa, 0.00 de área do terreno, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555519849790",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "1555510585404",
+   "uf": "DF",
+   "cidade": "TAGUATINGA",
+   "bairro": "TAGUATINGA NORTE",
+   "endereco": "QNL 24, N. SN, LT 02 CJ F",
+   "preco": 659500.0,
+   "valor_avaliacao": 659500.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 321.57 de área total, 321.57 de área privativa, 139.13 de área do terreno,  4 qto(s), a.serv, WC, 2 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555510585404",
+   "tipo": "casa"
   },
   {
    "id": "8444421094681",
@@ -1759,27 +1825,6 @@
     "fonte": "google",
     "lat": -15.8448948,
     "lng": -48.0279356
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1600000103741",
-   "uf": "DF",
-   "cidade": "TAGUATINGA",
-   "bairro": "NORTE (AGUAS CLARAS)",
-   "endereco": "ALAMEDA DAS ACACIAS QUADRA 107 LT 02 04 E 06, Apto 1801, PRACA DO TUCANO LT 01 E 02 - BLOCO B",
-   "preco": 2870000.0,
-   "valor_avaliacao": 2870000.0,
-   "desconto": 0.0,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 360.94 de área privativa, 0.00 de área do terreno,  4 qto(s), varanda, a.serv, WC, 2 sala(s), 1 lavabo(s), DCE, cozinha, 4 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1600000103741",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.8313659,
-    "lng": -48.0344564
    },
    "geo_pendente": false
   },
