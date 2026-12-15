@@ -1,7 +1,7 @@
 {
  "uf": "ES",
- "data_geracao_caixa": "11/12/2026",
- "coletado_em": "12/12/2026 03:17",
+ "data_geracao_caixa": "14/12/2026",
+ "coletado_em": "15/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_ES.csv",
  "total": 47,
  "colunas": [
@@ -55,9 +55,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10322993",
    "tipo": "terreno",
    "geo": {
+    "fonte": "google",
     "lat": -20.8010333,
-    "lng": -40.5939943,
-    "fonte": "google"
+    "lng": -40.5939943
    },
    "geo_pendente": false
   },
@@ -118,9 +118,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444417569338",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -20.6080878,
-    "lng": -41.20338580000001,
-    "fonte": "google"
+    "lng": -41.20338580000001
    },
    "geo_pendente": false
   },
@@ -139,9 +139,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555500103804",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -20.7689876,
-    "lng": -41.6790479,
-    "fonte": "google"
+    "lng": -41.6790479
    },
    "geo_pendente": false
   },
@@ -160,9 +160,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555532333813",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -20.6795705,
-    "lng": -40.5142444,
-    "fonte": "google"
+    "lng": -40.5142444
    },
    "geo_pendente": false
   },
@@ -202,9 +202,30 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413111840",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -20.6339989,
-    "lng": -40.5183019,
-    "fonte": "google"
+    "lng": -40.5183019
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444406411400",
+   "uf": "ES",
+   "cidade": "MONTANHA",
+   "bairro": "VINHÁTICO",
+   "endereco": "RUA MARECHAL DEODORO, N. 51, LOTE 02B",
+   "preco": 76967.53,
+   "valor_avaliacao": 145000.0,
+   "desconto": 46.92,
+   "financiamento": "Não",
+   "descricao": "Casa, 62.00 de área total, 62.00 de área privativa, 200.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406411400",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -18.1967325,
+    "lng": -40.2656925
    },
    "geo_pendente": false
   },
@@ -377,48 +398,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444423093552",
-   "uf": "ES",
-   "cidade": "SERRA",
-   "bairro": "BARCELONA",
-   "endereco": "RUA MONTE NEGRO, N. 109, LT 25 QD 510",
-   "preco": 499909.34,
-   "valor_avaliacao": 848000.0,
-   "desconto": 41.05,
-   "financiamento": "Sim",
-   "descricao": "Casa, 278.00 de área total, 45.99 de área privativa, 200.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444423093552",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.170401,
-    "lng": -40.2463237
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787709052743",
-   "uf": "ES",
-   "cidade": "SERRA",
-   "bairro": "CAMARA",
-   "endereco": "RUA JOSE RONALDO BARBOSA, N. 284, Apto 501, TR B CHACARA 229C",
-   "preco": 154200.0,
-   "valor_avaliacao": 257000.0,
-   "desconto": 40.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 80.39 de área total, 45.28 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709052743",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.2073746,
-    "lng": -40.2248217
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787720073352",
    "uf": "ES",
    "cidade": "SERRA",
@@ -538,9 +517,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555529788953",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -20.2071634,
-    "lng": -40.2515076,
-    "fonte": "google"
+    "lng": -40.2515076
    },
    "geo_pendente": false
   },
@@ -580,9 +559,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444417051592",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -20.1458393,
-    "lng": -40.2578272,
-    "fonte": "google"
+    "lng": -40.2578272
    },
    "geo_pendente": false
   },
@@ -622,9 +601,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713946303",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -20.1776824,
-    "lng": -40.1935997,
-    "fonte": "google"
+    "lng": -40.1935997
    },
    "geo_pendente": false
   },
@@ -685,9 +664,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555530007406",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -20.1770687,
-    "lng": -40.1932319,
-    "fonte": "google"
+    "lng": -40.1932319
    },
    "geo_pendente": false
   },
@@ -727,9 +706,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712645628",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -20.1907818,
-    "lng": -40.2661284,
-    "fonte": "google"
+    "lng": -40.2661284
    },
    "geo_pendente": false
   },
@@ -839,23 +818,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8555504719150",
+   "id": "1444415324443",
    "uf": "ES",
    "cidade": "VILA VELHA",
-   "bairro": "BALNEARIO PONTA DA FRUTA",
-   "endereco": "RUA DO ABACAXI, N. SN, CS A LT 09 QD 76",
-   "preco": 230257.55,
-   "valor_avaliacao": 383762.59,
-   "desconto": 40.01,
+   "bairro": "DO CONGO",
+   "endereco": "RUA DARCI VIEIRA DOS SANTOS, N. SN, 153",
+   "preco": 558000.53,
+   "valor_avaliacao": 898000.0,
+   "desconto": 37.87,
    "financiamento": "Não",
-   "descricao": "Casa, 49.20 de área total, 49.20 de área privativa, 180.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555504719150",
-   "tipo": "casa",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 2004.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444415324443",
+   "tipo": "terreno",
    "geo": {
     "fonte": "google",
-    "lat": -20.5094233,
-    "lng": -40.3761727
+    "lat": -20.4697004,
+    "lng": -40.3667013
    },
    "geo_pendente": false
   },
@@ -874,9 +853,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787701550043",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -20.3618575,
-    "lng": -40.4555046,
-    "fonte": "google"
+    "lng": -40.4555046
    },
    "geo_pendente": false
   },
@@ -919,6 +898,27 @@
     "fonte": "google",
     "lat": -20.3763508,
     "lng": -40.3419108
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "10140908",
+   "uf": "ES",
+   "cidade": "VITORIA",
+   "bairro": "CENTRO",
+   "endereco": "AVENIDA JERONIMO MONTEIRO, N. 126",
+   "preco": 232704.99,
+   "valor_avaliacao": 626700.0,
+   "desconto": 62.87,
+   "financiamento": "Não",
+   "descricao": "Loja, 0.00 de área total, 732.66 de área privativa, 0.00 de área do terreno.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10140908",
+   "tipo": "loja",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.3215907,
+    "lng": -40.3380155
    },
    "geo_pendente": false
   },
@@ -979,9 +979,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555510911204",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -20.3180767,
-    "lng": -40.3423223,
-    "fonte": "google"
+    "lng": -40.3423223
    },
    "geo_pendente": false
   },

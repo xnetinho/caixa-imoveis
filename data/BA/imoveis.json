@@ -1,9 +1,9 @@
 {
  "uf": "BA",
- "data_geracao_caixa": "11/12/2026",
- "coletado_em": "12/12/2026 03:17",
+ "data_geracao_caixa": "14/12/2026",
+ "coletado_em": "15/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_BA.csv",
- "total": 651,
+ "total": 578,
  "colunas": [
   "id",
   "uf",
@@ -19,6 +19,27 @@
   "link"
  ],
  "imoveis": [
+  {
+   "id": "1555535804258",
+   "uf": "BA",
+   "cidade": "ALAGOINHAS",
+   "bairro": "NOVA BRASILIA",
+   "endereco": "RUA SAO GABRIEL, N. SN,",
+   "preco": 546070.01,
+   "valor_avaliacao": 878800.0,
+   "desconto": 37.87,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 20000.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555535804258",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.1279622,
+    "lng": -38.4462652
+   },
+   "geo_pendente": false
+  },
   {
    "id": "1555525692929",
    "uf": "BA",
@@ -55,9 +76,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555531801511",
    "tipo": "terreno",
    "geo": {
+    "fonte": "google",
     "lat": -12.1472643,
-    "lng": -38.4406829,
-    "fonte": "google"
+    "lng": -38.4406829
    },
    "geo_pendente": false
   },
@@ -209,6 +230,27 @@
    "geo_pendente": false
   },
   {
+   "id": "1444407517793",
+   "uf": "BA",
+   "cidade": "BOM JESUS DA LAPA",
+   "bairro": "JUREMA",
+   "endereco": "LOTEAMENTO JUREMA, N. SN, QUADRA IV",
+   "preco": 64068.27,
+   "valor_avaliacao": 118000.0,
+   "desconto": 45.71,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 600.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444407517793",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -13.2458771,
+    "lng": -43.3974975
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1444423816457",
    "uf": "BA",
    "cidade": "BOM JESUS DA LAPA",
@@ -335,27 +377,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787701117226",
-   "uf": "BA",
-   "cidade": "CAMACARI",
-   "bairro": "CATU DE ABRANTES (ABRANTES)",
-   "endereco": "NUCLEO COL BOA UNIAO, N. 0, Apto 203, LOT 09 BL13",
-   "preco": 72872.55,
-   "valor_avaliacao": 136000.0,
-   "desconto": 46.42,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 39.03 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787701117226",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.863804,
-    "lng": -38.2770374
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787704975568",
    "uf": "BA",
    "cidade": "CAMACARI",
@@ -398,23 +419,65 @@
    "geo_pendente": false
   },
   {
-   "id": "8787707298460",
+   "id": "8555520578220",
    "uf": "BA",
    "cidade": "CAMACARI",
-   "bairro": "BOA UNIAO (ABRANTES)",
-   "endereco": "RUA COLONIA BOA UNIAO, N. SN, Apto 304, BL 08",
-   "preco": 79890.28,
-   "valor_avaliacao": 137914.7,
-   "desconto": 42.08,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 77.13 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787707298460",
+   "bairro": "CATU DE ABRANTES (ABRANTES)",
+   "endereco": "RUA NOVO HORIZONTE, N. SN, Apto 201, BL 05 VG 37",
+   "preco": 88478.1,
+   "valor_avaliacao": 155000.0,
+   "desconto": 42.92,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 43.84 de área total, 43.84 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555520578220",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -12.7089475,
-    "lng": -38.3311126
+    "lat": -12.8553447,
+    "lng": -38.2826985
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555536843310",
+   "uf": "BA",
+   "cidade": "CAMACARI",
+   "bairro": "PARQUE NASCENTE DO RIO CAPIVARA",
+   "endereco": "RUA DOURADO, N. SN, Apto 003, BL 14",
+   "preco": 68787.97,
+   "valor_avaliacao": 120000.0,
+   "desconto": 42.68,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 73.47 de área total, 39.03 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555536843310",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.712865,
+    "lng": -38.2842655
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555528760702",
+   "uf": "BA",
+   "cidade": "CAMACARI",
+   "bairro": "JD LIMOEIRO",
+   "endereco": "RUA LATERAL DE DENTRO, N. SN, Apto 403, BL11",
+   "preco": 75305.5,
+   "valor_avaliacao": 130000.0,
+   "desconto": 42.08,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 39.03 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555528760702",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.7062568,
+    "lng": -38.3043642
    },
    "geo_pendente": false
   },
@@ -440,6 +503,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787703910713",
+   "uf": "BA",
+   "cidade": "CAMACARI",
+   "bairro": "Grama",
+   "endereco": "RUA DA GRAMA, N. SN, Apto 503, BL 17  VG 311",
+   "preco": 81964.82,
+   "valor_avaliacao": 140000.0,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 68.04 de área total, 49.28 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703910713",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.8411283,
+    "lng": -38.2708401
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787711726420",
    "uf": "BA",
    "cidade": "CAMACARI",
@@ -461,65 +545,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787700721812",
+   "id": "8787701477168",
    "uf": "BA",
    "cidade": "CAMACARI",
-   "bairro": "LAMA PRETA",
-   "endereco": "RUA SAO FRANCISCO DE ASSIS, N. 1, Apto 303, BL 11 TIPO A",
-   "preco": 83135.75,
-   "valor_avaliacao": 142000.0,
+   "bairro": "INDUSTRIAL",
+   "endereco": "AVENIDA JORGE AMADO, N. SN, Apto 201, BL 16",
+   "preco": 90746.77,
+   "valor_avaliacao": 155000.0,
    "desconto": 41.46,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 50.04 de área total, 43.68 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787700721812",
+   "financiamento": "Não",
+   "descricao": "Apartamento, 74.85 de área total, 39.03 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787701477168",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -12.6999256,
-    "lng": -38.34566909999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787700886048",
-   "uf": "BA",
-   "cidade": "CAMACARI",
-   "bairro": "LAMA PRETA",
-   "endereco": "RUA SAO FRANCISCO DE ASSIS, N. 01, Apto 403, BL 19 TIPO D",
-   "preco": 86063.06,
-   "valor_avaliacao": 147000.0,
-   "desconto": 41.46,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 54.88 de área total, 47.90 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787700886048",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.6999256,
-    "lng": -38.34566909999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787702293311",
-   "uf": "BA",
-   "cidade": "CAMACARI",
-   "bairro": "LAMA PRETA",
-   "endereco": "RUA SAO FRANCISCO DE ASSIS, N. 1, Apto 204, BL 12 TIPO A",
-   "preco": 83135.75,
-   "valor_avaliacao": 142000.0,
-   "desconto": 41.46,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 50.04 de área total, 43.68 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787702293311",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.6999256,
-    "lng": -38.34566909999999
+    "lat": -12.7050076,
+    "lng": -38.3120708
    },
    "geo_pendente": false
   },
@@ -608,27 +650,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787705962354",
-   "uf": "BA",
-   "cidade": "CAMACARI",
-   "bairro": "BOA UNIAO (ABRANTES)",
-   "endereco": "RUA COLONIA BOA UNIAO, N. SN, Apto 402, BL 04",
-   "preco": 89575.84,
-   "valor_avaliacao": 153000.0,
-   "desconto": 41.46,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 77.13 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705962354",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.708853,
-    "lng": -38.3312101
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787706516218",
    "uf": "BA",
    "cidade": "CAMACARI",
@@ -688,27 +709,6 @@
     "fonte": "google",
     "lat": -12.734832,
     "lng": -38.297432
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555535007615",
-   "uf": "BA",
-   "cidade": "CAMACARI",
-   "bairro": "CATU DE ABRANTES (ABRANTES)",
-   "endereco": "RUA SUCUPIO, N. SN, Apto 203, BLOCO 05",
-   "preco": 119628.54,
-   "valor_avaliacao": 203000.0,
-   "desconto": 41.07,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 72.31 de área total, 39.03 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555535007615",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8533221,
-    "lng": -38.2783438
    },
    "geo_pendente": false
   },
@@ -776,27 +776,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444402743866",
-   "uf": "BA",
-   "cidade": "CAMACARI",
-   "bairro": "JARDIM LIMOEIRO",
-   "endereco": "LOTEAMENTO JARDIM LIMOEIRO, N. SN, Apto 02,",
-   "preco": 93000.0,
-   "valor_avaliacao": 155000.0,
-   "desconto": 40.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 59.90 de área total, 59.90 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444402743866",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.7080104,
-    "lng": -38.2981257
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444411110820",
    "uf": "BA",
    "cidade": "CAMACARI",
@@ -839,6 +818,27 @@
    "geo_pendente": false
   },
   {
+   "id": "1555531969082",
+   "uf": "BA",
+   "cidade": "CAMACARI",
+   "bairro": "PARQUE REAL SERRA VERDE",
+   "endereco": "RUA NOVA ESPERANCA, N. SN, LT 1070A  QD BZ",
+   "preco": 207127.15,
+   "valor_avaliacao": 325000.0,
+   "desconto": 36.27,
+   "financiamento": "Não",
+   "descricao": "Casa, 215.54 de área total, 215.54 de área privativa, 331.30 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555531969082",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.7079278,
+    "lng": -38.3236795
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787708829825",
    "uf": "BA",
    "cidade": "CAMACARI",
@@ -874,9 +874,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710227705",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.7130512,
-    "lng": -38.3201554,
-    "fonte": "google"
+    "lng": -38.3201554
    },
    "geo_pendente": false
   },
@@ -895,9 +895,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712315210",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.7093032,
-    "lng": -38.32109070000001,
-    "fonte": "google"
+    "lng": -38.32109070000001
    },
    "geo_pendente": false
   },
@@ -916,9 +916,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703805022",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.6999256,
-    "lng": -38.34566909999999,
-    "fonte": "google"
+    "lng": -38.34566909999999
    },
    "geo_pendente": false
   },
@@ -979,9 +979,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787706862973",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.7050076,
-    "lng": -38.3120708,
-    "fonte": "google"
+    "lng": -38.3120708
    },
    "geo_pendente": false
   },
@@ -1021,9 +1021,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787706211093",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.712865,
-    "lng": -38.2842655,
-    "fonte": "google"
+    "lng": -38.2842655
    },
    "geo_pendente": false
   },
@@ -1042,9 +1042,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711197729",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.712865,
-    "lng": -38.2842655,
-    "fonte": "google"
+    "lng": -38.2842655
    },
    "geo_pendente": false
   },
@@ -1168,9 +1168,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716709450",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.8483565,
-    "lng": -38.2812658,
-    "fonte": "google"
+    "lng": -38.2812658
    },
    "geo_pendente": false
   },
@@ -1210,9 +1210,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444401508790",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.7140622,
-    "lng": -38.3143119,
-    "fonte": "google"
+    "lng": -38.3143119
    },
    "geo_pendente": false
   },
@@ -1420,9 +1420,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718024064",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.8569121,
-    "lng": -38.2849718,
-    "fonte": "google"
+    "lng": -38.2849718
    },
    "geo_pendente": false
   },
@@ -1490,27 +1490,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787707741304",
-   "uf": "BA",
-   "cidade": "CAMACARI",
-   "bairro": "BOA UNIAO (ABRANTES)",
-   "endereco": "RUA COLONIA BOA UNIAO, N. SN, Apto 202, BL.3",
-   "preco": 186253.31,
-   "valor_avaliacao": 149600.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 98.06 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787707741304",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.708733,
-    "lng": -38.33126499999999
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787711585508",
    "uf": "BA",
    "cidade": "CAMACARI",
@@ -1525,9 +1504,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711585508",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.8219784,
-    "lng": -38.2749021,
-    "fonte": "google"
+    "lng": -38.2749021
    },
    "geo_pendente": false
   },
@@ -1546,9 +1525,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444404798651",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.763914,
-    "lng": -38.1876194,
-    "fonte": "google"
+    "lng": -38.1876194
    },
    "geo_pendente": false
   },
@@ -1570,27 +1549,6 @@
     "fonte": "google",
     "lat": -13.0690033,
     "lng": -44.2023334
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8095100003117",
-   "uf": "BA",
-   "cidade": "CANDEIAS",
-   "bairro": "URBIS II",
-   "endereco": "RUA CALIFORNIA, N. 49, 49, ANTIGA RUA LIBERDADE",
-   "preco": 133254.33,
-   "valor_avaliacao": 135000.0,
-   "desconto": 1.3,
-   "financiamento": "Não",
-   "descricao": "Casa, 113.57 de área total, 113.57 de área privativa, 120.00 de área do terreno,  3 qto(s), WC, 2 sala(s), 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8095100003117",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.6779496,
-    "lng": -38.5300143
    },
    "geo_pendente": false
   },
@@ -1700,27 +1658,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444405989159",
-   "uf": "BA",
-   "cidade": "DIAS D'AVILA",
-   "bairro": "Jardim Alvorada",
-   "endereco": "RUA NOVA BRASILIA, N. 195, CS 191",
-   "preco": 996552.34,
-   "valor_avaliacao": 230000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 161.13 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444405989159",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.6160484,
-    "lng": -38.2946305
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "10276278",
    "uf": "BA",
    "cidade": "DOM BASILIO",
@@ -1731,7 +1668,7 @@
    "desconto": 38.95,
    "financiamento": "Não",
    "descricao": "Imóvel rural, 0.00 de área total, 0.00 de área privativa, 1353919.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10276278",
    "tipo": "imovel rural",
    "geo": {
@@ -1805,6 +1742,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444404951997",
+   "uf": "BA",
+   "cidade": "EUNAPOLIS",
+   "bairro": "PEQUI",
+   "endereco": "RUA CRISTOVAO COLOMBO, N. 18,",
+   "preco": 71198.26,
+   "valor_avaliacao": 145000.0,
+   "desconto": 50.9,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 97.40 de área privativa, 112.52 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404951997",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -16.3707558,
+    "lng": -39.5783452
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1444407811306",
    "uf": "BA",
    "cidade": "EUNAPOLIS",
@@ -1826,44 +1784,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787702309650",
+   "id": "8555532428083",
    "uf": "BA",
    "cidade": "FEIRA DE SANTANA",
    "bairro": "TOMBA",
-   "endereco": "R LIBRA, N. SN, Apto 403, BL 11",
-   "preco": 38654.19,
-   "valor_avaliacao": 100000.0,
-   "desconto": 61.35,
+   "endereco": "R LIBRA, N. SN, Apto 101, BL 06",
+   "preco": 44884.19,
+   "valor_avaliacao": 103000.0,
+   "desconto": 56.43,
    "financiamento": "Não",
    "descricao": "Apartamento, 41.85 de área total, 40.12 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787702309650",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555532428083",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -12.2798671,
     "lng": -38.9589747
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787702471899",
-   "uf": "BA",
-   "cidade": "FEIRA DE SANTANA",
-   "bairro": "PEDRA FERRADA",
-   "endereco": "AV. ASA BRANCA ALA E, N. 47, QD 35 LT 35",
-   "preco": 47547.07,
-   "valor_avaliacao": 116000.0,
-   "desconto": 59.02,
-   "financiamento": "Sim",
-   "descricao": "Casa, 29.22 de área total, 29.22 de área privativa, 126.00 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787702471899",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.1986521,
-    "lng": -39.0019885
    },
    "geo_pendente": false
   },
@@ -1899,7 +1836,7 @@
    "desconto": 52.18,
    "financiamento": "Não",
    "descricao": "Apartamento, 42.91 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555515392297",
    "tipo": "apartamento",
    "geo": {
@@ -1973,23 +1910,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787702642448",
+   "id": "8787705377958",
    "uf": "BA",
    "cidade": "FEIRA DE SANTANA",
-   "bairro": "TOMBA",
-   "endereco": "RUA LIBRA, N. SN, Apto 102, BL 13",
-   "preco": 66210.91,
-   "valor_avaliacao": 127000.0,
-   "desconto": 47.87,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 41.85 de área total, 40.12 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787702642448",
-   "tipo": "apartamento",
+   "bairro": "GABRIELA",
+   "endereco": "RUA A, N. 22, ÁREA 13",
+   "preco": 74484.62,
+   "valor_avaliacao": 140000.0,
+   "desconto": 46.8,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 47.75 de área privativa, 96.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705377958",
+   "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -12.2798671,
-    "lng": -38.9589747
+    "lat": -12.2062949,
+    "lng": -38.9670816
    },
    "geo_pendente": false
   },
@@ -2011,6 +1948,27 @@
     "fonte": "google",
     "lat": -12.2329484,
     "lng": -38.926742
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1444407776101",
+   "uf": "BA",
+   "cidade": "FEIRA DE SANTANA",
+   "bairro": "PEDRA DO DESCANSO",
+   "endereco": "RUA DOUTOR JOAO EVANGELISTA, N. 334,",
+   "preco": 52641.78,
+   "valor_avaliacao": 96000.0,
+   "desconto": 45.17,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 127.38 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444407776101",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.2578859,
+    "lng": -38.9729907
    },
    "geo_pendente": false
   },
@@ -2074,6 +2032,27 @@
     "fonte": "google",
     "lat": -12.2045205,
     "lng": -39.0033201
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787711588043",
+   "uf": "BA",
+   "cidade": "FEIRA DE SANTANA",
+   "bairro": "MANGABEIRA",
+   "endereco": "AVENIDA GRACINDO DE FREITAS MEDEIROS, N. 800, Apto 103, BL16",
+   "preco": 77043.32,
+   "valor_avaliacao": 133000.0,
+   "desconto": 42.08,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 40.12 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711588043",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.2190976,
+    "lng": -38.9240867
    },
    "geo_pendente": false
   },
@@ -2204,6 +2183,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787709198942",
+   "uf": "BA",
+   "cidade": "FEIRA DE SANTANA",
+   "bairro": "AVIARIO",
+   "endereco": "RUA DO SALVADOR, N. 1797, CS 128",
+   "preco": 84892.14,
+   "valor_avaliacao": 145000.0,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 40.19 de área privativa, 127.50 de área do terreno,  2 qto(s), a.serv, WC, cozinha.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709198942",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.2885223,
+    "lng": -38.9467083
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444403634939",
    "uf": "BA",
    "cidade": "FEIRA DE SANTANA",
@@ -2235,7 +2235,7 @@
    "desconto": 41.07,
    "financiamento": "Não",
    "descricao": "Casa, 41.95 de área total, 41.95 de área privativa, 127.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705729048",
    "tipo": "casa",
    "geo": {
@@ -2498,23 +2498,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787710677522",
+   "id": "8787709966664",
    "uf": "BA",
    "cidade": "FEIRA DE SANTANA",
-   "bairro": "AVIARIO",
-   "endereco": "RUA DO SALVADOR, N. 1797, CS 1149",
-   "preco": 114838.57,
-   "valor_avaliacao": 190000.0,
+   "bairro": "NOVA ESPERANCA",
+   "endereco": "VIA DE ACESSO  ÁREA 02C, N. SN, CS 48  QD 03  RUA 03",
+   "preco": 132970.97,
+   "valor_avaliacao": 220000.0,
    "desconto": 39.56,
-   "financiamento": "Sim",
-   "descricao": "Casa, 110.14 de área total, 40.50 de área privativa, 127.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710677522",
+   "financiamento": "Não",
+   "descricao": "Casa, 148.75 de área total, 41.11 de área privativa, 131.85 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709966664",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -12.2885223,
-    "lng": -38.9467083
+    "lat": -12.3215464,
+    "lng": -38.9526462
    },
    "geo_pendente": false
   },
@@ -2557,6 +2557,27 @@
     "fonte": "google",
     "lat": -12.2256075,
     "lng": -38.8855961
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444408549069",
+   "uf": "BA",
+   "cidade": "FEIRA DE SANTANA",
+   "bairro": "CONCEICAO",
+   "endereco": "RUA GARANHUNS, N. 1279, LT 23",
+   "preco": 115373.29,
+   "valor_avaliacao": 188000.0,
+   "desconto": 38.64,
+   "financiamento": "Não",
+   "descricao": "Casa, 60.00 de área total, 60.00 de área privativa, 125.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408549069",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.2278656,
+    "lng": -38.9250642
    },
    "geo_pendente": false
   },
@@ -2655,7 +2676,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 900.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10286386",
    "tipo": "terreno",
    "geo": {
@@ -2687,48 +2708,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444420211064",
-   "uf": "BA",
-   "cidade": "FEIRA DE SANTANA",
-   "bairro": "GABRIELA",
-   "endereco": "RUA SERVILHA, N. 334, 2, G",
-   "preco": 107506.41,
-   "valor_avaliacao": 150000.0,
-   "desconto": 28.33,
-   "financiamento": "Não",
-   "descricao": "Casa, 132.75 de área total, 63.11 de área privativa, 125.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s).",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444420211064",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.2211831,
-    "lng": -38.9908405
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555535373204",
-   "uf": "BA",
-   "cidade": "FEIRA DE SANTANA",
-   "bairro": "PAPAGAIO",
-   "endereco": "ESTRADA DO PAPAGAIO, N. SN, VILAGE 224 QD G",
-   "preco": 169571.23,
-   "valor_avaliacao": 218000.0,
-   "desconto": 22.22,
-   "financiamento": "Não",
-   "descricao": "Sobrado, 44.54 de área total, 44.54 de área privativa, 51.92 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555535373204",
-   "tipo": "sobrado",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.1957114,
-    "lng": -38.9366583
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787703994747",
    "uf": "BA",
    "cidade": "FEIRA DE SANTANA",
@@ -2746,69 +2725,6 @@
     "fonte": "google",
     "lat": -12.2461841,
     "lng": -38.9131978
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555508379310",
-   "uf": "BA",
-   "cidade": "FEIRA DE SANTANA",
-   "bairro": "CONCEICAO",
-   "endereco": "RUA DA PENHA, N. SN, Apto 02, QD A BL 08",
-   "preco": 98251.17,
-   "valor_avaliacao": 113000.0,
-   "desconto": 13.06,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 43.58 de área total, 43.58 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555508379310",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.2282308,
-    "lng": -38.9339424
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444418018058",
-   "uf": "BA",
-   "cidade": "FEIRA DE SANTANA",
-   "bairro": "PAPAGAIO",
-   "endereco": "RUA AFRODITE, N. 504, QD A LOT PLANALTO DO PAPAGAIO",
-   "preco": 135414.05,
-   "valor_avaliacao": 148000.0,
-   "desconto": 8.51,
-   "financiamento": "Não",
-   "descricao": "Casa, 61.40 de área total, 61.40 de área privativa, 100.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444418018058",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.2035389,
-    "lng": -38.9454595
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444415249921",
-   "uf": "BA",
-   "cidade": "FEIRA DE SANTANA",
-   "bairro": "MARIA QUITERIA",
-   "endereco": "RUA VISCONDE DE CAIRU, N. 78,",
-   "preco": 637777.51,
-   "valor_avaliacao": 670000.0,
-   "desconto": 4.81,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 198.25 de área privativa, 364.00 de área do terreno,  4 qto(s), varanda, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444415249921",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.2546195,
-    "lng": -38.9510242
    },
    "geo_pendente": false
   },
@@ -2855,27 +2771,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787710870152",
-   "uf": "BA",
-   "cidade": "FEIRA DE SANTANA",
-   "bairro": "AVIARIO",
-   "endereco": "RUA DO SALVADOR, N. SN, CASA 38",
-   "preco": 142229.67,
-   "valor_avaliacao": 144000.0,
-   "desconto": 1.23,
-   "financiamento": "Não",
-   "descricao": "Casa, 110.14 de área total, 40.50 de área privativa, 110.14 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710870152",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.2970471,
-    "lng": -38.9423712
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8555533954862",
    "uf": "BA",
    "cidade": "FEIRA DE SANTANA",
@@ -2890,9 +2785,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555533954862",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.2957177,
-    "lng": -38.9185278,
-    "fonte": "google"
+    "lng": -38.9185278
    },
    "geo_pendente": false
   },
@@ -2953,9 +2848,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701222544",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.2173031,
-    "lng": -38.9222964,
-    "fonte": "google"
+    "lng": -38.9222964
    },
    "geo_pendente": false
   },
@@ -3205,9 +3100,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412679052",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.2409145,
-    "lng": -38.9119977,
-    "fonte": "google"
+    "lng": -38.9119977
    },
    "geo_pendente": false
   },
@@ -3310,9 +3205,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444418824100",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.2255667,
-    "lng": -38.9236103,
-    "fonte": "google"
+    "lng": -38.9236103
    },
    "geo_pendente": false
   },
@@ -3331,9 +3226,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423432568",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.2274411,
-    "lng": -38.9407237,
-    "fonte": "google"
+    "lng": -38.9407237
    },
    "geo_pendente": false
   },
@@ -3373,9 +3268,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444419499386",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.2391393,
-    "lng": -38.9658915,
-    "fonte": "google"
+    "lng": -38.9658915
    },
    "geo_pendente": false
   },
@@ -3541,9 +3436,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444413774581",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.2496465,
-    "lng": -38.9050179,
-    "fonte": "google"
+    "lng": -38.9050179
    },
    "geo_pendente": false
   },
@@ -3625,9 +3520,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555521681394",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.2310086,
-    "lng": -38.9903205,
-    "fonte": "google"
+    "lng": -38.9903205
    },
    "geo_pendente": false
   },
@@ -3751,9 +3646,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787704272001",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.2943611,
-    "lng": -38.9391314,
-    "fonte": "google"
+    "lng": -38.9391314
    },
    "geo_pendente": false
   },
@@ -4178,27 +4073,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444400914019",
-   "uf": "BA",
-   "cidade": "FEIRA DE SANTANA",
-   "bairro": "PAPAGAIO",
-   "endereco": "AVENIDA ALTO DO OLIMPO, N. 415",
-   "preco": 115534.31,
-   "valor_avaliacao": 111000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 56.44 de área privativa, 97.58 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444400914019",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.1942364,
-    "lng": -38.9349456
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787708324200",
    "uf": "BA",
    "cidade": "FEIRA DE SANTANA",
@@ -4360,9 +4234,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414288344",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.2489331,
-    "lng": -38.9784309,
-    "fonte": "google"
+    "lng": -38.9784309
    },
    "geo_pendente": false
   },
@@ -4549,9 +4423,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716445925",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.2560755,
-    "lng": -38.9937099,
-    "fonte": "google"
+    "lng": -38.9937099
    },
    "geo_pendente": false
   },
@@ -4696,9 +4570,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705665295",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.2213457,
-    "lng": -38.924747,
-    "fonte": "google"
+    "lng": -38.924747
    },
    "geo_pendente": false
   },
@@ -4780,9 +4654,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787707078850",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.2319604,
-    "lng": -38.87976889999999,
-    "fonte": "google"
+    "lng": -38.87976889999999
    },
    "geo_pendente": false
   },
@@ -4885,9 +4759,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705931165",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.2166709,
-    "lng": -38.9518755,
-    "fonte": "google"
+    "lng": -38.9518755
    },
    "geo_pendente": false
   },
@@ -4927,9 +4801,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414703597",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.3041191,
-    "lng": -38.9554285,
-    "fonte": "google"
+    "lng": -38.9554285
    },
    "geo_pendente": false
   },
@@ -5053,9 +4927,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444422202471",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -14.2658213,
-    "lng": -43.1629486,
-    "fonte": "google"
+    "lng": -43.1629486
    },
    "geo_pendente": false
   },
@@ -5186,6 +5060,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444415113580",
+   "uf": "BA",
+   "cidade": "IACU",
+   "bairro": "BOIADEIRA",
+   "endereco": "AUGUSTO DOS ANJOS, N. 140,",
+   "preco": 52782.5,
+   "valor_avaliacao": 102000.0,
+   "desconto": 48.26,
+   "financiamento": "Não",
+   "descricao": "Casa, 78.40 de área total, 78.40 de área privativa, 122.40 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415113580",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.7652492,
+    "lng": -40.2116118
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444410563294",
    "uf": "BA",
    "cidade": "IACU",
@@ -5284,9 +5179,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444401036244",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -14.2742691,
-    "lng": -42.2550637,
-    "fonte": "google"
+    "lng": -42.2550637
    },
    "geo_pendente": false
   },
@@ -5410,9 +5305,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444401690432",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.1873159,
-    "lng": -43.2154837,
-    "fonte": "google"
+    "lng": -43.2154837
    },
    "geo_pendente": false
   },
@@ -5431,9 +5326,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787700079349",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -14.8256866,
-    "lng": -39.0274305,
-    "fonte": "google"
+    "lng": -39.0274305
    },
    "geo_pendente": false
   },
@@ -5599,9 +5494,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444437908152",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.5308131,
-    "lng": -40.3083718,
-    "fonte": "google"
+    "lng": -40.3083718
    },
    "geo_pendente": false
   },
@@ -5637,7 +5532,7 @@
    "desconto": 46.58,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 53829.97 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555514927253",
    "tipo": "terreno",
    "geo": {
@@ -5686,6 +5581,27 @@
     "fonte": "google",
     "lat": -14.7936834,
     "lng": -39.271187
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787710738912",
+   "uf": "BA",
+   "cidade": "ITABUNA",
+   "bairro": "DANIEL GOMES",
+   "endereco": "RUA JOSEFA SOARES, N. 1349, Apto 201,  BL 27  VG 211",
+   "preco": 87819.45,
+   "valor_avaliacao": 150000.0,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 68.89 de área total, 50.50 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710738912",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -14.8056455,
+    "lng": -39.2621237
    },
    "geo_pendente": false
   },
@@ -5784,7 +5700,7 @@
    "desconto": 53.34,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 90.82 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405082828",
    "tipo": "casa",
    "geo": {
@@ -5893,9 +5809,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407255819",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -15.2546915,
-    "lng": -40.2327229,
-    "fonte": "google"
+    "lng": -40.2327229
    },
    "geo_pendente": false
   },
@@ -5984,48 +5900,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444421599424",
-   "uf": "BA",
-   "cidade": "ITAPETINGA",
-   "bairro": null,
-   "endereco": "RUA JONAS COELHO DOS SANTOS, N. 31-31A, 3131A, B3131A",
-   "preco": 629670.55,
-   "valor_avaliacao": 600000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 812.83 de área do terreno.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444421599424",
-   "tipo": "terreno",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.2556368,
-    "lng": -40.2519715
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10309345",
-   "uf": "BA",
-   "cidade": "ITAPETINGA",
-   "bairro": "QUINTAS DO MORUMBI",
-   "endereco": "TRAVESSA SETE, N. 522, TÉRREO",
-   "preco": 475498.87,
-   "valor_avaliacao": 250000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 54.99 de área privativa, 192.00 de área do terreno.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10309345",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.2406041,
-    "lng": -40.25390549999999
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "10171231",
    "uf": "BA",
    "cidade": "JANDAIRA",
@@ -6057,13 +5931,34 @@
    "desconto": 46.58,
    "financiamento": "Sim",
    "descricao": "Comercial, 0.00 de área total, 796.55 de área privativa, 415.20 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10217327",
    "tipo": "comercial",
    "geo": {
     "fonte": "google",
     "lat": -13.8581156,
     "lng": -40.0848802
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "10229372",
+   "uf": "BA",
+   "cidade": "JEQUIE",
+   "bairro": "VILA RODOVIARIA",
+   "endereco": "RUA 01 KM 01 DA BR 330(JEQUIE-IPIAUI), N. S/N, QD C, LT 04-A",
+   "preco": 250040.41,
+   "valor_avaliacao": 420000.0,
+   "desconto": 40.47,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 2300.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10229372",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -13.8603723,
+    "lng": -40.049366
    },
    "geo_pendente": false
   },
@@ -6257,48 +6152,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555534426380",
-   "uf": "BA",
-   "cidade": "LAURO DE FREITAS",
-   "bairro": "CAJI",
-   "endereco": "AVENIDA PROFESSOR THEOCRITO BATISTA, N. 288, Apto 103, BL 12",
-   "preco": 79939.69,
-   "valor_avaliacao": 138000.0,
-   "desconto": 42.08,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 83.76 de área total, 39.98 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555534426380",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8887529,
-    "lng": -38.3334699
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787701565288",
-   "uf": "BA",
-   "cidade": "LAURO DE FREITAS",
-   "bairro": "CAJI",
-   "endereco": "AVENIDA JOSE LEITE, N. 2200, Apto 003, BL 15",
-   "preco": 75305.5,
-   "valor_avaliacao": 130000.0,
-   "desconto": 42.08,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 99.25 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787701565288",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8767259,
-    "lng": -38.34462449999999
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8555525098391",
    "uf": "BA",
    "cidade": "LAURO DE FREITAS",
@@ -6316,6 +6169,69 @@
     "fonte": "google",
     "lat": -12.8842544,
     "lng": -38.351483
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555524465102",
+   "uf": "BA",
+   "cidade": "LAURO DE FREITAS",
+   "bairro": "CAJI",
+   "endereco": "RUA JOSE LEITE, N. 332, Apto 202, BL 14  TIPO B",
+   "preco": 87233.99,
+   "valor_avaliacao": 149000.0,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 49.31 de área total, 43.74 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555524465102",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.8842544,
+    "lng": -38.351483
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787703126010",
+   "uf": "BA",
+   "cidade": "LAURO DE FREITAS",
+   "bairro": "CAJI",
+   "endereco": "AVENIDA JOSE LEITE, N. 2200, Apto 401, BL 21",
+   "preco": 84892.14,
+   "valor_avaliacao": 145000.0,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 99.25 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703126010",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.8767259,
+    "lng": -38.34462449999999
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555510809661",
+   "uf": "BA",
+   "cidade": "LAURO DE FREITAS",
+   "bairro": "ITINGA",
+   "endereco": "RUA VEREADOR JONE KISS, N. 581, Apto 301, BL 8",
+   "preco": 132593.21,
+   "valor_avaliacao": 225000.0,
+   "desconto": 41.07,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 78.59 de área total, 59.89 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555510809661",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.8983893,
+    "lng": -38.3425607
    },
    "geo_pendente": false
   },
@@ -6351,7 +6267,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 49.49 de área total, 42.83 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555523269407",
    "tipo": "apartamento",
    "geo": {
@@ -6400,27 +6316,6 @@
     "fonte": "google",
     "lat": -12.931455,
     "lng": -38.365111
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8123600012149",
-   "uf": "BA",
-   "cidade": "LAURO DE FREITAS",
-   "bairro": "ITINGA",
-   "endereco": "RUA SAO FRANCISCO DO CONDE, N. 41, Apto 104, BLOCO 12",
-   "preco": 60392.76,
-   "valor_avaliacao": 100000.0,
-   "desconto": 39.61,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 37.45 de área total, 37.45 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8123600012149",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8903148,
-    "lng": -38.3517678
    },
    "geo_pendente": false
   },
@@ -6733,9 +6628,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555523126835",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.8886065,
-    "lng": -38.3390461,
-    "fonte": "google"
+    "lng": -38.3390461
    },
    "geo_pendente": false
   },
@@ -6761,27 +6656,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555522544145",
-   "uf": "BA",
-   "cidade": "LAURO DE FREITAS",
-   "bairro": "CAIXA D'AGUA",
-   "endereco": "RUA DOUTOR GERINO DE SOUZA FILHO, N. 5197, Apto 105, BL 15 VAGA 540",
-   "preco": 192199.73,
-   "valor_avaliacao": 140000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 49.52 de área total, 42.83 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555522544145",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8678264,
-    "lng": -38.3198969
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8555534516230",
    "uf": "BA",
    "cidade": "LAURO DE FREITAS",
@@ -6794,27 +6668,6 @@
    "descricao": "Apartamento, 83.76 de área total, 39.98 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555534516230",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8843993,
-    "lng": -38.3450137
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555534620046",
-   "uf": "BA",
-   "cidade": "LAURO DE FREITAS",
-   "bairro": "CAJI",
-   "endereco": "AV PROFESSOR THEOCRITO BATISTA, N. 182, Apto 101, BLOCO 07",
-   "preco": 211785.58,
-   "valor_avaliacao": 137000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 83.76 de área total, 39.98 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555534620046",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -6859,9 +6712,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404206892",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.079241,
-    "lng": -45.7576798,
-    "fonte": "google"
+    "lng": -45.7576798
    },
    "geo_pendente": false
   },
@@ -6887,27 +6740,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444424037450",
-   "uf": "BA",
-   "cidade": "LUIS EDUARDO MAGALHAES",
-   "bairro": "LOT PARQUE SÃO JOSÉ",
-   "endereco": "RUA 17, N. 47, QD 34 LT 50",
-   "preco": 99000.0,
-   "valor_avaliacao": 165000.0,
-   "desconto": 40.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 0.00 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424037450",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.0589966,
-    "lng": -45.7890566
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "10276280",
    "uf": "BA",
    "cidade": "LUIS EDUARDO MAGALHAES",
@@ -6918,7 +6750,7 @@
    "desconto": 39.73,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 78.52 de área privativa, 192.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10276280",
    "tipo": "casa",
    "geo": {
@@ -7048,9 +6880,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710962065",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.111445,
-    "lng": -45.8078663,
-    "fonte": "google"
+    "lng": -45.8078663
    },
    "geo_pendente": false
   },
@@ -7174,9 +7006,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787700173370",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.0623784,
-    "lng": -45.7980328,
-    "fonte": "google"
+    "lng": -45.7980328
    },
    "geo_pendente": false
   },
@@ -7237,9 +7069,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407804014",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.0744228,
-    "lng": -45.7663159,
-    "fonte": "google"
+    "lng": -45.7663159
    },
    "geo_pendente": false
   },
@@ -7363,9 +7195,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555520202966",
    "tipo": "terreno",
    "geo": {
+    "fonte": "google",
     "lat": -13.5415681,
-    "lng": -39.9799513,
-    "fonte": "google"
+    "lng": -39.9799513
    },
    "geo_pendente": false
   },
@@ -7447,9 +7279,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434590569",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -17.3658686,
-    "lng": -40.22176,
-    "fonte": "google"
+    "lng": -40.22176
    },
    "geo_pendente": false
   },
@@ -7468,9 +7300,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434020606",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -14.8869098,
-    "lng": -40.8318956,
-    "fonte": "google"
+    "lng": -40.8318956
    },
    "geo_pendente": false
   },
@@ -7601,27 +7433,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444415518378",
-   "uf": "BA",
-   "cidade": "POCOES",
-   "bairro": "LAGOA GRANDE",
-   "endereco": "RODOVIA POCOES, N. 28, KM 03 LT 08 QD M13",
-   "preco": 57406.95,
-   "valor_avaliacao": 110000.0,
-   "desconto": 47.82,
-   "financiamento": "Sim",
-   "descricao": "Casa, 63.00 de área total, 63.00 de área privativa, 139.17 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415518378",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -14.528769,
-    "lng": -40.3664685
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444419085450",
    "uf": "BA",
    "cidade": "POCOES",
@@ -7702,6 +7513,27 @@
     "fonte": "google",
     "lat": -14.528769,
     "lng": -40.3664685
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444415389292",
+   "uf": "BA",
+   "cidade": "POCOES",
+   "bairro": "MORRINHOS",
+   "endereco": "RUA A 04, N. 206, QD M1310, LT 10",
+   "preco": 52405.82,
+   "valor_avaliacao": 89000.0,
+   "desconto": 41.12,
+   "financiamento": "Não",
+   "descricao": "Casa, 48.37 de área total, 48.37 de área privativa, 300.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415389292",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -14.5632951,
+    "lng": -40.3088548
    },
    "geo_pendente": false
   },
@@ -7804,9 +7636,51 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444401837670",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -10.7832909,
-    "lng": -38.550903,
-    "fonte": "google"
+    "lng": -38.550903
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444406384038",
+   "uf": "BA",
+   "cidade": "SALVADOR",
+   "bairro": "ALTO DO CABRITO",
+   "endereco": "ALAMEDA A15 N 94 2110, N. 94, QD21 LT10",
+   "preco": 36556.94,
+   "valor_avaliacao": 122000.0,
+   "desconto": 70.04,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 65.00 de área privativa, 250.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406384038",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.9069018,
+    "lng": -38.4752841
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555515181709",
+   "uf": "BA",
+   "cidade": "SALVADOR",
+   "bairro": "BARREIRAS",
+   "endereco": "RUA PAULO MAGALHAES DANTAS, N. SN, Apto 49, 1SUB, 1º SUBSOLO",
+   "preco": 27937.09,
+   "valor_avaliacao": 93000.0,
+   "desconto": 69.97,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 45.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 2 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555515181709",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.945849,
+    "lng": -38.4595534
    },
    "geo_pendente": false
   },
@@ -7937,48 +7811,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787709621292",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 350, Apto 201, BL 06",
-   "preco": 60409.24,
-   "valor_avaliacao": 154450.53,
-   "desconto": 60.89,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709621292",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8496661,
-    "lng": -38.3545985
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787708690550",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA 2 DE JULHO, N. 924, Apto 304, BL 24",
-   "preco": 59059.66,
-   "valor_avaliacao": 151000.0,
-   "desconto": 60.89,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708690550",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8466089,
-    "lng": -38.3575795
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444405346541",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -8021,65 +7853,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787711837922",
+   "id": "8787710375160",
    "uf": "BA",
    "cidade": "SALVADOR",
    "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 350, Apto 202, BL 06",
-   "preco": 57189.76,
-   "valor_avaliacao": 138000.0,
+   "endereco": "RUA VIVER SALVADOR, N. 350, Apto 201, BL  21",
+   "preco": 52239.63,
+   "valor_avaliacao": 126055.24,
    "desconto": 58.56,
    "financiamento": "Não",
-   "descricao": "Apartamento, 70.96 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711837922",
+   "descricao": "Apartamento, 70.96 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710375160",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -12.8496661,
-    "lng": -38.3545985
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787711686304",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 1852, Apto 401, BL. 13",
-   "preco": 64116.33,
-   "valor_avaliacao": 153000.0,
-   "desconto": 58.1,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 40.53 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711686304",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8470095,
-    "lng": -38.3559211
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787711471030",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "FAZENDA GRANDE I",
-   "endereco": "RUA GERALDO BRASIL, N. 962, Apto 004, BL01",
-   "preco": 63278.21,
-   "valor_avaliacao": 151000.0,
-   "desconto": 58.1,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 120.49 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711471030",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8839932,
-    "lng": -38.398388
+    "lat": -12.8475454,
+    "lng": -38.3560242
    },
    "geo_pendente": false
   },
@@ -8126,170 +7916,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787708866496",
+   "id": "8444404925848",
    "uf": "BA",
    "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 156, Apto 304, BL 09",
-   "preco": 53412.91,
-   "valor_avaliacao": 122166.38,
-   "desconto": 56.28,
+   "bairro": "BROTAS",
+   "endereco": "RUA TEIXEIRA BARROS, N. 19, Apto 14, FUNDOS",
+   "preco": 36797.3,
+   "valor_avaliacao": 85000.0,
+   "desconto": 56.71,
    "financiamento": "Não",
-   "descricao": "Apartamento, 72.28 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708866496",
+   "descricao": "Apartamento, 27.00 de área total, 27.00 de área privativa, 0.00 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404925848",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -12.846422,
-    "lng": -38.3568099
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787708588844",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 156, Apto 104, BL 13",
-   "preco": 58792.18,
-   "valor_avaliacao": 133000.0,
-   "desconto": 55.8,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 72.28 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708588844",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.846422,
-    "lng": -38.3568099
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787710450447",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 350, Apto 3, BL 20",
-   "preco": 59676.27,
-   "valor_avaliacao": 135000.0,
-   "desconto": 55.8,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 70.96 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710450447",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8496661,
-    "lng": -38.3545985
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787710619166",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 350, Apto 403, BL 18",
-   "preco": 56685.52,
-   "valor_avaliacao": 128234.3,
-   "desconto": 55.8,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 70.96 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710619166",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8496661,
-    "lng": -38.3545985
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787708037031",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA 2 DE JULHO, N. 924, Apto 02, BL 06",
-   "preco": 60118.32,
-   "valor_avaliacao": 136000.0,
-   "desconto": 55.8,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708037031",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8466089,
-    "lng": -38.3575795
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787708789351",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 156, Apto 102, BL 17",
-   "preco": 58350.13,
-   "valor_avaliacao": 132000.0,
-   "desconto": 55.8,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 72.28 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708789351",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.846422,
-    "lng": -38.3568099
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787707705820",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA 2 DE JULHO, N. 924, Apto 402, BL 19",
-   "preco": 62132.77,
-   "valor_avaliacao": 139000.0,
-   "desconto": 55.31,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 72.28 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787707705820",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8466089,
-    "lng": -38.3575795
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787708971109",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 350, Apto 402, BL 05",
-   "preco": 62132.77,
-   "valor_avaliacao": 139000.0,
-   "desconto": 55.31,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 70.96 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708971109",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8475454,
-    "lng": -38.3560242
+    "lat": -12.9876414,
+    "lng": -38.4776835
    },
    "geo_pendente": false
   },
@@ -8304,34 +7947,13 @@
    "desconto": 53.7,
    "financiamento": "Não",
    "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.01 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708292732",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -12.846422,
     "lng": -38.3568099
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787705128664",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 1852, Apto 401, BL 23 (ANTIGA RUA 02 de JULHO)",
-   "preco": 57603.0,
-   "valor_avaliacao": 124000.0,
-   "desconto": 53.55,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705128664",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8470095,
-    "lng": -38.3559211
    },
    "geo_pendente": false
   },
@@ -8378,27 +8000,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787710252564",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 350, Apto 001, BL 16",
-   "preco": 59264.33,
-   "valor_avaliacao": 123931.25,
-   "desconto": 52.18,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 70.96 de área total, 40.53 de área privativa, 0.00 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710252564",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8475454,
-    "lng": -38.3560242
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787710699500",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -8409,7 +8010,7 @@
    "desconto": 52.18,
    "financiamento": "Não",
    "descricao": "Apartamento, 40.53 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710699500",
    "tipo": "apartamento",
    "geo": {
@@ -8437,48 +8038,6 @@
     "fonte": "google",
     "lat": -12.8488399,
     "lng": -38.3547151
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787711675590",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 1852, Apto 304, BLOCO 09",
-   "preco": 64787.44,
-   "valor_avaliacao": 134000.0,
-   "desconto": 51.66,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711675590",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8470095,
-    "lng": -38.3559211
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787711765808",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 602, Apto 102, BLOCO 7",
-   "preco": 62853.48,
-   "valor_avaliacao": 130000.0,
-   "desconto": 51.66,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 69.89 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711765808",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8475371,
-    "lng": -38.3551974
    },
    "geo_pendente": false
   },
@@ -8516,69 +8075,6 @@
    "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708028059",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8466089,
-    "lng": -38.3575795
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787708528779",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA 2 DE JULHO, N. 924, Apto 403, BL 12",
-   "preco": 61726.62,
-   "valor_avaliacao": 125000.0,
-   "desconto": 50.62,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s).",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708528779",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8466089,
-    "lng": -38.3575795
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787710236321",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 350, Apto 1, BL 05",
-   "preco": 65643.9,
-   "valor_avaliacao": 132000.0,
-   "desconto": 50.27,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 70.96 de área total, 40.53 de área privativa, 0.00 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710236321",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8496661,
-    "lng": -38.3545985
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787709708185",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA 2 DE JULHO, N. 924, Apto 203, BL 23",
-   "preco": 66939.83,
-   "valor_avaliacao": 134000.0,
-   "desconto": 50.05,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.00 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709708185",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -8651,132 +8147,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787710471509",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 350, Apto 404, BL 17",
-   "preco": 72874.7,
-   "valor_avaliacao": 141000.0,
-   "desconto": 48.32,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 70.96 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710471509",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8496661,
-    "lng": -38.3545985
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787709350973",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA 2 DE JULHO, N. 924, Apto 202, BL 08",
-   "preco": 58474.73,
-   "valor_avaliacao": 113000.0,
-   "desconto": 48.26,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 72.28 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709350973",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8466089,
-    "lng": -38.3575795
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444409870367",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "CAJAZEIRAS VII",
-   "endereco": "RUA  PROFESSOR JAIME DE SA MENEZES, N. 50, Apto 301, BL 50",
-   "preco": 60555.95,
-   "valor_avaliacao": 117000.0,
-   "desconto": 48.25,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 49.25 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409870367",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8881071,
-    "lng": -38.425706
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787710414548",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 350, Apto 404, BL 24",
-   "preco": 63341.44,
-   "valor_avaliacao": 122000.0,
-   "desconto": 48.09,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 70.96 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710414548",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8496661,
-    "lng": -38.3545985
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787708232292",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA 2 DE JULHO, N. 924, Apto 304, BLOCO 08",
-   "preco": 62822.25,
-   "valor_avaliacao": 121000.0,
-   "desconto": 48.09,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 72.28 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708232292",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8466089,
-    "lng": -38.3575795
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787709596310",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA 2 DE JULHO, N. 924, Apto 103, BL 18",
-   "preco": 64892.0,
-   "valor_avaliacao": 124986.48,
-   "desconto": 48.09,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 72.28 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709596310",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8466089,
-    "lng": -38.3575795
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444413142206",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -8794,195 +8164,6 @@
     "fonte": "google",
     "lat": -12.9028298,
     "lng": -38.3839212
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787710822310",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 65, Apto 101, BL 03",
-   "preco": 82703.3,
-   "valor_avaliacao": 158000.0,
-   "desconto": 47.66,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 69.89 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710822310",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8488033,
-    "lng": -38.3545717
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787710829721",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "CAJAZEIRAS XI",
-   "endereco": "RUA GERALDO BRASIL, N. SN, Apto 002, BL 09",
-   "preco": 87381.1,
-   "valor_avaliacao": 166936.68,
-   "desconto": 47.66,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 120.49 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710829721",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8852172,
-    "lng": -38.4013093
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787704746631",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 461, Apto 004, BL 14",
-   "preco": 68240.92,
-   "valor_avaliacao": 130000.0,
-   "desconto": 47.51,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 105.63 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787704746631",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8458991,
-    "lng": -38.3536049
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787708528019",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 1852, Apto 101, BLOCO 11",
-   "preco": 68240.92,
-   "valor_avaliacao": 130000.0,
-   "desconto": 47.51,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 72.28 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708528019",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8470095,
-    "lng": -38.3559211
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787708644426",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA 2 DE JULHO, N. 924, Apto 002, BL 17 1º PAV TERREO",
-   "preco": 71390.5,
-   "valor_avaliacao": 136000.0,
-   "desconto": 47.51,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 72.28 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708644426",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8466089,
-    "lng": -38.3575795
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787711682856",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 602, Apto 104, BLOCO 11",
-   "preco": 68240.92,
-   "valor_avaliacao": 130000.0,
-   "desconto": 47.51,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 69.89 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711682856",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8475371,
-    "lng": -38.3551974
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787711687785",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 602, Apto 303, BL 10",
-   "preco": 69998.81,
-   "valor_avaliacao": 133348.8,
-   "desconto": 47.51,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 69.89 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711687785",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8475371,
-    "lng": -38.3551974
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787712108665",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 350, Apto 104, BL 11",
-   "preco": 68240.92,
-   "valor_avaliacao": 130000.0,
-   "desconto": 47.51,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 70.96 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712108665",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8475454,
-    "lng": -38.3560242
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787712205040",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 168, Apto 303, BL 14",
-   "preco": 69028.32,
-   "valor_avaliacao": 131500.0,
-   "desconto": 47.51,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 70.47 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712205040",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8488399,
-    "lng": -38.3547151
    },
    "geo_pendente": false
   },
@@ -9050,27 +8231,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787711674918",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 602, Apto 201, BL 10",
-   "preco": 64689.35,
-   "valor_avaliacao": 122000.0,
-   "desconto": 46.98,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 69.89 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711674918",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8475371,
-    "lng": -38.3551974
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787712507900",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -9123,55 +8283,13 @@
    "desconto": 46.72,
    "financiamento": "Não",
    "descricao": "Apartamento, 70.47 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712599162",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -12.8488399,
     "lng": -38.3547151
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787708520590",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 156, Apto 404, BL 14",
-   "preco": 72336.72,
-   "valor_avaliacao": 135000.0,
-   "desconto": 46.42,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 72.28 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708520590",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.846422,
-    "lng": -38.3568099
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8101800010904",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "ACUPE",
-   "endereco": "AVENIDA ARTHUR SILVA, N. 76, Apto 201,",
-   "preco": 59385.33,
-   "valor_avaliacao": 110630.0,
-   "desconto": 46.33,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 46.00 de área total, 46.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8101800010904",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.9955389,
-    "lng": -38.4944899
    },
    "geo_pendente": false
   },
@@ -9186,7 +8304,7 @@
    "desconto": 46.13,
    "financiamento": "Não",
    "descricao": "Apartamento, 70.96 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710193215",
    "tipo": "apartamento",
    "geo": {
@@ -9207,7 +8325,7 @@
    "desconto": 46.13,
    "financiamento": "Não",
    "descricao": "Apartamento, 69.57 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715124645",
    "tipo": "apartamento",
    "geo": {
@@ -9239,86 +8357,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787712180323",
+   "id": "8787711481540",
    "uf": "BA",
    "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 168, Apto 203, BL 14",
-   "preco": 82261.67,
-   "valor_avaliacao": 151000.0,
-   "desconto": 45.53,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712180323",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8488399,
-    "lng": -38.3547151
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787710444293",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 350, Apto 102, BL 18",
-   "preco": 65999.7,
-   "valor_avaliacao": 120763.98,
-   "desconto": 45.35,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710444293",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8496661,
-    "lng": -38.3545985
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787705075609",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 461, Apto 102, BL 22",
-   "preco": 66128.69,
-   "valor_avaliacao": 121000.0,
-   "desconto": 45.35,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705075609",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8458991,
-    "lng": -38.3536049
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787708701128",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA 2 DE JULHO, N. 924, Apto 102, BL 20",
-   "preco": 68314.76,
-   "valor_avaliacao": 125000.0,
+   "bairro": "CAJAZEIRAS XI",
+   "endereco": "RUA GERALDO BRASIL, N. 962, Apto 004, BL 09 PAV 01 TERREO",
+   "preco": 67221.73,
+   "valor_avaliacao": 123000.0,
    "desconto": 45.35,
    "financiamento": "Não",
    "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708701128",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711481540",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -12.8466089,
-    "lng": -38.3575795
+    "lat": -12.8839932,
+    "lng": -38.398388
    },
    "geo_pendente": false
   },
@@ -9344,86 +8399,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787712041340",
+   "id": "8787707679420",
    "uf": "BA",
    "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 602, Apto 001, BL 10",
-   "preco": 69889.29,
-   "valor_avaliacao": 127000.0,
-   "desconto": 44.97,
+   "bairro": "RETIRO",
+   "endereco": "AVENIDA MARTINIANO BONFIM, N. 46, Apto 104, BL 05  02º PAV",
+   "preco": 105442.85,
+   "valor_avaliacao": 188599.83,
+   "desconto": 44.1,
    "financiamento": "Não",
-   "descricao": "Apartamento, 69.89 de área total, 40.53 de área privativa, 0.00 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712041340",
+   "descricao": "Apartamento, 0.00 de área total, 41.89 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787707679420",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -12.8475371,
-    "lng": -38.3551974
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787711300147",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "GRANJAS RURAIS PRESIDENTE VARGAS",
-   "endereco": "RUA DA ETIOPIA, N. 314, Apto 008, BL 4",
-   "preco": 97656.67,
-   "valor_avaliacao": 177000.0,
-   "desconto": 44.83,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 41.88 de área privativa, 0.00 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711300147",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.9181972,
-    "lng": -38.4532629
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787711753800",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 65, Apto 302, bl 18",
-   "preco": 74042.79,
-   "valor_avaliacao": 134000.0,
-   "desconto": 44.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711753800",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8488033,
-    "lng": -38.3545717
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787707775454",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 156, Apto 104, BL 19",
-   "preco": 77941.19,
-   "valor_avaliacao": 138000.0,
-   "desconto": 43.53,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 72.28 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787707775454",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.846422,
-    "lng": -38.3568099
+    "lat": -12.9586214,
+    "lng": -38.47503409999999
    },
    "geo_pendente": false
   },
@@ -9491,90 +8483,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787705714024",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 461, Apto 404, BL 18",
-   "preco": 68787.97,
-   "valor_avaliacao": 120000.0,
-   "desconto": 42.68,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 105.63 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705714024",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8458991,
-    "lng": -38.3536049
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787705939867",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 461, Apto 201, BL 19",
-   "preco": 69361.21,
-   "valor_avaliacao": 121000.0,
-   "desconto": 42.68,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 105.63 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705939867",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8458991,
-    "lng": -38.3536049
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787708272529",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA 2 DE JULHO, N. 924, Apto 302, BL.19 PAV 04",
-   "preco": 70679.64,
-   "valor_avaliacao": 123300.0,
-   "desconto": 42.68,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708272529",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8466089,
-    "lng": -38.3575795
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787712102632",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 602, Apto 403, BLOCO 15",
-   "preco": 69361.21,
-   "valor_avaliacao": 121000.0,
-   "desconto": 42.68,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 69.89 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712102632",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8448318,
-    "lng": -38.3579011
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787713298611",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -9638,44 +8546,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787711788646",
+   "id": "8787716512908",
    "uf": "BA",
    "cidade": "SALVADOR",
-   "bairro": "CAJAZEIRAS XI",
-   "endereco": "RUA GERALDO BRASIL, N. 962, Apto 403, BL 20",
-   "preco": 69361.21,
-   "valor_avaliacao": 121000.0,
+   "bairro": "AREIA BRANCA",
+   "endereco": "RUA VIVER AREIA BRANCA, N. 235, Apto 202, BL 04, LOC PAV 3 PAV2",
+   "preco": 68787.97,
+   "valor_avaliacao": 120000.0,
    "desconto": 42.68,
    "financiamento": "Não",
-   "descricao": "Apartamento, 120.49 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711788646",
+   "descricao": "Apartamento, 67.08 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716512908",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -12.8839932,
-    "lng": -38.398388
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787712044640",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "CAJAZEIRAS XI",
-   "endereco": "RUA GERALDO BRASIL, N. 962, Apto 204, BL 21",
-   "preco": 67925.73,
-   "valor_avaliacao": 118495.82,
-   "desconto": 42.68,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 120.49 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712044640",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8839932,
-    "lng": -38.398388
+    "lat": -12.8496382,
+    "lng": -38.3543366
    },
    "geo_pendente": false
   },
@@ -9690,55 +8577,13 @@
    "desconto": 42.28,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 66.00 de área privativa, 0.00 de área do terreno,  3 qto(s), varanda, a.serv, WC, 2 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444407057334",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -12.9426271,
     "lng": -38.45579439999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787712138718",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 168, Apto 101,",
-   "preco": 72958.24,
-   "valor_avaliacao": 125947.91,
-   "desconto": 42.08,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 70.47 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712138718",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8488399,
-    "lng": -38.3547151
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787707559514",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA 2 DE JULHO, N. 924, Apto 401, BLOCO 15",
-   "preco": 77043.32,
-   "valor_avaliacao": 133000.0,
-   "desconto": 42.08,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 72.28 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787707559514",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8466089,
-    "lng": -38.3575795
    },
    "geo_pendente": false
   },
@@ -9848,69 +8693,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787718025141",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 235, Apto 402, BL 10 5° PAVIMENTO",
-   "preco": 73567.68,
-   "valor_avaliacao": 127000.0,
-   "desconto": 42.08,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 67.08 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718025141",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8496382,
-    "lng": -38.3543366
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787718177600",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 235, Apto 401, BL 11",
-   "preco": 77622.6,
-   "valor_avaliacao": 134000.0,
-   "desconto": 42.08,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 67.08 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718177600",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8496382,
-    "lng": -38.3543366
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787718948100",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 235, Apto 303, BL 19",
-   "preco": 78781.14,
-   "valor_avaliacao": 136000.0,
-   "desconto": 42.08,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 67.08 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718948100",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8496382,
-    "lng": -38.3543366
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787711612149",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -9991,27 +8773,6 @@
     "fonte": "google",
     "lat": -12.8458991,
     "lng": -38.3536049
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787710075034",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 350, Apto 001, BL 06",
-   "preco": 87233.99,
-   "valor_avaliacao": 149000.0,
-   "desconto": 41.46,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 70.96 de área total, 40.53 de área privativa, 0.00 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710075034",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8475454,
-    "lng": -38.3560242
    },
    "geo_pendente": false
   },
@@ -10100,27 +8861,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787718178126",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 235, Apto 204, BL 10 3° PAV",
-   "preco": 87819.45,
-   "valor_avaliacao": 150000.0,
-   "desconto": 41.46,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 67.08 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718178126",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8496382,
-    "lng": -38.3543366
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787718457165",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -10163,27 +8903,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787706728770",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA DIRETA DO CAPELAO, N. 380, Apto 204, BL 03 VG 205",
-   "preco": 110788.99,
-   "valor_avaliacao": 188000.0,
-   "desconto": 41.07,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 61.31 de área total, 43.68 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787706728770",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8547134,
-    "lng": -38.3596846
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8151700019019",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -10194,34 +8913,13 @@
    "desconto": 41.05,
    "financiamento": "Não",
    "descricao": "Apartamento, 70.12 de área total, 70.12 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, WC Emp, 1 sala(s), DCE, cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8151700019019",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -12.9571867,
     "lng": -38.4648127
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787710123489",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "GRANJAS RURAIS PRESIDENTE VARGAS",
-   "endereco": "RUA DA ETIOPIA, N. 314, Apto 307, BLOCO 02",
-   "preco": 94815.14,
-   "valor_avaliacao": 160000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 63.12 de área total, 39.59 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710123489",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.9181972,
-    "lng": -38.4532629
    },
    "geo_pendente": false
   },
@@ -10306,27 +9004,6 @@
     "fonte": "google",
     "lat": -12.9201594,
     "lng": -38.4051628
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787706855128",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA DIRETA DO CAPELAO, N. 380, Apto 403, BL 05  VG 163",
-   "preco": 104889.24,
-   "valor_avaliacao": 177000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 43.68 de área total, 43.68 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787706855128",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8547134,
-    "lng": -38.3596846
    },
    "geo_pendente": false
   },
@@ -10478,27 +9155,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787718812356",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 235, Apto 01, BL 13 1° PAV TERREO",
-   "preco": 97185.51,
-   "valor_avaliacao": 164000.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 67.08 de área total, 40.53 de área privativa, 0.00 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718812356",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8496382,
-    "lng": -38.3543366
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787713234567",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -10516,27 +9172,6 @@
     "fonte": "google",
     "lat": -12.8891248,
     "lng": -38.4012334
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787711394320",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "CAJAZEIRAS XI",
-   "endereco": "RUA GERALDO BRASIL, N. SN, Apto 403, BL 9 5° PAV",
-   "preco": 92800.31,
-   "valor_avaliacao": 156600.0,
-   "desconto": 40.75,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 120.49 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, WC Emp, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711394320",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8852172,
-    "lng": -38.4013093
    },
    "geo_pendente": false
   },
@@ -10604,27 +9239,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444406683302",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "SAO CAETANO",
-   "endereco": "TRAVESSA ESPERANTO, N. 53,",
-   "preco": 62625.77,
-   "valor_avaliacao": 105000.0,
-   "desconto": 40.36,
-   "financiamento": "Sim",
-   "descricao": "Casa, 52.00 de área total, 52.00 de área privativa, 154.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406683302",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.9366851,
-    "lng": -38.4789322
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "10309117",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -10642,69 +9256,6 @@
     "fonte": "google",
     "lat": -13.0048048,
     "lng": -38.4796697
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1787701829155",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 155, Apto 001, BL 06",
-   "preco": 71789.15,
-   "valor_avaliacao": 120000.0,
-   "desconto": 40.18,
-   "financiamento": "Sim",
-   "descricao": "Apartamento, 69.57 de área total, 40.53 de área privativa, 0.00 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701829155",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8490387,
-    "lng": -38.3542905
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787712810610",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "SUSSUARANA",
-   "endereco": "AVENIDA ULYSSES GUIMARAES, N. 1191, Apto 401, TIPO 2 BL 01 PAV 4 VAGA 31",
-   "preco": 159000.0,
-   "valor_avaliacao": 265000.0,
-   "desconto": 40.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 87.87 de área total, 50.17 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712810610",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.933906,
-    "lng": -38.447076
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787712412054",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 168, Apto 304, BL 11 PAV 3",
-   "preco": 91800.0,
-   "valor_avaliacao": 153000.0,
-   "desconto": 40.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 40.53 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712412054",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8488399,
-    "lng": -38.3547151
    },
    "geo_pendente": false
   },
@@ -10856,27 +9407,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787708518013",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER SALVADOR, N. 156, Apto 3, BL 17",
-   "preco": 80080.21,
-   "valor_avaliacao": 128533.08,
-   "desconto": 37.7,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 72.28 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708518013",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.846422,
-    "lng": -38.3568099
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1555533719245",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -10940,6 +9470,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444408488264",
+   "uf": "BA",
+   "cidade": "SALVADOR",
+   "bairro": "JARDIM DAS MARGARIDAS",
+   "endereco": "RUA JOAQUIM FERREIRA, N. 1857, Apto 505, EDIFÍCIO ITAPUAN",
+   "preco": 146026.21,
+   "valor_avaliacao": 232000.0,
+   "desconto": 37.06,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 80.62 de área total, 45.59 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408488264",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.8997414,
+    "lng": -38.3616536
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1444403376141",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -10969,9 +9520,9 @@
    "preco": 161240.52,
    "valor_avaliacao": 253000.0,
    "desconto": 36.27,
-   "financiamento": "Sim",
+   "financiamento": "Não",
    "descricao": "Apartamento, 0.00 de área total, 47.10 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444412879894",
    "tipo": "apartamento",
    "geo": {
@@ -10992,7 +9543,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Apartamento, 66.58 de área total, 43.58 de área privativa, 0.00 de área do terreno,  1 qto(s), WC, 1 sala(s), 1 lavabo(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444416302966",
    "tipo": "apartamento",
    "geo": {
@@ -11020,6 +9571,48 @@
     "fonte": "google",
     "lat": -12.9109368,
     "lng": -38.4449373
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1555531425511",
+   "uf": "BA",
+   "cidade": "SALVADOR",
+   "bairro": "NAZARE",
+   "endereco": "AVENIDA JOANA ANGELICA, N. 705, Apto 401,",
+   "preco": 200754.0,
+   "valor_avaliacao": 315000.0,
+   "desconto": 36.27,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 133.00 de área total, 133.00 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, WC Emp, 1 sala(s), 1 lavabo(s), DCE, cozinha.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555531425511",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.9801955,
+    "lng": -38.5092274
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1787701923003",
+   "uf": "BA",
+   "cidade": "SALVADOR",
+   "bairro": "PIRAJA",
+   "endereco": "ESTRADA DA IASA, N. 432, Apto 407, TR 02  VG 131",
+   "preco": 161877.83,
+   "valor_avaliacao": 254000.0,
+   "desconto": 36.27,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 98.72 de área total, 43.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701923003",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.9062463,
+    "lng": -38.4662993
    },
    "geo_pendente": false
   },
@@ -11066,27 +9659,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787709727350",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA DIRETA DO CAPELAO, N. 380, Apto 004, BL 07 TIPO 03",
-   "preco": 113561.39,
-   "valor_avaliacao": 175000.0,
-   "desconto": 35.11,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 43.68 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709727350",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8547134,
-    "lng": -38.3596846
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787716622533",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -11104,48 +9676,6 @@
     "fonte": "google",
     "lat": -12.8496382,
     "lng": -38.3543366
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444420065710",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "JARDIM ARMACAO",
-   "endereco": "RUA ALFREDO GOMES DE OLIVEIRA, N. 307, Apto 402, LT 01 QD 10",
-   "preco": 501198.43,
-   "valor_avaliacao": 540000.0,
-   "desconto": 7.19,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 136.97 de área total, 125.95 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, WC Emp, 1 sala(s), DCE, cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444420065710",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.9857925,
-    "lng": -38.4404923
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787713508365",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "AREIA BRANCA",
-   "endereco": "RUA VIVER AREIA BRANCA, N. 155, Apto 103, BL 07 PAV 02",
-   "preco": 122077.06,
-   "valor_avaliacao": 130000.0,
-   "desconto": 6.1,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 40.53 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713508365",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8490387,
-    "lng": -38.3542905
    },
    "geo_pendente": false
   },
@@ -11227,9 +9757,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444402805006",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.9941111,
-    "lng": -38.47342829999999,
-    "fonte": "google"
+    "lng": -38.47342829999999
    },
    "geo_pendente": false
   },
@@ -11374,9 +9904,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714966723",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.9109368,
-    "lng": -38.4449373,
-    "fonte": "google"
+    "lng": -38.4449373
    },
    "geo_pendente": false
   },
@@ -11479,9 +10009,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787701172340",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.9020211,
-    "lng": -38.4866851,
-    "fonte": "google"
+    "lng": -38.4866851
    },
    "geo_pendente": false
   },
@@ -11780,27 +10310,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787713055026",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "JARDIM DAS MARGARIDAS",
-   "endereco": "RUA BOQUIRA, N. 256, Apto 702, BL 5",
-   "preco": 213225.24,
-   "valor_avaliacao": 209000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 64.89 de área total, 39.59 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713055026",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.9068378,
-    "lng": -38.3504111
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787703096196",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -11983,9 +10492,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787700780926",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.9320395,
-    "lng": -38.36703380000001,
-    "fonte": "google"
+    "lng": -38.36703380000001
    },
    "geo_pendente": false
   },
@@ -12046,9 +10555,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555511019885",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.911654,
-    "lng": -38.4339759,
-    "fonte": "google"
+    "lng": -38.4339759
    },
    "geo_pendente": false
   },
@@ -12109,9 +10618,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716649911",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.8496382,
-    "lng": -38.3543366,
-    "fonte": "google"
+    "lng": -38.3543366
    },
    "geo_pendente": false
   },
@@ -12193,9 +10702,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715137542",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -12.8490387,
-    "lng": -38.3542905,
-    "fonte": "google"
+    "lng": -38.3542905
    },
    "geo_pendente": false
   },
@@ -12256,9 +10765,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10309114",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -12.9311621,
-    "lng": -38.4689844,
-    "fonte": "google"
+    "lng": -38.4689844
    },
    "geo_pendente": false
   },
@@ -12343,48 +10852,6 @@
     "fonte": "google",
     "lat": -12.9358245,
     "lng": -38.3773091
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787704885585",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "MARECHAL RONDON",
-   "endereco": "RUA LIGIA MARIA, N. 345, Apto 103, BL10",
-   "preco": 212668.43,
-   "valor_avaliacao": 152000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 0.00 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787704885585",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.9125262,
-    "lng": -38.4663723
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444407941072",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "JARDIM DAS MARGARIDAS",
-   "endereco": "RUA JOAQUIM FERREIRA, N. 967, Apto 301, BL B",
-   "preco": 230258.79,
-   "valor_avaliacao": 158000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 0.00 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444407941072",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.8926467,
-    "lng": -38.360096
    },
    "geo_pendente": false
   },
@@ -12494,27 +10961,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444425050400",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "RIO VERMELHO",
-   "endereco": "RUA DA FONTE DO BOI, N. 216, Apto T104, BL D",
-   "preco": 871098.49,
-   "valor_avaliacao": 542231.75,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 95.62 de área total, 64.82 de área privativa, 0.00 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444425050400",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -13.0164232,
-    "lng": -38.4867673
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787715449846",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -12578,27 +11024,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444406784674",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "STIEP",
-   "endereco": "RUA MANOEL JOAQUIM ALVES, N. 186, Apto 304, BL A",
-   "preco": 430699.05,
-   "valor_avaliacao": 250000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 0.00 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444406784674",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -12.9799244,
-    "lng": -38.4452527
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787708949332",
    "uf": "BA",
    "cidade": "SALVADOR",
@@ -12658,27 +11083,6 @@
     "fonte": "google",
     "lat": -12.9170706,
     "lng": -38.4616213
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444407573600",
-   "uf": "BA",
-   "cidade": "SALVADOR",
-   "bairro": "RIO VERMELHO",
-   "endereco": "RUA RODRIGO ARGOLLO, N. 455, Apto 202, LT 39 QD B VAGAS 04 E 14",
-   "preco": 1792553.76,
-   "valor_avaliacao": 548679.76,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 245.82 de área total, 130.36 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, WC Emp, 2 sala(s), DCE, cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444407573600",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -13.0087782,
-    "lng": -38.4849718
    },
    "geo_pendente": false
   },
@@ -12763,6 +11167,27 @@
     "fonte": "google",
     "lat": -13.4095628,
     "lng": -44.1949002
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1444417344123",
+   "uf": "BA",
+   "cidade": "SAO FELIX DO CORIBE",
+   "bairro": "AGNELO BRAGA",
+   "endereco": "RUA FLORIANO PEIXOTO, N. 432, LT 13A QD 17",
+   "preco": 223697.32,
+   "valor_avaliacao": 360000.0,
+   "desconto": 37.87,
+   "financiamento": "Não",
+   "descricao": "Casa, 209.70 de área total, 209.70 de área privativa, 312.50 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444417344123",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -13.4028607,
+    "lng": -44.1865639
    },
    "geo_pendente": false
   },
@@ -13082,6 +11507,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787701333956",
+   "uf": "BA",
+   "cidade": "SERRINHA",
+   "bairro": "Alto do Recreio",
+   "endereco": "RUA B, N. 96, QD 03, LT 02",
+   "preco": 37884.65,
+   "valor_avaliacao": 107000.0,
+   "desconto": 64.6,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 57.15 de área privativa, 160.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787701333956",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -12.2777921,
+    "lng": -38.9743679
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787700417927",
    "uf": "BA",
    "cidade": "SERRINHA",
@@ -13229,6 +11675,27 @@
    "geo_pendente": false
   },
   {
+   "id": "1444419138733",
+   "uf": "BA",
+   "cidade": "TEIXEIRA DE FREITAS",
+   "bairro": "EIXO SUL",
+   "endereco": "RUA SAO MARCOS, N. SN, LT 09  QD 11",
+   "preco": 46049.95,
+   "valor_avaliacao": 76000.0,
+   "desconto": 39.41,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 200.00 de área do terreno.",
+   "modalidade": "Licitação Aberta",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419138733",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -17.5623866,
+    "lng": -39.745451
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444434923908",
    "uf": "BA",
    "cidade": "TEIXEIRA DE FREITAS",
@@ -13306,9 +11773,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444402471807",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -17.5433784,
-    "lng": -39.7277931,
-    "fonte": "google"
+    "lng": -39.7277931
    },
    "geo_pendente": false
   },
@@ -13327,9 +11794,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418563538",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -17.5636961,
-    "lng": -39.7454923,
-    "fonte": "google"
+    "lng": -39.7454923
    },
    "geo_pendente": false
   },
@@ -13348,9 +11815,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444421315262",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -17.5354467,
-    "lng": -39.7549112,
-    "fonte": "google"
+    "lng": -39.7549112
    },
    "geo_pendente": false
   },
@@ -13516,9 +11983,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419189389",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -14.8650769,
-    "lng": -40.8697593,
-    "fonte": "google"
+    "lng": -40.8697593
    },
    "geo_pendente": false
   },
@@ -13558,9 +12025,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705655516",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -14.8559043,
-    "lng": -40.8241224,
-    "fonte": "google"
+    "lng": -40.8241224
    },
    "geo_pendente": false
   },
@@ -13600,9 +12067,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715324229",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -14.8917201,
-    "lng": -40.8399992,
-    "fonte": "google"
+    "lng": -40.8399992
    },
    "geo_pendente": false
   },
@@ -13642,9 +12109,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787704452506",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -14.8557458,
-    "lng": -40.8239071,
-    "fonte": "google"
+    "lng": -40.8239071
    },
    "geo_pendente": false
   },
