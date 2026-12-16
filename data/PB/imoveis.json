@@ -1,9 +1,9 @@
 {
  "uf": "PB",
- "data_geracao_caixa": "14/12/2026",
- "coletado_em": "15/12/2026 03:17",
+ "data_geracao_caixa": "15/12/2026",
+ "coletado_em": "16/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_PB.csv",
- "total": 332,
+ "total": 340,
  "colunas": [
   "id",
   "uf",
@@ -125,6 +125,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8555505888184",
+   "uf": "PB",
+   "cidade": "BAYEUX",
+   "bairro": "JARDIM AEROPORTO",
+   "endereco": "RUA PROJETADA, N. 336, CS 102",
+   "preco": 71360.62,
+   "valor_avaliacao": 139300.0,
+   "desconto": 48.78,
+   "financiamento": "Não",
+   "descricao": "Casa, 51.25 de área total, 51.25 de área privativa, 210.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555505888184",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.1473875,
+    "lng": -34.9198598
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444407559834",
    "uf": "PB",
    "cidade": "BAYEUX",
@@ -240,7 +261,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Casa, 115.87 de área total, 115.87 de área privativa, 360.00 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555515875867",
    "tipo": "casa",
    "geo": {
@@ -293,35 +314,14 @@
    "geo_pendente": false
   },
   {
-   "id": "8444409210022",
-   "uf": "PB",
-   "cidade": "BONITO DE SANTA FE",
-   "bairro": "CENTRO",
-   "endereco": "RUA FRANCISCO PEREIRA DA SILVA, N. 04, QD 003 LT 004 ZONA 02",
-   "preco": 45444.03,
-   "valor_avaliacao": 75000.0,
-   "desconto": 39.41,
-   "financiamento": "Não",
-   "descricao": "Casa, 62.40 de área total, 62.40 de área privativa, 97.76 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409210022",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.119561399999999,
-    "lng": -34.8817282
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444427348243",
    "uf": "PB",
    "cidade": "BREJO DO CRUZ",
    "bairro": "Joao Agripino",
    "endereco": "RUA JUAREZ SARAIVA MAIA, N. 375,",
-   "preco": 129000.0,
+   "preco": 77400.0,
    "valor_avaliacao": 129000.0,
-   "desconto": 0.0,
+   "desconto": 40.0,
    "financiamento": "Não",
    "descricao": "Casa, 81.31 de área total, 81.31 de área privativa, 135.64 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -608,6 +608,48 @@
    "geo_pendente": false
   },
   {
+   "id": "8444415248281",
+   "uf": "PB",
+   "cidade": "CAMPINA GRANDE",
+   "bairro": "SANTA ROSA",
+   "endereco": "RUA LICIONEIA MARIA DA CONCEICAO, N. 130, Apto 403-B, BL.D.16 QD.16 COND.RES.",
+   "preco": 43020.35,
+   "valor_avaliacao": 71000.0,
+   "desconto": 39.41,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 60.92 de área total, 43.12 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415248281",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.2341399,
+    "lng": -35.8993943
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787718142105",
+   "uf": "PB",
+   "cidade": "CAMPINA GRANDE",
+   "bairro": "TRES IRMAS",
+   "endereco": "RUA JUDITH ALEXANDRE FERREIRA DA SILVA, N. 268, CS 005",
+   "preco": 96758.68,
+   "valor_avaliacao": 135000.0,
+   "desconto": 28.33,
+   "financiamento": "Não",
+   "descricao": "Casa, 78.40 de área total, 46.66 de área privativa, 500.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718142105",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.264063500000001,
+    "lng": -35.9372561
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787711281860",
    "uf": "PB",
    "cidade": "CAMPINA GRANDE",
@@ -839,46 +881,19 @@
    "geo_pendente": false
   },
   {
-   "id": "8787718142105",
+   "id": "8787721146108",
    "uf": "PB",
    "cidade": "CAMPINA GRANDE",
    "bairro": "TRES IRMAS",
-   "endereco": "RUA JUDITH ALEXANDRE FERREIRA DA SILVA, N. 268, CS 005",
-   "preco": 148575.63,
-   "valor_avaliacao": 135000.0,
+   "endereco": "RUA PASTOR JOSE LOPES DE ALBUQUERQUE, N. 145, Apto 106, BL C VG 91",
+   "preco": 165278.52,
+   "valor_avaliacao": 144500.0,
    "desconto": 0.0,
    "financiamento": "Não",
-   "descricao": "Casa, 78.40 de área total, 46.66 de área privativa, 500.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "descricao": "Apartamento, 40.64 de área total, 40.64 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718142105",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.264063500000001,
-    "lng": -35.9372561
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444424619980",
-   "uf": "PB",
-   "cidade": "CAMPINA GRANDE",
-   "bairro": "TRES IRMAS",
-   "endereco": "RUA FABRICIO ANDRADE DE QUEIROZ, N. 76, Apto 102, BL B VG 102",
-   "preco": 14822788.0,
-   "valor_avaliacao": 140000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 44.70 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424619980",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.253917100000001,
-    "lng": -35.9319731
-   },
-   "geo_pendente": false
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787721146108",
+   "tipo": "apartamento"
   },
   {
    "id": "1444419819978",
@@ -1087,6 +1102,27 @@
     "fonte": "google",
     "lat": -7.1142648,
     "lng": -34.8501642
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444411983726",
+   "uf": "PB",
+   "cidade": "ITABAIANA",
+   "bairro": "LOTEAMENTO BEM MORAR",
+   "endereco": "RUA PROJETADA, N. SN, LT.10A QD.G LOT. BEM MORAR",
+   "preco": 20912.78,
+   "valor_avaliacao": 36000.0,
+   "desconto": 41.91,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.01 de área total, 61.52 de área privativa, 125.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411983726",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.329674100000001,
+    "lng": -35.3330645
    },
    "geo_pendente": false
   },
@@ -1322,27 +1358,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555539293817",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "ERNANI SATIRO",
-   "endereco": "RUA ANA ESPINOLA NAVARRO, N. 400, Apto 308, BL A05, 2º AND, SUBCOND A",
-   "preco": 58059.24,
-   "valor_avaliacao": 171000.0,
-   "desconto": 66.05,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 46.54 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555539293817",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.1718296,
-    "lng": -34.8894211
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444423113969",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
@@ -1395,7 +1410,7 @@
    "desconto": 53.7,
    "financiamento": "Não",
    "descricao": "Apartamento, 81.83 de área total, 45.09 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717074629",
    "tipo": "apartamento",
    "geo": {
@@ -1448,6 +1463,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787710756996",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "GRAMAME",
+   "endereco": "RUA INACIO ALBINO NETO, N. 240, Apto 206, BL 20",
+   "preco": 58957.02,
+   "valor_avaliacao": 121000.0,
+   "desconto": 51.28,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 81.15 de área total, 44.63 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710756996",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.193015399999999,
+    "lng": -34.8691982
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444428471219",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
@@ -1490,6 +1526,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787701957771",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "MUCUMAGRO",
+   "endereco": "RUA DOMINGOS JOSE DA PAIXAO, N. 1460, Apto 112, BL B",
+   "preco": 66445.1,
+   "valor_avaliacao": 130000.0,
+   "desconto": 48.89,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 64.84 de área total, 46.30 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787701957771",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.2160157,
+    "lng": -34.8387443
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444422814602",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
@@ -1500,7 +1557,7 @@
    "desconto": 48.89,
    "financiamento": "Não",
    "descricao": "Apartamento, 60.84 de área total, 42.82 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444422814602",
    "tipo": "apartamento",
    "geo": {
@@ -1521,7 +1578,7 @@
    "desconto": 48.89,
    "financiamento": "Não",
    "descricao": "Apartamento, 72.34 de área total, 42.82 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444422998681",
    "tipo": "apartamento",
    "geo": {
@@ -1658,27 +1715,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787712504102",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "COSTA E SILVA",
-   "endereco": "RUA AGRICULTOR CARLOS ONOFRE NOBREGA, N. 950, Apto 101, TÉRREO, BLOCO E",
-   "preco": 76402.92,
-   "valor_avaliacao": 145000.0,
-   "desconto": 47.31,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 46.82 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712504102",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.1860217,
-    "lng": -34.8919478
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787707169546",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
@@ -1731,13 +1767,34 @@
    "desconto": 46.13,
    "financiamento": "Não",
    "descricao": "Apartamento, 84.72 de área total, 48.42 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555518963821",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -7.171486900000001,
     "lng": -34.9174941
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444421073919",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "MUCUMAGRO",
+   "endereco": "RUA FRANCISCA DALVA DE SOUSA AZEVEDO, N. 71, Apto 202,",
+   "preco": 70036.73,
+   "valor_avaliacao": 130000.0,
+   "desconto": 46.13,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 62.86 de área total, 46.55 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444421073919",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.215771599999999,
+    "lng": -34.8413114
    },
    "geo_pendente": false
   },
@@ -1752,7 +1809,7 @@
    "desconto": 46.13,
    "financiamento": "Não",
    "descricao": "Apartamento, 57.38 de área total, 40.05 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426224290",
    "tipo": "apartamento",
    "geo": {
@@ -1794,7 +1851,7 @@
    "desconto": 45.97,
    "financiamento": "Não",
    "descricao": "Apartamento, 0.00 de área total, 58.57 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444403973059",
    "tipo": "apartamento",
    "geo": {
@@ -1906,6 +1963,27 @@
     "fonte": "google",
     "lat": -7.1681969,
     "lng": -34.8909156
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787713914304",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "MUCUMAGRO",
+   "endereco": "RUA ROSA MISTICA, N. 33, Apto 305, BL D",
+   "preco": 83984.66,
+   "valor_avaliacao": 151000.0,
+   "desconto": 44.39,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 96.93 de área total, 48.02 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713914304",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.214520599999998,
+    "lng": -34.8377636
    },
    "geo_pendente": false
   },
@@ -2078,27 +2156,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787703297566",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "ERNANI SATIRO",
-   "endereco": "RUA ANA ESPINOLA NAVARRO, N. 400, Apto 206, PAV 01 BL A01",
-   "preco": 68845.3,
-   "valor_avaliacao": 120100.0,
-   "desconto": 42.68,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 46.54 de área total, 46.54 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703297566",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.1718296,
-    "lng": -34.8894211
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787706147620",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
@@ -2116,90 +2173,6 @@
     "fonte": "google",
     "lat": -7.1718296,
     "lng": -34.8894211
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444410455548",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "JARDIM VENEZA",
-   "endereco": "RUA MEDICO ROBERTO VIEIRA BATISTA, N. 664, CS 668",
-   "preco": 70046.77,
-   "valor_avaliacao": 122195.96,
-   "desconto": 42.68,
-   "financiamento": "Não",
-   "descricao": "Casa, 42.30 de área total, 42.30 de área privativa, 432.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410455548",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.1720906,
-    "lng": -34.9096092
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444421721716",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "GRAMAME",
-   "endereco": "RUA ARNALDO CAMPELO, N. 291, Apto 302, ANDAR 2",
-   "preco": 66495.04,
-   "valor_avaliacao": 116000.0,
-   "desconto": 42.68,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 44.02 de área total, 39.47 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444421721716",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.2199265,
-    "lng": -34.84356229999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444408669048",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "Bairro das Industria",
-   "endereco": "RUA MACAIBAS, N. 181, CS 183",
-   "preco": 78781.14,
-   "valor_avaliacao": 136000.0,
-   "desconto": 42.08,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 54.45 de área privativa, 100.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408669048",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.176434899999999,
-    "lng": -34.9238465
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714409611",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "CRISTO REDENTOR",
-   "endereco": "RUA MURILO BUARQUE, N. 420, Apto 201, BL G",
-   "preco": 79939.69,
-   "valor_avaliacao": 138000.0,
-   "desconto": 42.08,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 85.24 de área total, 40.06 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714409611",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.157771899999999,
-    "lng": -34.8831666
    },
    "geo_pendente": false
   },
@@ -2246,27 +2219,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444426499400",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "MUCUMAGRO",
-   "endereco": "RUA CARAMBOLAS, N. 255, Apto 408, BL A ANDAR 3",
-   "preco": 75884.78,
-   "valor_avaliacao": 131000.0,
-   "desconto": 42.08,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 71.40 de área total, 49.15 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426499400",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.2159742,
-    "lng": -34.8349926
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444434329534",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
@@ -2284,48 +2236,6 @@
     "fonte": "google",
     "lat": -7.219274,
     "lng": -34.8393885
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787709836752",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "MUCUMAGRO",
-   "endereco": "RUA CHATEAUBRIAND BRASIL FILHO, N. 820, Apto 108, PAV TERREO BL D",
-   "preco": 76753.69,
-   "valor_avaliacao": 132500.0,
-   "desconto": 42.08,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 85.11 de área total, 48.02 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709836752",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.212096900000001,
-    "lng": -34.8350745
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444426027893",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "GRAMAME",
-   "endereco": "RUA APOSENTADO LAERCIO XAVIER DE ANDRADE, N. 26, Apto 101, TERREO",
-   "preco": 76464.05,
-   "valor_avaliacao": 132000.0,
-   "desconto": 42.08,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 45.46 de área total, 42.78 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426027893",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.1959914,
-    "lng": -34.8753629
    },
    "geo_pendente": false
   },
@@ -2368,6 +2278,27 @@
     "fonte": "google",
     "lat": -7.2213524,
     "lng": -34.8500437
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444406603007",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "PARATIBE",
+   "endereco": "RUA VITORINA ANDRADE DE ARAUJO, N. 88, Apto 304, 2ºA.PREDIO RES. CAMINHA",
+   "preco": 75305.5,
+   "valor_avaliacao": 130000.0,
+   "desconto": 42.08,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 46.15 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406603007",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.2104553,
+    "lng": -34.8296579
    },
    "geo_pendente": false
   },
@@ -2456,65 +2387,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8444424066484",
+   "id": "8444430774142",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
    "bairro": "GRAMAME",
-   "endereco": "RUA MANOEL FELISBERTO DA SILVA, N. 341, Apto 202, PAV 01 BL A",
-   "preco": 85477.6,
-   "valor_avaliacao": 146000.0,
+   "endereco": "RUA ARNALDO FERREIRA DA SILVA, N. 119, Apto 407, 3°A. BL.B COND.RES.VILA DO SOL IV",
+   "preco": 85184.87,
+   "valor_avaliacao": 145500.0,
    "desconto": 41.46,
    "financiamento": "Não",
-   "descricao": "Apartamento, 68.82 de área total, 48.16 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424066484",
+   "descricao": "Apartamento, 45.54 de área total, 45.54 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430774142",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -7.1952432,
-    "lng": -34.8701803
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444426649622",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "GRAMAME",
-   "endereco": "RUA KLEONYCE CORREA, N. 66, Apto 405, PAV 03",
-   "preco": 81379.36,
-   "valor_avaliacao": 139000.0,
-   "desconto": 41.46,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 69.85 de área total, 49.03 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426649622",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.2128139,
-    "lng": -34.8482409
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444432278983",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "GRAMAME",
-   "endereco": "RUA JOAQUIM ALVES BEZERRA, N. 235, Apto 203, PAV 01 BL A",
-   "preco": 88990.38,
-   "valor_avaliacao": 152000.0,
-   "desconto": 41.46,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 64.35 de área total, 41.38 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444432278983",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.221911899999999,
-    "lng": -34.8505164
+    "lat": -7.1941415,
+    "lng": -34.8551237
    },
    "geo_pendente": false
   },
@@ -2550,7 +2439,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Apartamento, 75.58 de área total, 50.88 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435195000",
    "tipo": "apartamento",
    "geo": {
@@ -2582,27 +2471,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444439081093",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "GRAMAME",
-   "endereco": "RUA MANOEL RODRIGUES DE LACERDA, N. 405, Apto 101, PAV TERREO BL C",
-   "preco": 89575.84,
-   "valor_avaliacao": 153000.0,
-   "desconto": 41.46,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 86.08 de área total, 39.97 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444439081093",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.1935818,
-    "lng": -34.8863049
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8555534519949",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
@@ -2620,6 +2488,27 @@
     "fonte": "google",
     "lat": -7.222619300000001,
     "lng": -34.8472731
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555534667859",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "GRAMAME",
+   "endereco": "RUA CARLOS ALBERTO DA SILVA, N. 36, Apto 104,",
+   "preco": 88404.91,
+   "valor_avaliacao": 151000.0,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 66.06 de área total, 50.20 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555534667859",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.2216627,
+    "lng": -34.8479678
    },
    "geo_pendente": false
   },
@@ -2645,6 +2534,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787716694070",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "GRAMAME",
+   "endereco": "RUA MANOEL FELISBERTO DA SILVA, N. 501, Apto 302, 2°A. BL.B COND RES.NOVO HORIZONTE II",
+   "preco": 89386.08,
+   "valor_avaliacao": 152675.89,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 84.93 de área total, 51.67 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716694070",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.196979999999999,
+    "lng": -34.8692687
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787717051092",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
@@ -2655,7 +2565,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Apartamento, 70.31 de área total, 46.90 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717051092",
    "tipo": "apartamento",
    "geo": {
@@ -2760,13 +2670,34 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Apartamento, 76.99 de área total, 43.24 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716863050",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -7.211313799999999,
     "lng": -34.8348437
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444419908863",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "PLANALTO BOA ESPERANCA",
+   "endereco": "AVENIDA CUIABA, N. 95, Apto 308, 2° ANDAR",
+   "preco": 90746.77,
+   "valor_avaliacao": 155000.0,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 64.61 de área total, 47.10 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444419908863",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.1977531,
+    "lng": -34.8589338
    },
    "geo_pendente": false
   },
@@ -2802,7 +2733,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 59.81 de área total, 42.72 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435656946",
    "tipo": "apartamento",
    "geo": {
@@ -2907,13 +2838,34 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 65.90 de área total, 46.75 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423061276",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -7.2223831,
     "lng": -34.8462287
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444424899346",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "GRAMAME",
+   "endereco": "RUA MANOEL FELISBERTO DA SILVA, N. 321, Apto 408, 3ºA.BL.C COND.RES.HAVAI",
+   "preco": 94815.14,
+   "valor_avaliacao": 160000.0,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 66.87 de área total, 48.39 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424899346",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.195884899999999,
+    "lng": -34.8704511
    },
    "geo_pendente": false
   },
@@ -2928,13 +2880,55 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 62.03 de área total, 42.82 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426752334",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -7.2235954,
     "lng": -34.8448293
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444428715746",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "GRAMAME",
+   "endereco": "RUA JOSE PIRES BEJAMIM, N. 215, Apto 203, 1º ANDAR",
+   "preco": 103704.06,
+   "valor_avaliacao": 175000.0,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 73.95 de área total, 49.82 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428715746",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.2198952,
+    "lng": -34.85033689999999
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444434255441",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "GRAMAME",
+   "endereco": "RUA ROSA ANGELA MARTA CAGLIANI, N. 430, Apto 302,",
+   "preco": 106914.25,
+   "valor_avaliacao": 180417.18,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 62.40 de área total, 62.40 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434255441",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.2072988,
+    "lng": -34.86966870000001
    },
    "geo_pendente": false
   },
@@ -2960,27 +2954,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555536808298",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "GRAMAME",
-   "endereco": "RUA APOSENTADO BENEDITO MANOEL INACIO, N. 154, Apto 204, PAV 01",
-   "preco": 104592.95,
-   "valor_avaliacao": 176500.0,
-   "desconto": 40.75,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 50.20 de área total, 50.20 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555536808298",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.2223385,
-    "lng": -34.8469736
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787717236335",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
@@ -2998,27 +2971,6 @@
     "fonte": "google",
     "lat": -7.193015399999999,
     "lng": -34.8691982
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444425798535",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "MUCUMAGRO",
-   "endereco": "RUA DOMINGOS JOSE DA PAIXAO, N. 1765, Apto 206, BL B PAV 01",
-   "preco": 115214.72,
-   "valor_avaliacao": 190622.35,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 84.59 de área total, 50.84 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425798535",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.217634099999999,
-    "lng": -34.8362576
    },
    "geo_pendente": false
   },
@@ -3086,27 +3038,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787709585156",
-   "uf": "PB",
-   "cidade": "JOAO PESSOA",
-   "bairro": "GRAMAME",
-   "endereco": "RUA MANOEL FELISBERTO DA SILVA, N. 421, Apto 106, PAV 01 BL 05",
-   "preco": 122091.53,
-   "valor_avaliacao": 202000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 70.67 de área total, 53.33 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709585156",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.196839399999999,
-    "lng": -34.86950059999999
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787717957210",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
@@ -3166,6 +3097,27 @@
     "fonte": "google",
     "lat": -7.1812484,
     "lng": -34.8064615
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787717571304",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "GRAMAME",
+   "endereco": "RUA PEDRO MONTENEGRO DE OLIVEIRA, N. 29, Apto 203,",
+   "preco": 114109.6,
+   "valor_avaliacao": 130000.0,
+   "desconto": 12.23,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 62.44 de área total, 40.87 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717571304",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.2238336,
+    "lng": -34.8458267
    },
    "geo_pendente": false
   },
@@ -3485,6 +3437,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8787713341231",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "PORTAL DO SOL",
+   "endereco": "RUA MAURICIO DE ARAUJO GAMA FILHO, N. 657, Apto 207, BL 15 VG 438",
+   "preco": 245000.0,
+   "valor_avaliacao": 245000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 48.61 de área total, 41.85 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713341231",
+   "tipo": "apartamento"
+  },
+  {
    "id": "8444422757684",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
@@ -3569,6 +3536,36 @@
    "geo_pendente": false
   },
   {
+   "id": "8555527281010",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "CIDADE DOS COLIBRIS",
+   "endereco": "RUA INALDO RODRIGUES DE ALMEIDA, N. 150, Apto 202,",
+   "preco": 170000.0,
+   "valor_avaliacao": 170000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 64.98 de área total, 46.20 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555527281010",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8787701214744",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "CIDADE DOS COLIBRIS",
+   "endereco": "RUA CIRO TROCCOLI, N. 1114, Apto 401,",
+   "preco": 160000.0,
+   "valor_avaliacao": 160000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 73.99 de área total, 56.22 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787701214744",
+   "tipo": "apartamento"
+  },
+  {
    "id": "8444429719338",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
@@ -3632,6 +3629,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8787712800887",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "JOAO PAULO II",
+   "endereco": "RUA SEVERINO BENTO DE MORAIS, N. 577, Apto 204,",
+   "preco": 162000.0,
+   "valor_avaliacao": 162000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 62.97 de área total, 49.60 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712800887",
+   "tipo": "apartamento"
+  },
+  {
    "id": "1444417464811",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
@@ -3651,6 +3663,21 @@
     "lng": -34.8474913
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444405144505",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "GRAMAME",
+   "endereco": "RUA PROFESSORA ALICE MENDES DA NOBREGA, N. 237, Apto 401,",
+   "preco": 163000.0,
+   "valor_avaliacao": 163000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 72.08 de área total, 46.00 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405144505",
+   "tipo": "apartamento"
   },
   {
    "id": "8444411976932",
@@ -3758,6 +3785,36 @@
    "geo_pendente": false
   },
   {
+   "id": "8444426858426",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "GRAMAME",
+   "endereco": "RUA JOSE MATIAS GUEDES, N. 138, Apto 201,",
+   "preco": 159564.74,
+   "valor_avaliacao": 159564.74,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 62.03 de área total, 42.82 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426858426",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8444426971966",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "GRAMAME",
+   "endereco": "RUA FUNCIONARIO PEDRO ALVES DA SILVA, N. 355, Apto 103, PAV TERREO",
+   "preco": 145000.0,
+   "valor_avaliacao": 145000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 74.32 de área total, 45.55 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426971966",
+   "tipo": "apartamento"
+  },
+  {
    "id": "8444427006717",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
@@ -3777,6 +3834,21 @@
     "lng": -34.8740581
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444434204804",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "GRAMAME",
+   "endereco": "RUA JOAQUIM ALVES BEZERRA, N. 262, Apto 207, BL A",
+   "preco": 185162.31,
+   "valor_avaliacao": 185162.31,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 66.14 de área total, 44.63 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434204804",
+   "tipo": "apartamento"
   },
   {
    "id": "8444434597822",
@@ -4052,6 +4124,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8787711004661",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "PLANALTO BOA ESPERANCA",
+   "endereco": "AVENIDA FLORIANOPOLIS, N. 75, Apto 303,",
+   "preco": 179000.0,
+   "valor_avaliacao": 179000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 87.46 de área total, 51.23 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711004661",
+   "tipo": "apartamento"
+  },
+  {
    "id": "8444418558222",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
@@ -4092,6 +4179,21 @@
     "lng": -34.8625115
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444438212780",
+   "uf": "PB",
+   "cidade": "JOAO PESSOA",
+   "bairro": "GRAMAME",
+   "endereco": "RUA MARIA EMILIA DE ALMEIDA WANDERLEY, N. 91, Apto 403,",
+   "preco": 185409.92,
+   "valor_avaliacao": 182825.71,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 71.97 de área total, 46.51 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444438212780",
+   "tipo": "apartamento"
   },
   {
    "id": "8444424576873",
@@ -4178,25 +4280,19 @@
    "geo_pendente": false
   },
   {
-   "id": "8787717571304",
+   "id": "8787723397248",
    "uf": "PB",
    "cidade": "JOAO PESSOA",
-   "bairro": "GRAMAME",
-   "endereco": "RUA PEDRO MONTENEGRO DE OLIVEIRA, N. 29, Apto 203,",
-   "preco": 135355.41,
-   "valor_avaliacao": 130000.0,
+   "bairro": "MUCUMAGRO",
+   "endereco": "RUA COMERCIANTE GUSTAVO ALVES DA SILVA, N. 26, Apto 407,",
+   "preco": 169972.73,
+   "valor_avaliacao": 163000.0,
    "desconto": 0.0,
    "financiamento": "Não",
-   "descricao": "Apartamento, 62.44 de área total, 40.87 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "descricao": "Apartamento, 51.73 de área total, 44.56 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717571304",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.2238336,
-    "lng": -34.8458267
-   },
-   "geo_pendente": false
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787723397248",
+   "tipo": "apartamento"
   },
   {
    "id": "10318804",
@@ -5312,27 +5408,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787702218077",
-   "uf": "PB",
-   "cidade": "SANTA RITA",
-   "bairro": "SANTA RITA",
-   "endereco": "RUA PROJETADA, N. 70,  LT T, QD 07",
-   "preco": 53025.18,
-   "valor_avaliacao": 146000.0,
-   "desconto": 63.69,
-   "financiamento": "Não",
-   "descricao": "Casa, 73.35 de área total, 73.35 de área privativa, 150.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787702218077",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.1456626,
-    "lng": -34.9631556
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444427379262",
    "uf": "PB",
    "cidade": "SANTA RITA",
@@ -5679,7 +5754,7 @@
    "desconto": 46.72,
    "financiamento": "Não",
    "descricao": "Casa, 82.95 de área total, 49.16 de área privativa, 360.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412130530",
    "tipo": "casa",
    "geo": {
@@ -5700,7 +5775,7 @@
    "desconto": 46.13,
    "financiamento": "Não",
    "descricao": "Casa, 46.60 de área total, 45.00 de área privativa, 91.60 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405659815",
    "tipo": "casa",
    "geo": {
@@ -5721,7 +5796,7 @@
    "desconto": 46.13,
    "financiamento": "Não",
    "descricao": "Casa, 56.10 de área total, 56.10 de área privativa, 125.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406942880",
    "tipo": "casa",
    "geo": {
@@ -5795,6 +5870,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444410670279",
+   "uf": "PB",
+   "cidade": "SANTA RITA",
+   "bairro": "HEITEL SANTIAGO",
+   "endereco": "AVENIDA ANGOLA, N. 231B, LT 26B QD 01A",
+   "preco": 60256.88,
+   "valor_avaliacao": 111000.0,
+   "desconto": 45.72,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 67.20 de área privativa, 125.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410670279",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.1570985,
+    "lng": -34.9550532
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444408794020",
    "uf": "PB",
    "cidade": "SANTA RITA",
@@ -5826,7 +5922,7 @@
    "desconto": 44.13,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 66.26 de área privativa, 125.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412896347",
    "tipo": "casa",
    "geo": {
@@ -5854,27 +5950,6 @@
     "fonte": "google",
     "lat": -7.1535417,
     "lng": -34.9784617
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444412148049",
-   "uf": "PB",
-   "cidade": "SANTA RITA",
-   "bairro": "LOT SOL NASCENTE",
-   "endereco": "RUA JUSCELINO MOLA, N. 145-B, LT 22B QD 02C",
-   "preco": 64571.15,
-   "valor_avaliacao": 113000.0,
-   "desconto": 42.86,
-   "financiamento": "Não",
-   "descricao": "Casa, 66.58 de área total, 66.58 de área privativa, 125.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412148049",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.135889499999999,
-    "lng": -34.9662323
    },
    "geo_pendente": false
   },
@@ -5921,27 +5996,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555506466763",
-   "uf": "PB",
-   "cidade": "SANTA RITA",
-   "bairro": "NAELSON PANTA JUNIOR",
-   "endereco": "RUA COLIBRI, N. 31A, LT 4A QD E1",
-   "preco": 62856.87,
-   "valor_avaliacao": 110000.0,
-   "desconto": 42.86,
-   "financiamento": "Não",
-   "descricao": "Casa, 65.18 de área total, 65.18 de área privativa, 150.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555506466763",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.129246200000001,
-    "lng": -34.9483096
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444408831430",
    "uf": "PB",
    "cidade": "SANTA RITA",
@@ -5952,7 +6006,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 68.42 de área total, 68.42 de área privativa, 180.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408831430",
    "tipo": "casa",
    "geo": {
@@ -6005,6 +6059,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444408916339",
+   "uf": "PB",
+   "cidade": "SANTA RITA",
+   "bairro": "VALE DE SANTA RITA",
+   "endereco": "RUA NOEMIA FERREIRA DA SILVA, N. 340-A,",
+   "preco": 65921.81,
+   "valor_avaliacao": 115000.0,
+   "desconto": 42.68,
+   "financiamento": "Não",
+   "descricao": "Casa, 64.60 de área total, 64.60 de área privativa, 125.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408916339",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.1649797,
+    "lng": -34.9579762
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444404115811",
    "uf": "PB",
    "cidade": "SANTA RITA",
@@ -6022,27 +6097,6 @@
     "fonte": "google",
     "lat": -7.1606815,
     "lng": -34.9865986
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444411636236",
-   "uf": "PB",
-   "cidade": "SANTA RITA",
-   "bairro": "PRIVE AEROPORTO",
-   "endereco": "RUA ESTUDANTE FELYPE DE MELO FREIRE, N. 62, LT 36 QD 11",
-   "preco": 52102.6,
-   "valor_avaliacao": 90000.0,
-   "desconto": 42.11,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 49.16 de área privativa, 360.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411636236",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.157448899999999,
-    "lng": -34.9496307
    },
    "geo_pendente": false
   },
@@ -6089,6 +6143,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444401008631",
+   "uf": "PB",
+   "cidade": "SANTA RITA",
+   "bairro": "SOLAR DO TIRIBI",
+   "endereco": "RUA CLEANTO LEITE, N. 86A, LT 30A QD 1B",
+   "preco": 72988.41,
+   "valor_avaliacao": 126000.0,
+   "desconto": 42.08,
+   "financiamento": "Não",
+   "descricao": "Casa, 75.00 de área total, 75.00 de área privativa, 150.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444401008631",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.157474,
+    "lng": -34.9741888
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444401357482",
    "uf": "PB",
    "cidade": "SANTA RITA",
@@ -6106,6 +6181,27 @@
     "fonte": "google",
     "lat": -7.1551741,
     "lng": -34.9755641
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444408481340",
+   "uf": "PB",
+   "cidade": "SANTA RITA",
+   "bairro": "PORTAL DE TIBIRI",
+   "endereco": "RUA PROJETADA, N. 319 A, 319A  082F",
+   "preco": 75305.5,
+   "valor_avaliacao": 130000.0,
+   "desconto": 42.08,
+   "financiamento": "Não",
+   "descricao": "Casa, 69.81 de área total, 69.81 de área privativa, 133.40 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408481340",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.165163999999999,
+    "lng": -34.9535462
    },
    "geo_pendente": false
   },
@@ -6173,27 +6269,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444408707926",
-   "uf": "PB",
-   "cidade": "SANTA RITA",
-   "bairro": "VALE DE SANTA RITA",
-   "endereco": "RUA PROJETADA, N. 383, LT A-1 L , QD 04",
-   "preco": 87819.45,
-   "valor_avaliacao": 150000.0,
-   "desconto": 41.46,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 62.00 de área privativa, 151.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408707926",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.165992499999999,
-    "lng": -34.9613314
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444412865689",
    "uf": "PB",
    "cidade": "SANTA RITA",
@@ -6225,7 +6300,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Casa, 71.19 de área total, 71.19 de área privativa, 150.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434440940",
    "tipo": "casa",
    "geo": {
@@ -6295,6 +6370,27 @@
     "fonte": "google",
     "lat": -7.1600489,
     "lng": -34.9670624
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555507018861",
+   "uf": "PB",
+   "cidade": "SANTA RITA",
+   "bairro": "TIBIRI",
+   "endereco": "RUA SEBASTIAO MENDES, N. 82, LT 15  QD 9B",
+   "preco": 57425.66,
+   "valor_avaliacao": 86000.0,
+   "desconto": 33.23,
+   "financiamento": "Não",
+   "descricao": "Casa, 50.15 de área total, 50.15 de área privativa, 100.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555507018861",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.1599166,
+    "lng": -34.9721632
    },
    "geo_pendente": false
   },
@@ -6593,27 +6689,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444420774824",
-   "uf": "PB",
-   "cidade": "SANTA RITA",
-   "bairro": "VALE DE SANTA RITA",
-   "endereco": "RUA PROJETADA, N. 31, LT 26 QD 03 CS 101",
-   "preco": 132000.0,
-   "valor_avaliacao": 132000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 49.17 de área privativa, 90.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444420774824",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.1633781,
-    "lng": -34.9617418
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444407155385",
    "uf": "PB",
    "cidade": "SANTA RITA",
@@ -6673,27 +6748,6 @@
     "fonte": "google",
     "lat": -7.152726599999999,
     "lng": -34.9679578
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555507018861",
-   "uf": "PB",
-   "cidade": "SANTA RITA",
-   "bairro": "TIBIRI",
-   "endereco": "RUA SEBASTIAO MENDES, N. 82, LT 15  QD 9B",
-   "preco": 86000.0,
-   "valor_avaliacao": 86000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 50.15 de área total, 50.15 de área privativa, 100.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555507018861",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.1599166,
-    "lng": -34.9721632
    },
    "geo_pendente": false
   },
@@ -6803,6 +6857,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8444408589508",
+   "uf": "PB",
+   "cidade": "SANTA RITA",
+   "bairro": "HEITEL SANTIAGO",
+   "endereco": "RUA PROJETADA, N. 433B, LOTE 29 B - QD 09",
+   "preco": 126990.87,
+   "valor_avaliacao": 124000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 68.90 de área privativa, 126.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408589508",
+   "tipo": "casa"
+  },
+  {
    "id": "8444407596896",
    "uf": "PB",
    "cidade": "SANTA RITA",
@@ -6820,6 +6889,27 @@
     "fonte": "google",
     "lat": -7.1556465,
     "lng": -34.9737539
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444420774824",
+   "uf": "PB",
+   "cidade": "SANTA RITA",
+   "bairro": "VALE DE SANTA RITA",
+   "endereco": "RUA PROJETADA, N. 31, LT 26 QD 03 CS 101",
+   "preco": 140684.13,
+   "valor_avaliacao": 132000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 49.17 de área privativa, 90.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444420774824",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.1633781,
+    "lng": -34.9617418
    },
    "geo_pendente": false
   },

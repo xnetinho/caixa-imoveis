@@ -1,9 +1,9 @@
 {
  "uf": "PI",
- "data_geracao_caixa": "14/12/2026",
- "coletado_em": "15/12/2026 03:18",
+ "data_geracao_caixa": "15/12/2026",
+ "coletado_em": "16/12/2026 03:18",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_PI.csv",
- "total": 281,
+ "total": 287,
  "colunas": [
   "id",
   "uf",
@@ -251,6 +251,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8444416396799",
+   "uf": "PI",
+   "cidade": "AGUA BRANCA",
+   "bairro": "MORADA DO SOL",
+   "endereco": "RUA 03, N. SN, LT 06 QD X",
+   "preco": 111500.0,
+   "valor_avaliacao": 111500.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 62.40 de área total, 62.40 de área privativa, 150.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416396799",
+   "tipo": "casa"
+  },
+  {
    "id": "8444412619254",
    "uf": "PI",
    "cidade": "ALAGOINHA DO PIAUI",
@@ -408,34 +423,13 @@
    "desconto": 69.63,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 50.04 de área privativa, 160.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416442421",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.0354993,
     "lng": -42.4876018
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444426502184",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "BAIXAO DOS DOS PAIVA",
-   "endereco": "RUA IV, N. 93, LT 08 - QD H",
-   "preco": 39349.3,
-   "valor_avaliacao": 120000.0,
-   "desconto": 67.21,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 66.50 de área privativa, 294.10 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426502184",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0395708,
-    "lng": -42.46106289999999
    },
    "geo_pendente": false
   },
@@ -849,7 +843,7 @@
    "desconto": 42.86,
    "financiamento": "Não",
    "descricao": "Casa, 52.63 de área total, 52.63 de área privativa, 250.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427333920",
    "tipo": "casa",
    "geo": {
@@ -870,13 +864,34 @@
    "desconto": 42.11,
    "financiamento": "Não",
    "descricao": "Casa, 45.20 de área total, 45.20 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555536611443",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.0486973,
     "lng": -42.4670697
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444434724352",
+   "uf": "PI",
+   "cidade": "ALTOS",
+   "bairro": "BURITIZINHO",
+   "endereco": "RUA PROJETADA III, N. 18, RESIDENCIAL TERRAS DOS IPÊS",
+   "preco": 75305.5,
+   "valor_avaliacao": 130000.0,
+   "desconto": 42.08,
+   "financiamento": "Não",
+   "descricao": "Casa, 52.72 de área total, 52.72 de área privativa, 166.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434724352",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.0359897,
+    "lng": -42.4385725
    },
    "geo_pendente": false
   },
@@ -898,27 +913,6 @@
     "fonte": "google",
     "lat": -5.0525629,
     "lng": -42.4674683
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444437725570",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "CIANA",
-   "endereco": "RUA PROJETADA VI, N. 56,",
-   "preco": 85477.6,
-   "valor_avaliacao": 146000.0,
-   "desconto": 41.46,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 54.40 de área privativa, 173.86 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444437725570",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0354993,
-    "lng": -42.4876018
    },
    "geo_pendente": false
   },
@@ -1070,6 +1064,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444435453905",
+   "uf": "PI",
+   "cidade": "ALTOS",
+   "bairro": "BURITIZINHO",
+   "endereco": "RUA PROJETADA III, N. 73,",
+   "preco": 118873.85,
+   "valor_avaliacao": 160000.0,
+   "desconto": 25.71,
+   "financiamento": "Não",
+   "descricao": "Casa, 52.72 de área total, 52.72 de área privativa, 164.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435453905",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.0395708,
+    "lng": -42.46106289999999
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444432472127",
    "uf": "PI",
    "cidade": "ALTOS",
@@ -1091,23 +1106,44 @@
    "geo_pendente": false
   },
   {
-   "id": "8444414821646",
+   "id": "8444436281857",
    "uf": "PI",
    "cidade": "ALTOS",
-   "bairro": "ALTO FRANCO",
-   "endereco": "RUA DEMERVAL LOBÃO, N. 341,",
-   "preco": 110000.0,
-   "valor_avaliacao": 110000.0,
-   "desconto": 0.0,
+   "bairro": "TRANQUEIRA",
+   "endereco": "RUA I, N. 325,",
+   "preco": 121617.65,
+   "valor_avaliacao": 140000.0,
+   "desconto": 13.14,
    "financiamento": "Não",
-   "descricao": "Casa, 69.02 de área total, 69.02 de área privativa, 250.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
+   "descricao": "Casa, 50.19 de área total, 50.19 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414821646",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444436281857",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -5.0364097,
-    "lng": -42.4666846
+    "lat": -5.038152,
+    "lng": -42.4838157
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444423347099",
+   "uf": "PI",
+   "cidade": "ALTOS",
+   "bairro": "BOCA DE BARRO",
+   "endereco": "RUA SÃO PAULO, N. 161,",
+   "preco": 103204.75,
+   "valor_avaliacao": 105544.05,
+   "desconto": 2.22,
+   "financiamento": "Não",
+   "descricao": "Casa, 57.00 de área total, 57.00 de área privativa, 225.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423347099",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.045334,
+    "lng": -42.4737692
    },
    "geo_pendente": false
   },
@@ -1154,27 +1190,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444423347099",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "BOCA DE BARRO",
-   "endereco": "RUA SÃO PAULO, N. 161,",
-   "preco": 105544.05,
-   "valor_avaliacao": 105544.05,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 57.00 de área total, 57.00 de área privativa, 225.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423347099",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.045334,
-    "lng": -42.4737692
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444424832195",
    "uf": "PI",
    "cidade": "ALTOS",
@@ -1215,6 +1230,21 @@
     "lng": -39.3752039
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444425983464",
+   "uf": "PI",
+   "cidade": "ALTOS",
+   "bairro": "MARAVILHA",
+   "endereco": "RUA SAO LUIS, N. 1779,",
+   "preco": 153000.0,
+   "valor_avaliacao": 153000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 64.32 de área total, 64.32 de área privativa, 230.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425983464",
+   "tipo": "casa"
   },
   {
    "id": "8444426602707",
@@ -1297,27 +1327,6 @@
     "fonte": "google",
     "lat": -5.034015399999999,
     "lng": -42.4728164
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444435453905",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "BURITIZINHO",
-   "endereco": "RUA PROJETADA III, N. 73,",
-   "preco": 160000.0,
-   "valor_avaliacao": 160000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 52.72 de área total, 52.72 de área privativa, 164.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435453905",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0395708,
-    "lng": -42.46106289999999
    },
    "geo_pendente": false
   },
@@ -1448,27 +1457,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444436281857",
-   "uf": "PI",
-   "cidade": "ALTOS",
-   "bairro": "TRANQUEIRA",
-   "endereco": "RUA I, N. 325,",
-   "preco": 143985.69,
-   "valor_avaliacao": 140000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 50.19 de área total, 50.19 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444436281857",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.038152,
-    "lng": -42.4838157
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444430050926",
    "uf": "PI",
    "cidade": "ALTOS",
@@ -1528,6 +1516,42 @@
     "fonte": "google",
     "lat": -5.0489356,
     "lng": -42.4659676
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444433861100",
+   "uf": "PI",
+   "cidade": "ALTOS",
+   "bairro": "BURITIZINHO",
+   "endereco": "PROJETADA I, N. 533,",
+   "preco": 139645.25,
+   "valor_avaliacao": 131500.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 52.21 de área total, 52.21 de área privativa, 373.91 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433861100",
+   "tipo": "casa"
+  },
+  {
+   "id": "8444414821646",
+   "uf": "PI",
+   "cidade": "ALTOS",
+   "bairro": "ALTO FRANCO",
+   "endereco": "RUA DEMERVAL LOBÃO, N. 341,",
+   "preco": 130674.7,
+   "valor_avaliacao": 110000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 69.02 de área total, 69.02 de área privativa, 250.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414821646",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.0364097,
+    "lng": -42.4666846
    },
    "geo_pendente": false
   },
@@ -1717,27 +1741,6 @@
     "fonte": "google",
     "lat": -7.126894099999999,
     "lng": -41.0848784
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444411591712",
-   "uf": "PI",
-   "cidade": "CAMPO GRANDE DO PIAUI",
-   "bairro": "CENTRO",
-   "endereco": "RUA AMBRÓSIO ANTÔNIO DE SÁ, N. 137, QD 13/63 LT 17 ST 02",
-   "preco": 63714.85,
-   "valor_avaliacao": 117000.0,
-   "desconto": 45.55,
-   "financiamento": "Não",
-   "descricao": "Casa, 70.00 de área total, 70.00 de área privativa, 240.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411591712",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.1345576,
-    "lng": -41.0365368
    },
    "geo_pendente": false
   },
@@ -2571,7 +2574,7 @@
    "desconto": 40.47,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 7860.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10279388",
    "tipo": "terreno",
    "geo": {
@@ -2599,6 +2602,27 @@
     "fonte": "google",
     "lat": -5.3674718,
     "lng": -42.66870249999999
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444426234406",
+   "uf": "PI",
+   "cidade": "DEMERVAL LOBAO",
+   "bairro": "CIDADE NOVA",
+   "endereco": "RUA ELSA COUTINHO MELO, N. 109,",
+   "preco": 100059.83,
+   "valor_avaliacao": 120000.0,
+   "desconto": 16.62,
+   "financiamento": "Não",
+   "descricao": "Casa, 62.83 de área total, 62.83 de área privativa, 248.37 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426234406",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.3583538,
+    "lng": -42.6712893
    },
    "geo_pendente": false
   },
@@ -2792,27 +2816,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444426234406",
-   "uf": "PI",
-   "cidade": "DEMERVAL LOBAO",
-   "bairro": "CIDADE NOVA",
-   "endereco": "RUA ELSA COUTINHO MELO, N. 109,",
-   "preco": 128241.9,
-   "valor_avaliacao": 120000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 62.83 de área total, 62.83 de área privativa, 248.37 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426234406",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.3583538,
-    "lng": -42.6712893
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444426441070",
    "uf": "PI",
    "cidade": "DEMERVAL LOBAO",
@@ -2830,6 +2833,27 @@
     "fonte": "google",
     "lat": -5.3460052,
     "lng": -42.6782773
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444436958202",
+   "uf": "PI",
+   "cidade": "DEMERVAL LOBAO",
+   "bairro": "SAO PEDRO",
+   "endereco": "RUA VALINHOS, N. 55, LT 55",
+   "preco": 116067.25,
+   "valor_avaliacao": 92000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 55.00 de área total, 55.00 de área privativa, 179.69 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444436958202",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.3605968,
+    "lng": -42.6753446
    },
    "geo_pendente": false
   },
@@ -2872,27 +2896,6 @@
     "fonte": "google",
     "lat": -5.3671468,
     "lng": -42.6735309
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444436958202",
-   "uf": "PI",
-   "cidade": "DEMERVAL LOBAO",
-   "bairro": "SAO PEDRO",
-   "endereco": "RUA VALINHOS, N. 55, LT 55",
-   "preco": 135614.7,
-   "valor_avaliacao": 92000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 55.00 de área total, 55.00 de área privativa, 179.69 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444436958202",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.3605968,
-    "lng": -42.6753446
    },
    "geo_pendente": false
   },
@@ -3021,6 +3024,21 @@
     "lng": -42.5796164
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444411304357",
+   "uf": "PI",
+   "cidade": "JOSE DE FREITAS",
+   "bairro": "DEUS ME DEU",
+   "endereco": "RUA PROJETADA, N. 174,",
+   "preco": 121928.15,
+   "valor_avaliacao": 121928.15,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 67.92 de área total, 67.92 de área privativa, 0.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, Terraco.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411304357",
+   "tipo": "casa"
   },
   {
    "id": "8444412962773",
@@ -3170,6 +3188,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444410474607",
+   "uf": "PI",
+   "cidade": "LAGOA DO PIAUI",
+   "bairro": "ALTO DA BOA VISTA",
+   "endereco": "RUA PROJETADA, N. 1577,",
+   "preco": 48000.0,
+   "valor_avaliacao": 80000.0,
+   "desconto": 40.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 46.47 de área total, 46.47 de área privativa, 150.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410474607",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.412881400000001,
+    "lng": -42.6442174
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444407337858",
    "uf": "PI",
    "cidade": "LAGOA DO PIAUI",
@@ -3182,27 +3221,6 @@
    "descricao": "Casa, 45.50 de área total, 45.50 de área privativa, 300.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407337858",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.412881400000001,
-    "lng": -42.6442174
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444410474607",
-   "uf": "PI",
-   "cidade": "LAGOA DO PIAUI",
-   "bairro": "ALTO DA BOA VISTA",
-   "endereco": "RUA PROJETADA, N. 1577,",
-   "preco": 80000.0,
-   "valor_avaliacao": 80000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 46.47 de área total, 46.47 de área privativa, 150.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410474607",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
@@ -3380,27 +3398,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444417846631",
-   "uf": "PI",
-   "cidade": "LAGOA DO PIAUI",
-   "bairro": "CENTRO",
-   "endereco": "RUA JOSE MARTINS RAMOS, N. 400,",
-   "preco": 100000.0,
-   "valor_avaliacao": 100000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 66.50 de área total, 66.50 de área privativa, 200.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417846631",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.4178773,
-    "lng": -42.6434677
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444416775250",
    "uf": "PI",
    "cidade": "LAGOA DO PIAUI",
@@ -3460,6 +3457,27 @@
     "fonte": "google",
     "lat": -5.412881400000001,
     "lng": -42.6442174
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444417846631",
+   "uf": "PI",
+   "cidade": "LAGOA DO PIAUI",
+   "bairro": "CENTRO",
+   "endereco": "RUA JOSE MARTINS RAMOS, N. 400,",
+   "preco": 143040.84,
+   "valor_avaliacao": 100000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 66.50 de área total, 66.50 de área privativa, 200.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417846631",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.4178773,
+    "lng": -42.6434677
    },
    "geo_pendente": false
   },
@@ -3810,7 +3828,7 @@
    "desconto": 42.23,
    "financiamento": "Não",
    "descricao": "Casa, 125.99 de área total, 125.99 de área privativa, 450.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412964881",
    "tipo": "casa",
    "geo": {
@@ -3854,6 +3872,27 @@
    "descricao": "Casa, 0.00 de área total, 54.00 de área privativa, 187.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
    "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404282041",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.9291609,
+    "lng": -41.7208707
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444417927666",
+   "uf": "PI",
+   "cidade": "PIRACURUCA",
+   "bairro": "BAIXA DA EMA",
+   "endereco": "RUA JOSÉ VILARINHO DE SOUSA, N. 2004,",
+   "preco": 74928.1,
+   "valor_avaliacao": 149000.0,
+   "desconto": 49.72,
+   "financiamento": "Não",
+   "descricao": "Casa, 68.40 de área total, 68.40 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417927666",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
@@ -3915,7 +3954,7 @@
    "desconto": 48.58,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 69.80 de área privativa, 250.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405624132",
    "tipo": "casa",
    "geo": {
@@ -3936,7 +3975,7 @@
    "desconto": 48.58,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 77.00 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408619652",
    "tipo": "casa",
    "geo": {
@@ -3999,34 +4038,13 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 54.96 de área total, 54.96 de área privativa, 192.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426418183",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.2603399,
     "lng": -41.7787197
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555512410189",
-   "uf": "PI",
-   "cidade": "PIRIPIRI",
-   "bairro": "SAO JOAO",
-   "endereco": "RUA 17, N. 17, LT 17 QD L",
-   "preco": 48395.74,
-   "valor_avaliacao": 83310.13,
-   "desconto": 41.91,
-   "financiamento": "Não",
-   "descricao": "Casa, 53.90 de área total, 53.90 de área privativa, 250.00 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555512410189",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.2746629,
-    "lng": -41.7780961
    },
    "geo_pendente": false
   },
@@ -4048,27 +4066,6 @@
     "fonte": "google",
     "lat": -4.2604988,
     "lng": -41.7787075
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444413078720",
-   "uf": "PI",
-   "cidade": "PIRIPIRI",
-   "bairro": "CONCEICAO",
-   "endereco": "RUA JOQUEI LESTE OESTE 02, N. 15, QD 03",
-   "preco": 136821.53,
-   "valor_avaliacao": 217376.01,
-   "desconto": 37.06,
-   "financiamento": "Não",
-   "descricao": "Casa, 96.73 de área total, 96.73 de área privativa, 599.70 de área do terreno,  3 qto(s), a.serv, WC, 2 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444413078720",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.271982599999999,
-    "lng": -41.77188460000001
    },
    "geo_pendente": false
   },
@@ -4262,6 +4259,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444423973879",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "ALEGRE",
+   "endereco": "AV. ROBERT BARRADAS, N. 2772, Apto 0, Nº 8, QD Z",
+   "preco": 96765.41,
+   "valor_avaliacao": 171000.0,
+   "desconto": 43.42,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 58.57 de área privativa, 245.60 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423973879",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.106230399999999,
+    "lng": -42.7312154
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444410112136",
    "uf": "PI",
    "cidade": "TERESINA",
@@ -4283,27 +4301,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555537332157",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "ANGELIM",
-   "endereco": "RUA SAO FRANCISCO DE SALES, N. 4074, Apto 302, TIPO C BL E PAV 03",
-   "preco": 63999.72,
-   "valor_avaliacao": 112000.0,
-   "desconto": 42.86,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 45.00 de área total, 45.00 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555537332157",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.1618165,
-    "lng": -42.7732867
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8555533981053",
    "uf": "PI",
    "cidade": "TERESINA",
@@ -4314,34 +4311,13 @@
    "desconto": 42.86,
    "financiamento": "Não",
    "descricao": "Apartamento, 46.49 de área total, 45.00 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555533981053",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -5.0217034,
     "lng": -42.7871738
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444430269758",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "SATELITE",
-   "endereco": "RUA URANIO, N. 3655, Apto 104, BL 04",
-   "preco": 66898.86,
-   "valor_avaliacao": 116704.46,
-   "desconto": 42.68,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 42.48 de área total, 42.48 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430269758",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.1549286,
-    "lng": -42.791109
    },
    "geo_pendente": false
   },
@@ -4384,6 +4360,27 @@
     "fonte": "google",
     "lat": -4.993839299999999,
     "lng": -42.8395658
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555536493564",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "VALE DO GAVIAO",
+   "endereco": "RUA JUIZ VIRGILIO MADEIRA, N. 6302, Apto 407,",
+   "preco": 76391.25,
+   "valor_avaliacao": 131874.33,
+   "desconto": 42.08,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 46.19 de área total, 46.19 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555536493564",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.0274413,
+    "lng": -42.7373487
    },
    "geo_pendente": false
   },
@@ -4440,13 +4437,34 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Casa, 83.03 de área total, 83.03 de área privativa, 270.84 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428461817",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.1131217,
     "lng": -42.74351799999999
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787719301274",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "BOM PRINCIPIO",
+   "endereco": "RUA SEM DENOMINACAO, N. 8000, Apto 306, QD 01 BL D ANDAR 3",
+   "preco": 81964.82,
+   "valor_avaliacao": 140000.0,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 53.90 de área total, 48.25 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719301274",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.1414085,
+    "lng": -42.7758394
    },
    "geo_pendente": false
   },
@@ -4493,27 +4511,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787704116514",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "SANTA MARIA",
-   "endereco": "RUA MARIA MIRTO DE SA, N. 1700, CS 34 TIPO C1",
-   "preco": 87819.45,
-   "valor_avaliacao": 150000.0,
-   "desconto": 41.46,
-   "financiamento": "Não",
-   "descricao": "Casa, 104.44 de área total, 60.86 de área privativa, 73.48 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787704116514",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.9940981,
-    "lng": -42.8366912
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787708471041",
    "uf": "PI",
    "cidade": "TERESINA",
@@ -4526,27 +4523,6 @@
    "descricao": "Apartamento, 56.47 de área total, 48.68 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Licitação Aberta",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708471041",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.9904817,
-    "lng": -42.8447422
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787708678681",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "SANTA MARIA",
-   "endereco": "AVENIDA POTY VELHO, N. 5206, Apto 203, TIPO ANDAR 02 PAV 03 BL 10",
-   "preco": 87819.45,
-   "valor_avaliacao": 150000.0,
-   "desconto": 41.46,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 56.47 de área total, 48.68 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708678681",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -4692,7 +4668,7 @@
    "desconto": 39.58,
    "financiamento": "Não",
    "descricao": "Casa, 100.76 de área total, 100.76 de área privativa, 160.00 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444400568331",
    "tipo": "casa",
    "geo": {
@@ -4808,27 +4784,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787717278658",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "SANTA MARIA",
-   "endereco": "AVENIDA POTY VELHO, N. 5850, Apto 201, TIPO 01 BL ATENAS",
-   "preco": 113448.41,
-   "valor_avaliacao": 187700.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 46.37 de área total, 46.37 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717278658",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.9857944,
-    "lng": -42.8466733
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787717623819",
    "uf": "PI",
    "cidade": "TERESINA",
@@ -4846,6 +4801,48 @@
     "fonte": "google",
     "lat": -4.9857944,
     "lng": -42.8466733
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787717877004",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "SANTA MARIA",
+   "endereco": "AVENIDA POTI VELHO, N. 5850, Apto 408, BL ATENAS",
+   "preco": 111861.18,
+   "valor_avaliacao": 180498.05,
+   "desconto": 38.03,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 52.74 de área total, 46.37 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717877004",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.9857944,
+    "lng": -42.8466733
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555536855458",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "SANTA MARIA",
+   "endereco": "RUA MARIA MIRTO DE SA ANTIGA RUA PROJETADA 04, N. 4660, Apto 404, BL C  LOT JD DO NORTE",
+   "preco": 85168.62,
+   "valor_avaliacao": 135000.0,
+   "desconto": 36.92,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 45.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555536855458",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.010345500000001,
+    "lng": -42.82079419999999
    },
    "geo_pendente": false
   },
@@ -4976,6 +4973,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8555516212977",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "VERDE LAR",
+   "endereco": "RUA DOUTOR AREA LEAO  ANTIGA RUA 01, N. 5380, LT 6A QD F1B",
+   "preco": 187000.0,
+   "valor_avaliacao": 187000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 53.35 de área total, 53.35 de área privativa, 224.40 de área do terreno,  2 qto(s), varanda, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555516212977",
+   "tipo": "casa"
+  },
+  {
    "id": "1444419489935",
    "uf": "PI",
    "cidade": "TERESINA",
@@ -5081,6 +5093,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8787715159651",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "SANTA MARIA",
+   "endereco": "AVENIDA POTY VELHO, N. 5850, Apto 406, BL DUBLIN",
+   "preco": 159731.0,
+   "valor_avaliacao": 159731.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 46.02 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715159651",
+   "tipo": "apartamento"
+  },
+  {
    "id": "8787717535561",
    "uf": "PI",
    "cidade": "TERESINA",
@@ -5102,25 +5129,19 @@
    "geo_pendente": false
   },
   {
-   "id": "8787717877004",
+   "id": "8555518229583",
    "uf": "PI",
    "cidade": "TERESINA",
-   "bairro": "SANTA MARIA",
-   "endereco": "AVENIDA POTI VELHO, N. 5850, Apto 408, BL ATENAS",
-   "preco": 180498.05,
-   "valor_avaliacao": 180498.05,
+   "bairro": "CIDADE JARDIM",
+   "endereco": "RUA CARLOS REGO FERRAZ, N. 6443, Apto 201, BL B",
+   "preco": 148000.0,
+   "valor_avaliacao": 148000.0,
    "desconto": 0.0,
    "financiamento": "Não",
-   "descricao": "Apartamento, 52.74 de área total, 46.37 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "descricao": "Apartamento, 50.81 de área total, 47.25 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717877004",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.9857944,
-    "lng": -42.8466733
-   },
-   "geo_pendente": false
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555518229583",
+   "tipo": "apartamento"
   },
   {
    "id": "1444418630251",
@@ -5161,27 +5182,6 @@
     "fonte": "google",
     "lat": -5.107684799999999,
     "lng": -42.7068421
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555536855458",
-   "uf": "PI",
-   "cidade": "TERESINA",
-   "bairro": "SANTA MARIA",
-   "endereco": "RUA MARIA MIRTO DE SA ANTIGA RUA PROJETADA 04, N. 4660, Apto 404, BL C  LOT JD DO NORTE",
-   "preco": 135200.0,
-   "valor_avaliacao": 135000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 45.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555536855458",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.010345500000001,
-    "lng": -42.82079419999999
    },
    "geo_pendente": false
   },
@@ -5396,25 +5396,19 @@
    "geo_pendente": false
   },
   {
-   "id": "8555533317676",
+   "id": "1555536441078",
    "uf": "PI",
    "cidade": "TERESINA",
    "bairro": "SANTA MARIA",
-   "endereco": "RUA PROJETADA 03, N. 4641, Apto 404, BL H LT 02 QD A LOT JD DO NORTE",
-   "preco": 115284.94,
-   "valor_avaliacao": 99000.0,
+   "endereco": "RUA PROJETADA 4, N. 4660, Apto 203, BL H PAV 2",
+   "preco": 140200.0,
+   "valor_avaliacao": 121000.0,
    "desconto": 0.0,
    "financiamento": "Não",
    "descricao": "Apartamento, 45.00 de área total, 45.00 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555533317676",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.0286702,
-    "lng": -42.819866
-   },
-   "geo_pendente": false
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555536441078",
+   "tipo": "apartamento"
   },
   {
    "id": "8787719170390",
@@ -5478,6 +5472,21 @@
     "lng": -42.7202291
    },
    "geo_pendente": false
+  },
+  {
+   "id": "1787700971268",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "NOVO HORIZONTE",
+   "endereco": "RUA JOSE EVANGELISTA DE SOUSA, N. 5238, Apto 102, BL 14 PAV TERREO VG 165",
+   "preco": 210000.0,
+   "valor_avaliacao": 170000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 49.81 de área total, 38.40 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787700971268",
+   "tipo": "apartamento"
   },
   {
    "id": "8787708083637",
@@ -5585,6 +5594,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8787716008681",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "SANTA MARIA",
+   "endereco": "AVENIDA POTY VELHO, N. 5850, Apto 106, BL BARCELONA",
+   "preco": 200000.0,
+   "valor_avaliacao": 150000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 53.21 de área total, 46.02 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716008681",
+   "tipo": "apartamento"
+  },
+  {
    "id": "8787713793671",
    "uf": "PI",
    "cidade": "TERESINA",
@@ -5644,6 +5668,27 @@
     "fonte": "google",
     "lat": -5.1130869,
     "lng": -42.7412901
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555533317676",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "SANTA MARIA",
+   "endereco": "RUA PROJETADA 03, N. 4641, Apto 404, BL H LT 02 QD A LOT JD DO NORTE",
+   "preco": 146161.98,
+   "valor_avaliacao": 99000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 45.00 de área total, 45.00 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555533317676",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.0286702,
+    "lng": -42.819866
    },
    "geo_pendente": false
   },
@@ -5709,6 +5754,21 @@
     "lng": -42.7516044
    },
    "geo_pendente": false
+  },
+  {
+   "id": "1444418710638",
+   "uf": "PI",
+   "cidade": "TERESINA",
+   "bairro": "ITARARE",
+   "endereco": "RUA DEPUTADO AFRÂNIO NUNES ANTIGA RUA 69, N. 05, QD189",
+   "preco": 256362.81,
+   "valor_avaliacao": 115000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 34.18 de área total, 34.18 de área privativa, 200.00 de área do terreno,  1 qto(s), varanda, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418710638",
+   "tipo": "casa"
   },
   {
    "id": "8444426715242",

@@ -1,9 +1,9 @@
 {
  "uf": "CE",
- "data_geracao_caixa": "14/12/2026",
- "coletado_em": "15/12/2026 03:17",
+ "data_geracao_caixa": "15/12/2026",
+ "coletado_em": "16/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_CE.csv",
- "total": 356,
+ "total": 388,
  "colunas": [
   "id",
   "uf",
@@ -37,6 +37,27 @@
     "fonte": "google",
     "lat": -3.9654221,
     "lng": -38.3359919
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444426222130",
+   "uf": "CE",
+   "cidade": "AQUIRAZ",
+   "bairro": "SANTA MARIA",
+   "endereco": "RUA ROSA, N. 53, TERRENO 07 LT 01 QD I",
+   "preco": 111000.0,
+   "valor_avaliacao": 185000.0,
+   "desconto": 40.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 73.30 de área privativa, 198.00 de área do terreno.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426222130",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.908293,
+    "lng": -38.384039
    },
    "geo_pendente": false
   },
@@ -79,27 +100,6 @@
     "fonte": "google",
     "lat": -3.944914,
     "lng": -38.3859422
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444426222130",
-   "uf": "CE",
-   "cidade": "AQUIRAZ",
-   "bairro": "SANTA MARIA",
-   "endereco": "RUA ROSA, N. 53, TERRENO 07 LT 01 QD I",
-   "preco": 185000.0,
-   "valor_avaliacao": 185000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 73.30 de área privativa, 198.00 de área do terreno.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426222130",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.908293,
-    "lng": -38.384039
    },
    "geo_pendente": false
   },
@@ -156,7 +156,7 @@
    "desconto": 40.47,
    "financiamento": "Não",
    "descricao": "Gleba, 0.00 de área total, 0.00 de área privativa, 16333.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10278239",
    "tipo": "gleba",
    "geo": {
@@ -272,27 +272,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444430072903",
-   "uf": "CE",
-   "cidade": "CAUCAIA",
-   "bairro": "JANDAIGUABA",
-   "endereco": "RUA CAMPOS VERDES, N. 54, Apto 406, BL B, ATUAL RUA JANDAIGUABINHA",
-   "preco": 49467.43,
-   "valor_avaliacao": 214071.16,
-   "desconto": 76.9,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 50.80 de área privativa, 0.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430072903",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.6494765,
-    "lng": -38.698629
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444405423919",
    "uf": "CE",
    "cidade": "CAUCAIA",
@@ -335,27 +314,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787704011925",
-   "uf": "CE",
-   "cidade": "CAUCAIA",
-   "bairro": "ARATURI",
-   "endereco": "AVENIDA CENTRAL, N. 184, Apto 201, BL 22 TP 1 PAV 2",
-   "preco": 94815.14,
-   "valor_avaliacao": 160000.0,
-   "desconto": 40.75,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 47.18 de área total, 42.64 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787704011925",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.7704376,
-    "lng": -38.6280636
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787704128920",
    "uf": "CE",
    "cidade": "CAUCAIA",
@@ -366,7 +324,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 47.18 de área total, 42.64 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787704128920",
    "tipo": "apartamento",
    "geo": {
@@ -387,7 +345,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 47.18 de área total, 42.64 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705174941",
    "tipo": "apartamento",
    "geo": {
@@ -492,7 +450,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 59.88 de área total, 44.04 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708935137",
    "tipo": "apartamento",
    "geo": {
@@ -524,23 +482,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8444437704352",
+   "id": "8787706974399",
    "uf": "CE",
    "cidade": "CAUCAIA",
-   "bairro": "JARDIM ICARAI",
-   "endereco": "RUA ANTONIO AFRODISIO GUERRA, N. 470, CS 9 VG 9",
-   "preco": 189814.4,
-   "valor_avaliacao": 310000.0,
-   "desconto": 38.77,
+   "bairro": "PAUMIRIM",
+   "endereco": "RUA NORMA GUILHON MITOSO, N. 100, Apto 201, BL 19",
+   "preco": 136769.95,
+   "valor_avaliacao": 215000.0,
+   "desconto": 36.39,
    "financiamento": "Não",
-   "descricao": "Casa, 99.04 de área total, 98.88 de área privativa, 91.75 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444437704352",
-   "tipo": "casa",
+   "descricao": "Apartamento, 47.45 de área total, 42.64 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787706974399",
+   "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -3.6916165,
-    "lng": -38.6508558
+    "lat": -3.7335713,
+    "lng": -38.6725762
    },
    "geo_pendente": false
   },
@@ -564,6 +522,36 @@
     "lng": -38.6339522
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444410493334",
+   "uf": "CE",
+   "cidade": "CAUCAIA",
+   "bairro": "PARQUE POTIRA",
+   "endereco": "RUA JURUPARY, N. 1191, Apto 03, BL 01 PAV SUPERIOR VG 03",
+   "preco": 170000.0,
+   "valor_avaliacao": 170000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 51.18 de área total, 48.08 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410493334",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8444423504348",
+   "uf": "CE",
+   "cidade": "CAUCAIA",
+   "bairro": "PQ POTIRA",
+   "endereco": "RUA ACAPULCO, N. 2290, Apto 201, PAV 2",
+   "preco": 232000.0,
+   "valor_avaliacao": 232000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 52.23 de área total, 49.91 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423504348",
+   "tipo": "apartamento"
   },
   {
    "id": "8787701514500",
@@ -604,27 +592,6 @@
     "fonte": "google",
     "lat": -3.686245899999999,
     "lng": -38.6491929
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787706974399",
-   "uf": "CE",
-   "cidade": "CAUCAIA",
-   "bairro": "PAUMIRIM",
-   "endereco": "RUA NORMA GUILHON MITOSO, N. 100, Apto 201, BL 19",
-   "preco": 215000.0,
-   "valor_avaliacao": 215000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 47.45 de área total, 42.64 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787706974399",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.7335713,
-    "lng": -38.6725762
    },
    "geo_pendente": false
   },
@@ -692,6 +659,36 @@
    "geo_pendente": false
   },
   {
+   "id": "8444437652441",
+   "uf": "CE",
+   "cidade": "CAUCAIA",
+   "bairro": "ITAMBE",
+   "endereco": "RUA NOSSA SENHORA DAS GRACAS, N. 225, Apto 306, PAV 3",
+   "preco": 214972.84,
+   "valor_avaliacao": 195000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 62.68 de área total, 62.68 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444437652441",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8787712582081",
+   "uf": "CE",
+   "cidade": "CAUCAIA",
+   "bairro": "PAUMIRIM",
+   "endereco": "RUA NORMA GUILHON MITOSO, N. 100, Apto 203, BL 06 PAV 2",
+   "preco": 157362.87,
+   "valor_avaliacao": 140000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 47.45 de área total, 42.64 de área privativa, 0.00 de área do terreno, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712582081",
+   "tipo": "apartamento"
+  },
+  {
    "id": "8787710680175",
    "uf": "CE",
    "cidade": "CAUCAIA",
@@ -734,6 +731,36 @@
    "geo_pendente": false
   },
   {
+   "id": "8787703821737",
+   "uf": "CE",
+   "cidade": "CAUCAIA",
+   "bairro": "ARATURI",
+   "endereco": "AVENIDA CENTRAL, N. 184, Apto 304, BL 09 PAV 3",
+   "preco": 155129.12,
+   "valor_avaliacao": 137000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 82.79 de área total, 42.64 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703821737",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8787706858453",
+   "uf": "CE",
+   "cidade": "CAUCAIA",
+   "bairro": "PAUMIRIM",
+   "endereco": "RUA NORMA GUILHON MITOSO, N. 100, Apto 201, BL 23 PAV 2",
+   "preco": 157362.87,
+   "valor_avaliacao": 135000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 47.45 de área total, 42.64 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787706858453",
+   "tipo": "apartamento"
+  },
+  {
    "id": "8787714516612",
    "uf": "CE",
    "cidade": "CAUCAIA",
@@ -755,6 +782,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8787714431242",
+   "uf": "CE",
+   "cidade": "CAUCAIA",
+   "bairro": "ITAMBE",
+   "endereco": "RUA QUINZE DE NOVEMBRO, N. 941, Apto 505,  BL 02 PAV 4",
+   "preco": 202461.22,
+   "valor_avaliacao": 170000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 59.48 de área total, 44.04 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714431242",
+   "tipo": "apartamento"
+  },
+  {
    "id": "8787709405298",
    "uf": "CE",
    "cidade": "CAUCAIA",
@@ -774,6 +816,21 @@
     "lng": -38.654627
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8787707430384",
+   "uf": "CE",
+   "cidade": "CAUCAIA",
+   "bairro": "MARECHAL RONDON",
+   "endereco": "AVENIDA DOM ALMEIDA LUSTOSA, N. 5057, Apto 210, PAV 1 VG 29 ESTRADA DE URUCUTUBA",
+   "preco": 160640.52,
+   "valor_avaliacao": 130000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 53.20 de área total, 47.40 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787707430384",
+   "tipo": "apartamento"
   },
   {
    "id": "1444425761544",
@@ -1196,6 +1253,48 @@
    "geo_pendente": false
   },
   {
+   "id": "1444404426274",
+   "uf": "CE",
+   "cidade": "FORTALEZA",
+   "bairro": "CONJUNTO CEARA II",
+   "endereco": "RUA 519, N. 32,  LOTE 03 QUADRA 84",
+   "preco": 203717.23,
+   "valor_avaliacao": 348900.0,
+   "desconto": 41.62,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 242.00 de área privativa, 242.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444404426274",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.7706461,
+    "lng": -38.6118254
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444426665954",
+   "uf": "CE",
+   "cidade": "FORTALEZA",
+   "bairro": "BOM JARDIM",
+   "endereco": "RUA MARANGUAPE, N. 2966, Apto AP 20,",
+   "preco": 90161.3,
+   "valor_avaliacao": 154000.0,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 57.90 de área total, 46.32 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426665954",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.7940197,
+    "lng": -38.6305566
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787714998854",
    "uf": "CE",
    "cidade": "FORTALEZA",
@@ -1248,7 +1347,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 80.43 de área total, 44.28 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716688399",
    "tipo": "apartamento",
    "geo": {
@@ -1301,6 +1400,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787716561429",
+   "uf": "CE",
+   "cidade": "FORTALEZA",
+   "bairro": "CAJAZEIRAS",
+   "endereco": "RUA A  ATUAL RUA DOS SOLARES, N. 255, Apto 304, BL  21",
+   "preco": 100148.49,
+   "valor_avaliacao": 169000.0,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 71.24 de área total, 44.28 de área privativa, 0.00 de área do terreno, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716561429",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.8081435,
+    "lng": -38.5115614
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787717104943",
    "uf": "CE",
    "cidade": "FORTALEZA",
@@ -1339,6 +1459,27 @@
     "fonte": "google",
     "lat": -3.812386799999999,
     "lng": -38.551778
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8103500004875",
+   "uf": "CE",
+   "cidade": "FORTALEZA",
+   "bairro": "PASSARE",
+   "endereco": "RUA CRISANTO ARRUDA, N. 785, Apto 004, BL I",
+   "preco": 105378.75,
+   "valor_avaliacao": 175000.0,
+   "desconto": 39.79,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 67.58 de área total, 53.66 de área privativa, 0.00 de área do terreno,  3 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8103500004875",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.8163729,
+    "lng": -38.5239276
    },
    "geo_pendente": false
   },
@@ -1406,23 +1547,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787717520785",
+   "id": "8787708493401",
    "uf": "CE",
    "cidade": "FORTALEZA",
-   "bairro": "BARROSO",
-   "endereco": "RUA F, N. 48, Apto 1105, T 01",
-   "preco": 139015.11,
-   "valor_avaliacao": 230000.0,
+   "bairro": "PAUPINA",
+   "endereco": "RUA A, N. 30, Apto 401, PAV 4",
+   "preco": 112420.91,
+   "valor_avaliacao": 186000.0,
    "desconto": 39.56,
    "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 38.66 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717520785",
+   "descricao": "Apartamento, 61.20 de área total, 41.85 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708493401",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -3.8270038,
-    "lng": -38.5186948
+    "lat": -3.8461946,
+    "lng": -38.4935968
    },
    "geo_pendente": false
   },
@@ -1521,7 +1662,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Apartamento, 0.00 de área total, 52.66 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555535816050",
    "tipo": "apartamento",
    "geo": {
@@ -1616,6 +1757,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444409158730",
+   "uf": "CE",
+   "cidade": "FORTALEZA",
+   "bairro": "JANGURUSSU",
+   "endereco": "RUA VERDE 3, N. 306 A,",
+   "preco": 184821.15,
+   "valor_avaliacao": 290000.0,
+   "desconto": 36.27,
+   "financiamento": "Não",
+   "descricao": "Casa, 111.81 de área total, 111.81 de área privativa, 200.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409158730",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.847920899999999,
+    "lng": -38.5188172
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "10309346",
    "uf": "CE",
    "cidade": "FORTALEZA",
@@ -1626,7 +1788,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 119.47 de área privativa, 120.40 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10309346",
    "tipo": "casa",
    "geo": {
@@ -1679,6 +1841,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8328100001141",
+   "uf": "CE",
+   "cidade": "FORTALEZA",
+   "bairro": "CONJUNTO CEARA II",
+   "endereco": "RUA 303D, N. 55, TIPO D LT 16 QD 53",
+   "preco": 409155.78,
+   "valor_avaliacao": 642000.0,
+   "desconto": 36.27,
+   "financiamento": "Não",
+   "descricao": "Casa, 720.00 de área total, 57.47 de área privativa, 0.00 de área do terreno, cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8328100001141",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.7743923,
+    "lng": -38.6138904
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8555536558402",
    "uf": "CE",
    "cidade": "FORTALEZA",
@@ -1696,6 +1879,27 @@
     "fonte": "google",
     "lat": -3.794354,
     "lng": -38.5608894
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555535553911",
+   "uf": "CE",
+   "cidade": "FORTALEZA",
+   "bairro": "PREFEITO JOSE WALTER",
+   "endereco": "RUA 03 H, N. 199, CS 10 BL J TIPO B",
+   "preco": 169502.79,
+   "valor_avaliacao": 219000.0,
+   "desconto": 22.61,
+   "financiamento": "Não",
+   "descricao": "Casa, 59.89 de área total, 58.37 de área privativa, 58.37 de área do terreno, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555535553911",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.8296306,
+    "lng": -38.536551
    },
    "geo_pendente": false
   },
@@ -1740,6 +1944,21 @@
     "lng": -38.5583242
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8787712551585",
+   "uf": "CE",
+   "cidade": "FORTALEZA",
+   "bairro": "CAJAZEIRAS",
+   "endereco": "AVENIDA GEOGRAFO ANTONIO RIBEIRO ZARANZA, N. 2598, Apto 403, BL 07 PAV 4",
+   "preco": 166000.0,
+   "valor_avaliacao": 166000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 81.49 de área total, 44.28 de área privativa, 0.00 de área do terreno.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712551585",
+   "tipo": "apartamento"
   },
   {
    "id": "8444410972879",
@@ -1801,27 +2020,6 @@
     "fonte": "google",
     "lat": -3.8042131,
     "lng": -38.5352653
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444405806070",
-   "uf": "CE",
-   "cidade": "FORTALEZA",
-   "bairro": "SERRINHA",
-   "endereco": "RUA DUARTE PIMENTEL, N. 155, Apto 804, ED BRISAS DA SERRA",
-   "preco": 273000.0,
-   "valor_avaliacao": 273000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 62.68 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444405806070",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.7809863,
-    "lng": -38.5403859
    },
    "geo_pendente": false
   },
@@ -1910,25 +2108,19 @@
    "geo_pendente": false
   },
   {
-   "id": "1787700811449",
+   "id": "8787718462398",
    "uf": "CE",
    "cidade": "FORTALEZA",
-   "bairro": "PARQUE DOIS IRMAOS",
-   "endereco": "RUA C, N. 105, Apto 302, BL 02 LOT JARDIM GLEBA K2 QD 03",
-   "preco": 155293.31,
-   "valor_avaliacao": 155000.0,
+   "bairro": "GUAJERU",
+   "endereco": "RUA PEDRO LOPES, N. 524, Apto 501, BL D PAV 4",
+   "preco": 188807.11,
+   "valor_avaliacao": 188000.0,
    "desconto": 0.0,
    "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 42.64 de área privativa, 0.00 de área do terreno, 1 vaga(s) de garagem.",
+   "descricao": "Apartamento, 52.02 de área total, 45.61 de área privativa, 0.00 de área do terreno.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787700811449",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.8089995,
-    "lng": -38.5495815
-   },
-   "geo_pendente": false
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718462398",
+   "tipo": "apartamento"
   },
   {
    "id": "8787715535114",
@@ -1952,25 +2144,19 @@
    "geo_pendente": false
   },
   {
-   "id": "8444406071579",
+   "id": "8787717719905",
    "uf": "CE",
    "cidade": "FORTALEZA",
-   "bairro": "CANINDEZINHO",
-   "endereco": "RUA TOPAZIO, N. 102, LT 05 QD 22 SITIO VARJOTA",
-   "preco": 180940.0,
-   "valor_avaliacao": 178838.12,
+   "bairro": "MONDUBIM",
+   "endereco": "RUA MONTE LIBANO, N. 944, Apto 108, TORRE 01 PCD PAV TERREO VG 08",
+   "preco": 229566.34,
+   "valor_avaliacao": 225000.0,
    "desconto": 0.0,
    "financiamento": "Não",
-   "descricao": "Casa, 83.02 de área total, 83.02 de área privativa, 150.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "descricao": "Apartamento, 72.31 de área total, 43.76 de área privativa, 0.00 de área do terreno, 1 vaga(s) de garagem.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406071579",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.7191032,
-    "lng": -38.5571033
-   },
-   "geo_pendente": false
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717719905",
+   "tipo": "apartamento"
   },
   {
    "id": "8787717122267",
@@ -2120,25 +2306,40 @@
    "geo_pendente": false
   },
   {
-   "id": "8555535553911",
+   "id": "8444406071579",
    "uf": "CE",
    "cidade": "FORTALEZA",
-   "bairro": "PREFEITO JOSE WALTER",
-   "endereco": "RUA 03 H, N. 199, CS 10 BL J TIPO B",
-   "preco": 234180.0,
-   "valor_avaliacao": 219000.0,
+   "bairro": "CANINDEZINHO",
+   "endereco": "RUA TOPAZIO, N. 102, LT 05 QD 22 SITIO VARJOTA",
+   "preco": 193492.11,
+   "valor_avaliacao": 178838.12,
    "desconto": 0.0,
    "financiamento": "Não",
-   "descricao": "Casa, 59.89 de área total, 58.37 de área privativa, 58.37 de área do terreno, 1 vaga(s) de garagem.",
+   "descricao": "Casa, 83.02 de área total, 83.02 de área privativa, 150.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555535553911",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406071579",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -3.8296306,
-    "lng": -38.536551
+    "lat": -3.7191032,
+    "lng": -38.5571033
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8787717230744",
+   "uf": "CE",
+   "cidade": "FORTALEZA",
+   "bairro": "MONDUBIM",
+   "endereco": "RUA CRISTIANO OTONI, N. 328, Apto 901, TORRE 01 PAV 9 VG 109",
+   "preco": 229751.38,
+   "valor_avaliacao": 197000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 60.66 de área total, 36.88 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717230744",
+   "tipo": "apartamento"
   },
   {
    "id": "8555519759438",
@@ -2183,6 +2384,27 @@
    "geo_pendente": false
   },
   {
+   "id": "1787700811449",
+   "uf": "CE",
+   "cidade": "FORTALEZA",
+   "bairro": "PARQUE DOIS IRMAOS",
+   "endereco": "RUA C, N. 105, Apto 302, BL 02 LOT JARDIM GLEBA K2 QD 03",
+   "preco": 193872.12,
+   "valor_avaliacao": 155000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 42.64 de área privativa, 0.00 de área do terreno, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787700811449",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.8089995,
+    "lng": -38.5495815
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787718566916",
    "uf": "CE",
    "cidade": "FORTALEZA",
@@ -2221,6 +2443,27 @@
     "fonte": "google",
     "lat": -3.8011455,
     "lng": -38.5576435
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1444405806070",
+   "uf": "CE",
+   "cidade": "FORTALEZA",
+   "bairro": "SERRINHA",
+   "endereco": "RUA DUARTE PIMENTEL, N. 155, Apto 804, ED BRISAS DA SERRA",
+   "preco": 623133.06,
+   "valor_avaliacao": 273000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 62.68 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444405806070",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.7809863,
+    "lng": -38.5403859
    },
    "geo_pendente": false
   },
@@ -2578,6 +2821,27 @@
     "fonte": "google",
     "lat": -4.0939418,
     "lng": -38.4486779
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444411820258",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "CAJUEIRO DA MALHADA",
+   "endereco": "RUA JOSE RUFINO, N. 97, CS B",
+   "preco": 41207.46,
+   "valor_avaliacao": 138000.0,
+   "desconto": 70.14,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 71.01 de área privativa, 363.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411820258",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.1304632,
+    "lng": -38.4858023
    },
    "geo_pendente": false
   },
@@ -3044,6 +3308,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444408849372",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "NOVO DIADEMA",
+   "endereco": "RUA PROFESSORA MARIA OZELIA COSTA, N. 1120,",
+   "preco": 82103.98,
+   "valor_avaliacao": 163000.0,
+   "desconto": 49.63,
+   "financiamento": "Não",
+   "descricao": "Casa, 107.72 de área total, 107.72 de área privativa, 197.51 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408849372",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.089695,
+    "lng": -38.4792839
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444426155948",
    "uf": "CE",
    "cidade": "HORIZONTE",
@@ -3054,7 +3339,7 @@
    "desconto": 49.45,
    "financiamento": "Não",
    "descricao": "Casa, 72.30 de área total, 72.30 de área privativa, 135.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426155948",
    "tipo": "casa",
    "geo": {
@@ -3201,7 +3486,7 @@
    "desconto": 46.72,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 89.11 de área privativa, 250.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413676375",
    "tipo": "casa",
    "geo": {
@@ -3548,6 +3833,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444430289104",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "VERTENTE",
+   "endereco": "RUA L, N. 165-A,",
+   "preco": 73278.05,
+   "valor_avaliacao": 126500.0,
+   "desconto": 42.08,
+   "financiamento": "Não",
+   "descricao": "Casa, 66.15 de área total, 66.15 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430289104",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.0998348,
+    "lng": -38.4948697
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444429353155",
    "uf": "CE",
    "cidade": "HORIZONTE",
@@ -3611,6 +3917,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444412643147",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "DISTRITO INDUSTRIAL",
+   "endereco": "RUA VANDIQUE MARQUES DE MOURA, N. 309,",
+   "preco": 81964.82,
+   "valor_avaliacao": 140000.0,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Casa, 75.35 de área total, 75.35 de área privativa, 175.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412643147",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.1211173,
+    "lng": -38.4833147
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444414886829",
    "uf": "CE",
    "cidade": "HORIZONTE",
@@ -3621,7 +3948,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 54.16 de área privativa, 157.61 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414886829",
    "tipo": "casa",
    "geo": {
@@ -3747,13 +4074,34 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Casa, 75.00 de área total, 75.00 de área privativa, 126.25 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787721444478",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -4.08608,
     "lng": -38.4829157
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444438472854",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "ALTO DA ESTRELA",
+   "endereco": "RUA LEONILIA GOMES DE FREITAS, N. 212, B",
+   "preco": 94815.14,
+   "valor_avaliacao": 160000.0,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 56.50 de área privativa, 0.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444438472854",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.105963000000001,
+    "lng": -38.4976206
    },
    "geo_pendente": false
   },
@@ -3894,7 +4242,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Casa, 80.50 de área total, 80.50 de área privativa, 142.83 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435627962",
    "tipo": "casa",
    "geo": {
@@ -4094,6 +4442,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8444439684286",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "DIADEMA",
+   "endereco": "RUA JOSE VALE DA SILVA, N. 77 B,  LT 05",
+   "preco": 208915.07,
+   "valor_avaliacao": 208000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 76.00 de área total, 76.00 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444439684286",
+   "tipo": "casa"
+  },
+  {
    "id": "8444425508499",
    "uf": "CE",
    "cidade": "HORIZONTE",
@@ -4155,6 +4518,21 @@
     "lng": -38.4510531
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444439743550",
+   "uf": "CE",
+   "cidade": "HORIZONTE",
+   "bairro": "GAMELEIRA",
+   "endereco": "RUA PROJETADA 07, N. 275 A,  LT 07 QD 06",
+   "preco": 218565.49,
+   "valor_avaliacao": 189000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 79.15 de área total, 79.15 de área privativa, 124.08 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444439743550",
+   "tipo": "casa"
   },
   {
    "id": "8444425595430",
@@ -4288,9 +4666,9 @@
    "cidade": "IGUATU",
    "bairro": "POCO COMPRIDO",
    "endereco": "RUA 06, N. 93, QD 04 LT 05",
-   "preco": 180000.0,
+   "preco": 139420.95,
    "valor_avaliacao": 180000.0,
-   "desconto": 0.0,
+   "desconto": 22.55,
    "financiamento": "Não",
    "descricao": "Casa, 97.10 de área total, 97.10 de área privativa, 147.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -4367,6 +4745,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444408206650",
+   "uf": "CE",
+   "cidade": "ITAITINGA",
+   "bairro": "GERERAU",
+   "endereco": "RUA PROJETADA, N. 130, LOTEAMENTO MENINO JESUS I",
+   "preco": 88990.38,
+   "valor_avaliacao": 152000.0,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Casa, 70.00 de área total, 70.00 de área privativa, 312.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408206650",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.9790528,
+    "lng": -38.5426058
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444418196762",
    "uf": "CE",
    "cidade": "ITAITINGA",
@@ -4377,7 +4776,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Casa, 72.00 de área total, 72.00 de área privativa, 144.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444418196762",
    "tipo": "casa",
    "geo": {
@@ -4405,6 +4804,48 @@
     "fonte": "google",
     "lat": -3.9418072,
     "lng": -38.5486508
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444405794925",
+   "uf": "CE",
+   "cidade": "ITAITINGA",
+   "bairro": "GERERAU",
+   "endereco": "RUA LUCIO LEAL NOGUEIRA, N. 89, LOTEAMENTO JARDIM LEAL II",
+   "preco": 94815.14,
+   "valor_avaliacao": 160000.0,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Casa, 68.00 de área total, 68.00 de área privativa, 300.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405794925",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.9027875,
+    "lng": -38.51882210000001
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444411288181",
+   "uf": "CE",
+   "cidade": "ITAITINGA",
+   "bairro": "GERERAU",
+   "endereco": "RUA IDELZUITE SILVEIRA, N. 52,  LOTEAMENTO CAMPO BELO I",
+   "preco": 93629.95,
+   "valor_avaliacao": 158000.0,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Casa, 74.00 de área total, 74.00 de área privativa, 300.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411288181",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.902097,
+    "lng": -38.52118180000001
    },
    "geo_pendente": false
   },
@@ -4493,23 +4934,44 @@
    "geo_pendente": false
   },
   {
-   "id": "8444423792564",
+   "id": "8444413642098",
    "uf": "CE",
    "cidade": "ITAITINGA",
-   "bairro": "PEDRAS",
-   "endereco": "RUA PRECIOSA, N. SN, LT 69 QD 04",
-   "preco": 113629.74,
-   "valor_avaliacao": 188000.0,
+   "bairro": "BARROCAO",
+   "endereco": "RUA 03, N. 177, LOTEAMENTO RESIDENCIAL BR116",
+   "preco": 114838.57,
+   "valor_avaliacao": 190000.0,
    "desconto": 39.56,
    "financiamento": "Não",
-   "descricao": "Casa, 83.50 de área total, 83.50 de área privativa, 148.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423792564",
+   "descricao": "Casa, 74.79 de área total, 74.79 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413642098",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -3.8913056,
-    "lng": -38.5200346
+    "lat": -3.9749986,
+    "lng": -38.5416846
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444428594930",
+   "uf": "CE",
+   "cidade": "ITAITINGA",
+   "bairro": "ANCURI",
+   "endereco": "RUA DA FELICIDADE, N. 433, Apto 201,",
+   "preco": 188204.02,
+   "valor_avaliacao": 204000.0,
+   "desconto": 7.75,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 54.65 de área total, 53.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428594930",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.8796477,
+    "lng": -38.5382854
    },
    "geo_pendente": false
   },
@@ -4554,6 +5016,21 @@
     "lng": -38.5289291
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444412693438",
+   "uf": "CE",
+   "cidade": "ITAITINGA",
+   "bairro": "JABUTI",
+   "endereco": "RUA SDO RIVIERA, N. 66, LT 06 QD A",
+   "preco": 175000.0,
+   "valor_avaliacao": 175000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 63.45 de área total, 63.45 de área privativa, 105.27 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412693438",
+   "tipo": "casa"
   },
   {
    "id": "8444421117800",
@@ -4657,27 +5134,6 @@
     "fonte": "google",
     "lat": -3.8867233,
     "lng": -38.5257567
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444428594930",
-   "uf": "CE",
-   "cidade": "ITAITINGA",
-   "bairro": "ANCURI",
-   "endereco": "RUA DA FELICIDADE, N. 433, Apto 201,",
-   "preco": 204000.0,
-   "valor_avaliacao": 204000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 54.65 de área total, 53.00 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428594930",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.8796477,
-    "lng": -38.5382854
    },
    "geo_pendente": false
   },
@@ -5459,6 +5915,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444414383282",
+   "uf": "CE",
+   "cidade": "JUAZEIRO DO NORTE",
+   "bairro": "FREI DAMIAO",
+   "endereco": "RUA ZECA ESMERALDO JD RAIMUNDO VIANA, N. 250, CS 102 BL A LT 40 41 42 QD B",
+   "preco": 144000.0,
+   "valor_avaliacao": 240000.0,
+   "desconto": 40.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 80.28 de área total, 80.28 de área privativa, 1200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414383282",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.2383904,
+    "lng": -39.3502625
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444433266431",
    "uf": "CE",
    "cidade": "JUAZEIRO DO NORTE",
@@ -5539,6 +6016,27 @@
     "fonte": "google",
     "lat": -7.2395918,
     "lng": -39.3394446
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444432496980",
+   "uf": "CE",
+   "cidade": "JUAZEIRO DO NORTE",
+   "bairro": "MONSENHOR FRANCISCO MURILO DE SA BARRETO",
+   "endereco": "RUA VEREADOR JOSE VALDIR SABIA, N. 356, QD 14 LT 32B LOT PLANALTO CENTRAL",
+   "preco": 160873.21,
+   "valor_avaliacao": 211000.0,
+   "desconto": 23.76,
+   "financiamento": "Não",
+   "descricao": "Casa, 92.06 de área total, 92.06 de área privativa, 157.50 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444432496980",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.2402684,
+    "lng": -39.2735959
    },
    "geo_pendente": false
   },
@@ -5648,27 +6146,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444414383282",
-   "uf": "CE",
-   "cidade": "JUAZEIRO DO NORTE",
-   "bairro": "FREI DAMIAO",
-   "endereco": "RUA ZECA ESMERALDO JD RAIMUNDO VIANA, N. 250, CS 102 BL A LT 40 41 42 QD B",
-   "preco": 240000.0,
-   "valor_avaliacao": 240000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 80.28 de área total, 80.28 de área privativa, 1200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444414383282",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.2383904,
-    "lng": -39.3502625
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444417948671",
    "uf": "CE",
    "cidade": "JUAZEIRO DO NORTE",
@@ -5686,27 +6163,6 @@
     "fonte": "google",
     "lat": -7.2472725,
     "lng": -39.3381564
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444432496980",
-   "uf": "CE",
-   "cidade": "JUAZEIRO DO NORTE",
-   "bairro": "MONSENHOR FRANCISCO MURILO DE SA BARRETO",
-   "endereco": "RUA VEREADOR JOSE VALDIR SABIA, N. 356, QD 14 LT 32B LOT PLANALTO CENTRAL",
-   "preco": 211000.0,
-   "valor_avaliacao": 211000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 92.06 de área total, 92.06 de área privativa, 157.50 de área do terreno,  2 qto(s), a.serv, WC, 2 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444432496980",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -7.2402684,
-    "lng": -39.2735959
    },
    "geo_pendente": false
   },
@@ -6001,6 +6457,27 @@
     "fonte": "google",
     "lat": -3.8642828,
     "lng": -38.6249371
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444404604189",
+   "uf": "CE",
+   "cidade": "MARANGUAPE",
+   "bairro": "NOVO MARANGUAPE II",
+   "endereco": "RUA CAPITAO HOLDERMES VIEIRA, N. 742F, 203LOTEAMENTO NOVO MARANGUAPE",
+   "preco": 39677.21,
+   "valor_avaliacao": 121000.0,
+   "desconto": 67.21,
+   "financiamento": "Não",
+   "descricao": "Casa, 65.00 de área total, 65.00 de área privativa, 100.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444404604189",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.8735518,
+    "lng": -38.66761940000001
    },
    "geo_pendente": false
   },
@@ -6362,27 +6839,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444409773116",
-   "uf": "CE",
-   "cidade": "PACAJUS",
-   "bairro": "ALDEIA",
-   "endereco": "RUA JOAO FONSECA, N. 132, TERRENO 15",
-   "preco": 78201.87,
-   "valor_avaliacao": 135000.0,
-   "desconto": 42.08,
-   "financiamento": "Não",
-   "descricao": "Casa, 78.98 de área total, 78.98 de área privativa, 156.20 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409773116",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -4.178179000000001,
-    "lng": -38.4449893
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444436169410",
    "uf": "CE",
    "cidade": "PACAJUS",
@@ -6421,6 +6877,27 @@
     "fonte": "google",
     "lat": -4.1825465,
     "lng": -38.4574258
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444410181600",
+   "uf": "CE",
+   "cidade": "PACAJUS",
+   "bairro": "PEDRA BRANCA",
+   "endereco": "RUA VINTE E TRES, N. 75, LOTEAMENTO ESPLANADA DA CIDADE",
+   "preco": 106667.03,
+   "valor_avaliacao": 180000.0,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Casa, 86.55 de área total, 86.55 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410181600",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -4.165422,
+    "lng": -38.477566
    },
    "geo_pendente": false
   },
@@ -6477,7 +6954,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Casa, 73.55 de área total, 73.55 de área privativa, 130.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444439515310",
    "tipo": "casa",
    "geo": {
@@ -6530,6 +7007,21 @@
    "geo_pendente": false
   },
   {
+   "id": "8555539737030",
+   "uf": "CE",
+   "cidade": "PACAJUS",
+   "bairro": "BURITI",
+   "endereco": "RUA PROFESSORA LAURA DE OLIVEIRA, N. 350, Apto 103 B,",
+   "preco": 125000.0,
+   "valor_avaliacao": 125000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 59.75 de área total, 48.45 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555539737030",
+   "tipo": "apartamento"
+  },
+  {
    "id": "8444432857398",
    "uf": "CE",
    "cidade": "PACAJUS",
@@ -6570,6 +7062,21 @@
     "lng": -38.4782518
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8444434535215",
+   "uf": "CE",
+   "cidade": "PACAJUS",
+   "bairro": "ALDEIA",
+   "endereco": "RUA BENEDITA SABINO DE CASTRO, N. 71, LT 43",
+   "preco": 191776.14,
+   "valor_avaliacao": 185000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 75.41 de área total, 75.41 de área privativa, 151.22 de área do terreno.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444434535215",
+   "tipo": "casa"
   },
   {
    "id": "8444428268197",
@@ -6724,9 +7231,9 @@
    "cidade": "PACATUBA",
    "bairro": "CAJAZEIRAS",
    "endereco": "AVENIDA PROJETADA C, N. 02, CS 38 QD 04 LOT MORADAS PACATUBA",
-   "preco": 191000.0,
+   "preco": 114600.0,
    "valor_avaliacao": 191000.0,
-   "desconto": 0.0,
+   "desconto": 40.0,
    "financiamento": "Não",
    "descricao": "Casa, 56.45 de área total, 42.58 de área privativa, 85.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -6841,6 +7348,27 @@
     "fonte": "google",
     "lat": -3.9026666,
     "lng": -38.6153853
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444408944677",
+   "uf": "CE",
+   "cidade": "PARACURU",
+   "bairro": "PARQ NOVO PARACURU",
+   "endereco": "AVENIDA PAULO SA, N. 291,  QD 31 LT 01",
+   "preco": 24688.7,
+   "valor_avaliacao": 50000.0,
+   "desconto": 50.63,
+   "financiamento": "Não",
+   "descricao": "Terreno, 65.00 de área total, 65.00 de área privativa, 140.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408944677",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.4302732,
+    "lng": -39.0388819
    },
    "geo_pendente": false
   },
@@ -7265,6 +7793,42 @@
    "geo_pendente": false
   },
   {
+   "id": "8555509263391",
+   "uf": "CE",
+   "cidade": "RUSSAS",
+   "bairro": "TABULEIRO DO CATAVENTO",
+   "endereco": "RUA WALDEMAR DE SOUSA PINHEIRO, N. 983, Apto 02, PAV TERREO VG 02",
+   "preco": 50000.0,
+   "valor_avaliacao": 50000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 50.51 de área total, 48.41 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Leilão SFI - Edital Único",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555509263391",
+   "tipo": "apartamento"
+  },
+  {
+   "id": "8787715840340",
+   "uf": "CE",
+   "cidade": "SAO GONCALO DO AMARANTE",
+   "bairro": "CENTRO",
+   "endereco": "RUA A, N. 70, 70, 050167",
+   "preco": 72336.72,
+   "valor_avaliacao": 135000.0,
+   "desconto": 46.42,
+   "financiamento": "Não",
+   "descricao": "Casa, 54.30 de área total, 54.30 de área privativa, 150.00 de área do terreno, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715840340",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.4973511,
+    "lng": -38.9177847
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787708184778",
    "uf": "CE",
    "cidade": "SAO GONCALO DO AMARANTE",
@@ -7317,7 +7881,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Casa, 103.76 de área total, 103.76 de área privativa, 200.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444416260236",
    "tipo": "casa",
    "geo": {
@@ -7354,9 +7918,9 @@
    "cidade": "SOBRAL",
    "bairro": "CAMPO DOS VELHOS",
    "endereco": "RUA CLOTARIO AGUIAR ARAUJO, N. 198, QD 06 LT 16 LOT PQ ALVORADA",
-   "preco": 726366.69,
+   "preco": 631887.68,
    "valor_avaliacao": 696000.0,
-   "desconto": 0.0,
+   "desconto": 9.22,
    "financiamento": "Não",
    "descricao": "Casa, 237.74 de área total, 237.74 de área privativa, 363.00 de área do terreno,  5 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Leilão SFI - Edital Único",
@@ -7459,9 +8023,9 @@
    "cidade": "TRAIRI",
    "bairro": "VILA SÃO JOSÉ",
    "endereco": "RUA RAIMUNDO ELEILSON OLIVEIRA, N. 122, DISTRITO 01 SETOR 02 QD 08 LT 01",
-   "preco": 230000.0,
+   "preco": 186245.97,
    "valor_avaliacao": 230000.0,
-   "desconto": 0.0,
+   "desconto": 19.03,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 88.00 de área privativa, 223.15 de área do terreno.",
    "modalidade": "Leilão SFI - Edital Único",
