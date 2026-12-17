@@ -1,9 +1,9 @@
 {
  "uf": "ES",
- "data_geracao_caixa": "15/12/2026",
- "coletado_em": "16/12/2026 03:17",
+ "data_geracao_caixa": "16/12/2026",
+ "coletado_em": "17/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_ES.csv",
- "total": 50,
+ "total": 51,
  "colunas": [
   "id",
   "uf",
@@ -97,9 +97,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555512140777",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -20.8365375,
-    "lng": -41.1564505,
-    "fonte": "google"
+    "lng": -41.1564505
    },
    "geo_pendente": false
   },
@@ -244,9 +244,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444415461211",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -19.3492691,
-    "lng": -40.0486375,
-    "fonte": "google"
+    "lng": -40.0486375
    },
    "geo_pendente": false
   },
@@ -303,7 +303,7 @@
    "desconto": 45.84,
    "financiamento": "Não",
    "descricao": "Apartamento, 0.00 de área total, 98.15 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412258138",
    "tipo": "apartamento",
    "geo": {
@@ -482,23 +482,44 @@
    "geo_pendente": false
   },
   {
-   "id": "8787708490119",
+   "id": "8787716762033",
    "uf": "ES",
    "cidade": "SERRA",
-   "bairro": "CAMARA",
-   "endereco": "RUA JOSE RONALDO BARBOSA, N. 284, Apto 502, TORRE F",
-   "preco": 179340.07,
-   "valor_avaliacao": 259000.0,
-   "desconto": 30.76,
+   "bairro": "PRAIA DA BALEIA",
+   "endereco": "AVENIDA DESEMBARGADOR ANTONIO JOSE MIGUEL FEU ROSA, N. 395, Apto 402, BL 12",
+   "preco": 159199.17,
+   "valor_avaliacao": 260000.0,
+   "desconto": 38.77,
    "financiamento": "Não",
-   "descricao": "Apartamento, 81.05 de área total, 45.70 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708490119",
+   "descricao": "Apartamento, 62.36 de área total, 42.47 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716762033",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -20.2073746,
-    "lng": -40.2248217
+    "lat": -20.1776824,
+    "lng": -40.1935997
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787718639905",
+   "uf": "ES",
+   "cidade": "SERRA",
+   "bairro": "PRAIA DA BALEIA",
+   "endereco": "AVENIDA DESEMBARGADOR ANTONIO JOSE MIGUEL FEU ROSA, N. 395, Apto 104, BL 22",
+   "preco": 185222.11,
+   "valor_avaliacao": 302500.0,
+   "desconto": 38.77,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 77.50 de área total, 55.69 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718639905",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.1776824,
+    "lng": -40.1935997
    },
    "geo_pendente": false
   },
@@ -832,9 +853,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705661052",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -20.3550074,
-    "lng": -40.4099742,
-    "fonte": "google"
+    "lng": -40.4099742
    },
    "geo_pendente": false
   },
@@ -916,9 +937,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555520206790",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -20.4402839,
-    "lng": -40.3457321,
-    "fonte": "google"
+    "lng": -40.3457321
    },
    "geo_pendente": false
   },
@@ -1038,7 +1059,7 @@
    "desconto": 0.0,
    "financiamento": "Não",
    "descricao": "Apartamento, 0.00 de área total, 165.82 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, WC Emp, 1 sala(s), DCE, cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555510911204",
    "tipo": "apartamento",
    "geo": {
