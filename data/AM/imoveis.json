@@ -1,9 +1,9 @@
 {
  "uf": "AM",
- "data_geracao_caixa": "16/12/2026",
- "coletado_em": "17/12/2026 03:17",
+ "data_geracao_caixa": "17/12/2026",
+ "coletado_em": "18/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_AM.csv",
- "total": 119,
+ "total": 117,
  "colunas": [
   "id",
   "uf",
@@ -30,7 +30,7 @@
    "desconto": 42.0,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 324.00 de área privativa, 360.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10222108",
    "tipo": "casa",
    "geo": {
@@ -177,7 +177,7 @@
    "desconto": 40.93,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 1000.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419472110",
    "tipo": "terreno",
    "geo": {
@@ -335,27 +335,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555505776548",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "LAGO AZUL",
-   "endereco": "AVENIDA PROFESSOR PAULO GRACA, N. 1302, Apto 203, BL 90",
-   "preco": 50826.18,
-   "valor_avaliacao": 124000.0,
-   "desconto": 59.02,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 40.39 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555505776548",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -2.958359,
-    "lng": -60.0236955
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444406593435",
    "uf": "AM",
    "cidade": "MANAUS",
@@ -387,13 +366,34 @@
    "desconto": 53.04,
    "financiamento": "Não",
    "descricao": "Apartamento, 165.29 de área total, 40.39 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555521686698",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -2.958359,
     "lng": -60.0236955
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787718893232",
+   "uf": "AM",
+   "cidade": "MANAUS",
+   "bairro": "LAGO AZUL",
+   "endereco": "RUA DONA DEBLA HENRIQUES, N. 244, Apto 106, BL 05",
+   "preco": 103264.04,
+   "valor_avaliacao": 201000.0,
+   "desconto": 48.63,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 102.97 de área total, 57.67 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718893232",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -3.0608499,
+    "lng": -60.0239585
    },
    "geo_pendente": false
   },
@@ -587,27 +587,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444413083350",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "TARUMA",
-   "endereco": "RUA PRAIA CANOA QUEBRADA, N. 262, Apto 403, BL 15 ENTRADA B",
-   "preco": 91528.97,
-   "valor_avaliacao": 156000.0,
-   "desconto": 41.33,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 42.84 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444413083350",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.0071132,
-    "lng": -60.0436448
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787704427749",
    "uf": "AM",
    "cidade": "MANAUS",
@@ -660,7 +639,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 112.51 de área total, 41.46 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787704319229",
    "tipo": "apartamento",
    "geo": {
@@ -1087,27 +1066,6 @@
     "fonte": "google",
     "lat": -3.0222891,
     "lng": -60.02394340000001
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1555525984423",
-   "uf": "AM",
-   "cidade": "MANAUS",
-   "bairro": "TARUMA",
-   "endereco": "AVENIDA DONA OTILIA, N. 606, Apto 401, BL 07",
-   "preco": 168250.98,
-   "valor_avaliacao": 264000.0,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 103.73 de área total, 52.45 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555525984423",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -3.0029171,
-    "lng": -60.04228089999999
    },
    "geo_pendente": false
   },
@@ -2508,7 +2466,7 @@
    "desconto": 37.87,
    "financiamento": "Não",
    "descricao": "Comercial, 0.00 de área total, 492.77 de área privativa, 228.00 de área do terreno,  12 qto(s), varanda, WC, 8 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444411590041",
    "tipo": "comercial",
    "geo": {
