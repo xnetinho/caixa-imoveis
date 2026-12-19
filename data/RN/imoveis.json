@@ -1,9 +1,9 @@
 {
  "uf": "RN",
- "data_geracao_caixa": "17/12/2026",
- "coletado_em": "18/12/2026 03:18",
+ "data_geracao_caixa": "18/12/2026",
+ "coletado_em": "19/12/2026 03:18",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_RN.csv",
- "total": 296,
+ "total": 292,
  "colunas": [
   "id",
   "uf",
@@ -412,9 +412,30 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444408026848",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -5.3485086,
-    "lng": -36.8355721,
-    "fonte": "google"
+    "lng": -36.8355721
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444406283363",
+   "uf": "RN",
+   "cidade": "CARNAUBAIS",
+   "bairro": "CENTRO",
+   "endereco": "RUA LUIZ LUCAS DA FONSECA, N. SN,",
+   "preco": 43568.3,
+   "valor_avaliacao": 75000.0,
+   "desconto": 41.91,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 45.30 de área privativa, 144.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406283363",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.338943100000001,
+    "lng": -36.8344471
    },
    "geo_pendente": false
   },
@@ -457,27 +478,6 @@
     "fonte": "google",
     "lat": -5.593851799999999,
     "lng": -35.4089459
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555533729877",
-   "uf": "RN",
-   "cidade": "CEARA-MIRIM",
-   "bairro": "PLANALTO",
-   "endereco": "RUA HELDER DANTAS, N. 53, QD B LT 38",
-   "preco": 10444.11,
-   "valor_avaliacao": 33000.0,
-   "desconto": 68.36,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 46.94 de área privativa, 220.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555533729877",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.6541794,
-    "lng": -35.4350485
    },
    "geo_pendente": false
   },
@@ -1301,27 +1301,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444410781879",
-   "uf": "RN",
-   "cidade": "CEARA-MIRIM",
-   "bairro": "MASSARANDUBA",
-   "endereco": "RUA COMPOSITOR HEITOR VILLAS LOBO, N. 439, LOTE 725 QUADRA 18",
-   "preco": 52681.52,
-   "valor_avaliacao": 91000.0,
-   "desconto": 42.11,
-   "financiamento": "Não",
-   "descricao": "Casa, 63.54 de área total, 63.54 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410781879",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.7140456,
-    "lng": -35.36731
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444430209224",
    "uf": "RN",
    "cidade": "CEARA-MIRIM",
@@ -1332,13 +1311,34 @@
    "desconto": 42.11,
    "financiamento": "Não",
    "descricao": "Casa, 54.94 de área total, 54.94 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430209224",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.6488685,
     "lng": -35.4507405
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444436790050",
+   "uf": "RN",
+   "cidade": "CEARA-MIRIM",
+   "bairro": "MANGABEIRA",
+   "endereco": "RUA VERAO, N. 82, LT 08 QD A",
+   "preco": 48215.58,
+   "valor_avaliacao": 83000.0,
+   "desconto": 41.91,
+   "financiamento": "Não",
+   "descricao": "Casa, 47.09 de área total, 47.09 de área privativa, 200.41 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444436790050",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.6506047,
+    "lng": -35.4260885
    },
    "geo_pendente": false
   },
@@ -1404,6 +1404,42 @@
     "lng": -35.4234075
    },
    "geo_pendente": false
+  },
+  {
+   "id": "8555534155696",
+   "uf": "RN",
+   "cidade": "CEARA-MIRIM",
+   "bairro": "PLANALTO",
+   "endereco": "RUA HERMES DANTAS, N. 80, LT 34 QD G",
+   "preco": 38084.1,
+   "valor_avaliacao": 44000.0,
+   "desconto": 13.45,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 46.94 de área privativa, 220.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555534155696",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.660523299999999,
+    "lng": -35.4246833
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444413188834",
+   "uf": "RN",
+   "cidade": "CEARA-MIRIM",
+   "bairro": "MASSARANDUBA",
+   "endereco": "RUA PRINCESA MARIA BARBARA, N. 250, CASA 08",
+   "preco": 122000.0,
+   "valor_avaliacao": 122000.0,
+   "desconto": 0.0,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 58.00 de área privativa, 127.51 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444413188834",
+   "tipo": "casa"
   },
   {
    "id": "8555530794392",
@@ -1773,7 +1809,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 103.84 de área total, 72.93 de área privativa, 103.82 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435242505",
    "tipo": "casa",
    "geo": {
@@ -1794,7 +1830,7 @@
    "desconto": 42.68,
    "financiamento": "Não",
    "descricao": "Casa, 56.08 de área total, 56.08 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555514078793",
    "tipo": "casa",
    "geo": {
@@ -1836,7 +1872,7 @@
    "desconto": 42.08,
    "financiamento": "Não",
    "descricao": "Casa, 70.00 de área total, 70.00 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411001664",
    "tipo": "casa",
    "geo": {
@@ -1878,7 +1914,7 @@
    "desconto": 42.08,
    "financiamento": "Não",
    "descricao": "Casa, 59.58 de área total, 46.69 de área privativa, 64.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712477580",
    "tipo": "casa",
    "geo": {
@@ -1962,7 +1998,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Casa, 86.04 de área total, 86.04 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435648951",
    "tipo": "casa",
    "geo": {
@@ -1994,27 +2030,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444419709259",
-   "uf": "RN",
-   "cidade": "EXTREMOZ",
-   "bairro": "CARÃO",
-   "endereco": "RUA TUCUNARE, N. 62, QD 02 LT 08",
-   "preco": 97800.0,
-   "valor_avaliacao": 163000.0,
-   "desconto": 40.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 65.22 de área total, 65.22 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444419709259",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.9014451,
-    "lng": -35.2666083
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444414676800",
    "uf": "RN",
    "cidade": "EXTREMOZ",
@@ -2025,7 +2040,7 @@
    "desconto": 38.96,
    "financiamento": "Não",
    "descricao": "Casa, 81.83 de área total, 81.83 de área privativa, 204.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444414676800",
    "tipo": "casa",
    "geo": {
@@ -2718,34 +2733,13 @@
    "desconto": 68.93,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 58.62 de área privativa, 300.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410472108",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -5.9132956,
     "lng": -35.293347
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444401812040",
-   "uf": "RN",
-   "cidade": "MACAIBA",
-   "bairro": "ZONA DE EXPANSAO URB",
-   "endereco": "RUA NOSSA SENHORA DA BOA SORTE RUA PROJETADA 15, N. 18, LT 234  QD 10",
-   "preco": 26521.72,
-   "valor_avaliacao": 83800.0,
-   "desconto": 68.36,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 49.87 de área privativa, 200.84 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444401812040",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.8567493,
-    "lng": -35.3521828
    },
    "geo_pendente": false
   },
@@ -3128,6 +3122,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444410442705",
+   "uf": "RN",
+   "cidade": "MOSSORO",
+   "bairro": "SANTO ANTONIO",
+   "endereco": "RUA HORTENCIA, N. 80, LT 28 QD 10",
+   "preco": 60799.73,
+   "valor_avaliacao": 112000.0,
+   "desconto": 45.72,
+   "financiamento": "Não",
+   "descricao": "Casa, 58.60 de área total, 58.60 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410442705",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.1471975,
+    "lng": -37.341841
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444430172550",
    "uf": "RN",
    "cidade": "MOSSORO",
@@ -3369,7 +3384,7 @@
    "desconto": 42.08,
    "financiamento": "Não",
    "descricao": "Casa, 61.08 de área total, 61.08 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444416126678",
    "tipo": "casa",
    "geo": {
@@ -3453,7 +3468,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Casa, 61.59 de área total, 61.59 de área privativa, 220.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426381611",
    "tipo": "casa",
    "geo": {
@@ -3495,7 +3510,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Casa, 58.60 de área total, 58.60 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444401513042",
    "tipo": "casa",
    "geo": {
@@ -3544,27 +3559,6 @@
     "fonte": "google",
     "lat": -5.1197243,
     "lng": -37.3322489
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444438966040",
-   "uf": "RN",
-   "cidade": "MOSSORO",
-   "bairro": "SANTA JULIA",
-   "endereco": "RUA MARIA NEURACI DE SOUSA SANTOS, N. 1643, QUADRA 41 LOTE38",
-   "preco": 81964.82,
-   "valor_avaliacao": 140000.0,
-   "desconto": 41.46,
-   "financiamento": "Não",
-   "descricao": "Casa, 69.42 de área total, 69.42 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444438966040",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.1218338,
-    "lng": -37.3266568
    },
    "geo_pendente": false
   },
@@ -4031,27 +4025,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8003300228625",
-   "uf": "RN",
-   "cidade": "NATAL",
-   "bairro": "PAJUCARA",
-   "endereco": "RUA ACUDE MENDOBIM, N. 46, LT 04 QD 07",
-   "preco": 78949.56,
-   "valor_avaliacao": 134000.0,
-   "desconto": 41.09,
-   "financiamento": "Não",
-   "descricao": "Casa, 76.05 de área total, 76.05 de área privativa, 126.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8003300228625",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.7396636,
-    "lng": -35.2330815
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8555526058920",
    "uf": "RN",
    "cidade": "NATAL",
@@ -4153,27 +4126,6 @@
     "fonte": "google",
     "lat": -5.838639100000001,
     "lng": -35.2740716
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787719935206",
-   "uf": "RN",
-   "cidade": "NATAL",
-   "bairro": "PAJUCARA",
-   "endereco": "AVENIDA MOEMA TINOCO DA CUNHA LIMA, N. 885, Apto  402, BL 16",
-   "preco": 155571.51,
-   "valor_avaliacao": 214000.0,
-   "desconto": 27.31,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 68.16 de área total, 45.60 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719935206",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.7377315,
-    "lng": -35.2277131
    },
    "geo_pendente": false
   },
@@ -4472,48 +4424,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444405491507",
-   "uf": "RN",
-   "cidade": "PARNAMIRIM",
-   "bairro": "NOVA ESPERANCA",
-   "endereco": "RUA GUATEMALA, N. 330, GLEBA 20",
-   "preco": 84892.14,
-   "valor_avaliacao": 145000.0,
-   "desconto": 41.46,
-   "financiamento": "Não",
-   "descricao": "Casa, 74.33 de área total, 74.33 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444405491507",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.9406844,
-    "lng": -35.2867291
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8204400014628",
-   "uf": "RN",
-   "cidade": "PARNAMIRIM",
-   "bairro": "NOVA PARNAMIRIM",
-   "endereco": "AVENIDA AYRTON SENNA, N. 2327, Apto 303, BLOCO Q",
-   "preco": 101904.73,
-   "valor_avaliacao": 165000.0,
-   "desconto": 38.24,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 61.76 de área total, 55.89 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8204400014628",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.8963015,
-    "lng": -35.1977692
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444423989422",
    "uf": "RN",
    "cidade": "PARNAMIRIM",
@@ -4692,7 +4602,7 @@
    "desconto": 51.43,
    "financiamento": "Não",
    "descricao": "Casa, 55.90 de área total, 55.08 de área privativa, 104.80 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703519518",
    "tipo": "casa",
    "geo": {
@@ -5119,6 +5029,27 @@
     "fonte": "google",
     "lat": -5.7792374,
     "lng": -35.2956355
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8275800000780",
+   "uf": "RN",
+   "cidade": "SAO GONCALO DO AMARANTE",
+   "bairro": "REGOMOLEIRO",
+   "endereco": "RUA NOEMIA SILVA ORANE, N. SN, LT 28 DESMEMB ARUANA",
+   "preco": 47053.76,
+   "valor_avaliacao": 81000.0,
+   "desconto": 41.91,
+   "financiamento": "Não",
+   "descricao": "Casa, 61.08 de área total, 61.08 de área privativa, 210.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8275800000780",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -5.7893444,
+    "lng": -35.2955413
    },
    "geo_pendente": false
   },
@@ -5980,27 +5911,6 @@
     "fonte": "google",
     "lat": -5.7775934,
     "lng": -35.2884534
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444423536312",
-   "uf": "RN",
-   "cidade": "SAO GONCALO DO AMARANTE",
-   "bairro": "PARQUE DOS IPES",
-   "endereco": "RUA IRMA MARIA CRISTOFORA DUARTE, N. 214, CS 01 QD 09 LT 07 LOT SAO FRANCISCO",
-   "preco": 131126.46,
-   "valor_avaliacao": 117000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 64.04 de área total, 63.50 de área privativa, 155.57 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, Terraco.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444423536312",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -5.7807928,
-    "lng": -35.2955645
    },
    "geo_pendente": false
   },
