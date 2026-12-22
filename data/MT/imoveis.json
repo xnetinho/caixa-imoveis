@@ -1,9 +1,9 @@
 {
  "uf": "MT",
- "data_geracao_caixa": "18/12/2026",
- "coletado_em": "19/12/2026 03:17",
+ "data_geracao_caixa": "21/12/2026",
+ "coletado_em": "22/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_MT.csv",
- "total": 154,
+ "total": 155,
  "colunas": [
   "id",
   "uf",
@@ -427,9 +427,9 @@
    "preco": 229433.15,
    "valor_avaliacao": 360000.0,
    "desconto": 36.27,
-   "financiamento": "Sim",
+   "financiamento": "Não",
    "descricao": "Casa, 242.24 de área total, 242.24 de área privativa, 429.90 de área do terreno,  4 qto(s), varanda, a.serv, WC, 2 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555540235070",
    "tipo": "casa",
    "geo": {
@@ -912,7 +912,7 @@
    "desconto": 38.24,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 270.78 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10300071",
    "tipo": "terreno",
    "geo": {
@@ -1490,27 +1490,6 @@
    "geo_pendente": false
   },
   {
-   "id": "10315052",
-   "uf": "MT",
-   "cidade": "NOVA XAVANTINA",
-   "bairro": "SETOR NOVA BRASÍLIA",
-   "endereco": "AVENIDA ARAÉS (ANTIGA AVENIDA 01), N. 689, QD 03, LT 1 E 3",
-   "preco": 1700000.0,
-   "valor_avaliacao": 1700000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Galpão, 0.00 de área total, 996.00 de área privativa, 900.00 de área do terreno.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10315052",
-   "tipo": "galpao",
-   "geo": {
-    "fonte": "google",
-    "lat": -14.6613967,
-    "lng": -52.3513549
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "10305209",
    "uf": "MT",
    "cidade": "PARANATINGA",
@@ -1521,7 +1500,7 @@
    "desconto": 39.41,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 707.50 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10305209",
    "tipo": "terreno",
    "geo": {
@@ -1763,6 +1742,27 @@
    "geo_pendente": false
   },
   {
+   "id": "3061400003153",
+   "uf": "MT",
+   "cidade": "RONDONOPOLIS",
+   "bairro": "PARQUE SAGRADA FAMILIA",
+   "endereco": "RUA A-28- BL 03-A QD 68, Apto 402",
+   "preco": 14110.57,
+   "valor_avaliacao": 100000.0,
+   "desconto": 85.89,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 71.98 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), sacada, cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=3061400003153",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -16.4785112,
+    "lng": -54.6082378
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1444421080577",
    "uf": "MT",
    "cidade": "RONDONOPOLIS",
@@ -1855,9 +1855,9 @@
    "preco": 210313.72,
    "valor_avaliacao": 330000.0,
    "desconto": 36.27,
-   "financiamento": "Sim",
+   "financiamento": "Não",
    "descricao": "Casa, 81.95 de área total, 81.95 de área privativa, 360.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418057861",
    "tipo": "casa",
    "geo": {
@@ -1876,9 +1876,9 @@
    "preco": 414254.3,
    "valor_avaliacao": 650000.0,
    "desconto": 36.27,
-   "financiamento": "Sim",
+   "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 3000.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
+   "modalidade": "Venda Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10298830",
    "tipo": "terreno",
    "geo": {
@@ -2330,6 +2330,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444427785422",
+   "uf": "MT",
+   "cidade": "VARZEA GRANDE",
+   "bairro": "JARDIM AEROPORTO",
+   "endereco": "RUA SANTA GENOVEVA, N. SN, Apto 403, QD 09 BL A-5 SECAO II",
+   "preco": 111967.6,
+   "valor_avaliacao": 190000.0,
+   "desconto": 41.07,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 57.77 de área total, 57.77 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427785422",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -15.6183907,
+    "lng": -56.1056798
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444430302100",
    "uf": "MT",
    "cidade": "VARZEA GRANDE",
@@ -2382,7 +2403,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Casa, 50.42 de área total, 50.42 de área privativa, 180.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713982024",
    "tipo": "casa",
    "geo": {
@@ -2865,7 +2886,7 @@
    "desconto": 38.24,
    "financiamento": "Não",
    "descricao": "Casa, 50.42 de área total, 50.42 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719857582",
    "tipo": "casa",
    "geo": {
@@ -2949,7 +2970,7 @@
    "desconto": 37.06,
    "financiamento": "Não",
    "descricao": "Casa, 50.42 de área total, 50.42 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719665110",
    "tipo": "casa",
    "geo": {
