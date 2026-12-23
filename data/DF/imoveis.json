@@ -1,9 +1,9 @@
 {
  "uf": "DF",
- "data_geracao_caixa": "21/12/2026",
- "coletado_em": "22/12/2026 03:17",
+ "data_geracao_caixa": "22/12/2026",
+ "coletado_em": "23/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_DF.csv",
- "total": 88,
+ "total": 78,
  "colunas": [
   "id",
   "uf",
@@ -19,27 +19,6 @@
   "link"
  ],
  "imoveis": [
-  {
-   "id": "1444400617326",
-   "uf": "DF",
-   "cidade": "BRASILIA",
-   "bairro": "CEILANDIA NORTE",
-   "endereco": "QNN-03, N. S/N, CONJUNTO P, LT 10",
-   "preco": 361474.78,
-   "valor_avaliacao": 640000.0,
-   "desconto": 43.52,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 340.00 de área privativa, 250.00 de área do terreno, 4 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444400617326",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.8051898,
-    "lng": -48.11841949999999
-   },
-   "geo_pendente": false
-  },
   {
    "id": "8787716237478",
    "uf": "DF",
@@ -100,111 +79,6 @@
     "fonte": "google",
     "lat": -16.031069,
     "lng": -47.9875602
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444428274707",
-   "uf": "DF",
-   "cidade": "BRASILIA",
-   "bairro": "SAMAMBAIA NORTE",
-   "endereco": "QUADRA QR, N. SN, LOTE 20 CONJUNTO 2 QUADRA QR 1031",
-   "preco": 196898.25,
-   "valor_avaliacao": 334000.0,
-   "desconto": 41.05,
-   "financiamento": "Não",
-   "descricao": "Casa, 108.00 de área total, 108.00 de área privativa, 112.50 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428274707",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.8863982,
-    "lng": -48.1481879
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10278243",
-   "uf": "DF",
-   "cidade": "BRASILIA",
-   "bairro": "ASA NORTE",
-   "endereco": "SETOR SRTVN LT P, N. S/N, CJ P, LOJA SS-1",
-   "preco": 1964603.24,
-   "valor_avaliacao": 3300000.0,
-   "desconto": 40.47,
-   "financiamento": "Não",
-   "descricao": "Sala, 0.00 de área total, 600.00 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10278243",
-   "tipo": "sala",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.784567,
-    "lng": -47.889407
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10290994",
-   "uf": "DF",
-   "cidade": "BRASILIA",
-   "bairro": "TAGUATINGA SUL",
-   "endereco": "CSB 2, N. 00, LTS 1 A 4, TR B, SL 333",
-   "preco": 125569.94,
-   "valor_avaliacao": 210000.0,
-   "desconto": 40.21,
-   "financiamento": "Não",
-   "descricao": "Sala, 0.00 de área total, 32.33 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10290994",
-   "tipo": "sala",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.8362807,
-    "lng": -48.05667709999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10290995",
-   "uf": "DF",
-   "cidade": "BRASILIA",
-   "bairro": "TAGUATINGA SUL",
-   "endereco": "CSB 2, N. 00, LTS 1 A 4, TR B, SL 325",
-   "preco": 125569.94,
-   "valor_avaliacao": 210000.0,
-   "desconto": 40.21,
-   "financiamento": "Não",
-   "descricao": "Sala, 0.00 de área total, 32.33 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10290995",
-   "tipo": "sala",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.8362807,
-    "lng": -48.05667709999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10290996",
-   "uf": "DF",
-   "cidade": "BRASILIA",
-   "bairro": "TAGUATINGA SUL",
-   "endereco": "CSB 2, N. 00, LTS 1 A 4, TR B, SL 329",
-   "preco": 126765.85,
-   "valor_avaliacao": 212000.0,
-   "desconto": 40.21,
-   "financiamento": "Não",
-   "descricao": "Sala, 0.00 de área total, 32.90 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10290996",
-   "tipo": "sala",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.8362807,
-    "lng": -48.05667709999999
    },
    "geo_pendente": false
   },
@@ -289,48 +163,6 @@
     "fonte": "google",
     "lat": -16.031069,
     "lng": -47.9875602
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10290993",
-   "uf": "DF",
-   "cidade": "BRASILIA",
-   "bairro": "TAGUATINGA SUL",
-   "endereco": "CSB 2, N. 00, LTS 1 A 4, TR B, SL 327",
-   "preco": 130101.79,
-   "valor_avaliacao": 212000.0,
-   "desconto": 38.64,
-   "financiamento": "Não",
-   "descricao": "Sala, 0.00 de área total, 32.90 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10290993",
-   "tipo": "sala",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.8362807,
-    "lng": -48.05667709999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10290998",
-   "uf": "DF",
-   "cidade": "BRASILIA",
-   "bairro": "TAGUATINGA SUL",
-   "endereco": "CSB 2, N. 00, LTS 1 A 4, TR B, SL 331",
-   "preco": 128874.41,
-   "valor_avaliacao": 210000.0,
-   "desconto": 38.64,
-   "financiamento": "Não",
-   "descricao": "Sala, 0.00 de área total, 32.33 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10290998",
-   "tipo": "sala",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.8362807,
-    "lng": -48.05667709999999
    },
    "geo_pendente": false
   },
@@ -940,27 +772,6 @@
     "fonte": "google",
     "lat": -16.0216845,
     "lng": -48.062362
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10182242",
-   "uf": "DF",
-   "cidade": "GAMA",
-   "bairro": "SETOR SUL",
-   "endereco": "QUADRA 1, N. S/N, LT 18 LJ 02",
-   "preco": 426235.54,
-   "valor_avaliacao": 730000.0,
-   "desconto": 41.62,
-   "financiamento": "Não",
-   "descricao": "Loja, 0.00 de área total, 308.10 de área privativa, 156.25 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10182242",
-   "tipo": "loja",
-   "geo": {
-    "fonte": "google",
-    "lat": -16.0270651,
-    "lng": -48.0669583
    },
    "geo_pendente": false
   },
@@ -1717,27 +1528,6 @@
     "fonte": "google",
     "lat": -15.8722553,
     "lng": -48.0707972
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444418745490",
-   "uf": "DF",
-   "cidade": "TAGUATINGA",
-   "bairro": "TAGUATINGA NORTE",
-   "endereco": "QUADRA QNL 01, N. SN, Apto 309, BL D",
-   "preco": 260358.82,
-   "valor_avaliacao": 419000.0,
-   "desconto": 37.87,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 63.64 de área total, 63.64 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418745490",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.8255446,
-    "lng": -48.0549306
    },
    "geo_pendente": false
   },
