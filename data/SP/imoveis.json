@@ -1,9 +1,9 @@
 {
  "uf": "SP",
- "data_geracao_caixa": "22/12/2026",
- "coletado_em": "23/12/2026 03:18",
+ "data_geracao_caixa": "23/12/2026",
+ "coletado_em": "24/12/2026 03:18",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_SP.csv",
- "total": 3261,
+ "total": 3241,
  "colunas": [
   "id",
   "uf",
@@ -19,27 +19,6 @@
   "link"
  ],
  "imoveis": [
-  {
-   "id": "1444421729441",
-   "uf": "SP",
-   "cidade": "ADAMANTINA",
-   "bairro": "GOV MARIO COVAS",
-   "endereco": "RUA JOSE DE OLIVEIRA JUNIOR, N. 670, LT 09 QD O",
-   "preco": 133170.23,
-   "valor_avaliacao": 217000.0,
-   "desconto": 38.64,
-   "financiamento": "Não",
-   "descricao": "Casa, 116.12 de área total, 116.12 de área privativa, 224.29 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444421729441",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -21.6812514,
-    "lng": -51.0866152
-   },
-   "geo_pendente": false
-  },
   {
    "id": "1444408501866",
    "uf": "SP",
@@ -517,9 +496,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10139080",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.7538745,
-    "lng": -47.3369425,
-    "fonte": "google"
+    "lng": -47.3369425
    },
    "geo_pendente": false
   },
@@ -961,27 +940,6 @@
     "fonte": "google",
     "lat": -21.1998083,
     "lng": -50.426123
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787716113256",
-   "uf": "SP",
-   "cidade": "ARACATUBA",
-   "bairro": "CHACARAS TV",
-   "endereco": "RUA NOEL ROSA, N. 719, Apto 303, BL 05, VG 28",
-   "preco": 77456.75,
-   "valor_avaliacao": 147000.0,
-   "desconto": 47.31,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 84.65 de área total, 39.30 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716113256",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -21.1824265,
-    "lng": -50.4607045
    },
    "geo_pendente": false
   },
@@ -1868,6 +1826,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787708440782",
+   "uf": "SP",
+   "cidade": "ARARAQUARA",
+   "bairro": "CAMPOS VILLE",
+   "endereco": "RUA ARISTIDES FERNANDES, N. 485, Apto 13, BL B TR 1 1 PAV",
+   "preco": 93037.35,
+   "valor_avaliacao": 157000.0,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 87.16 de área total, 43.06 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708440782",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -21.8121252,
+    "lng": -48.19119360000001
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787712136090",
    "uf": "SP",
    "cidade": "ARARAQUARA",
@@ -2193,7 +2172,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 105.01 de área total, 47.85 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711693319",
    "tipo": "apartamento",
    "geo": {
@@ -2256,7 +2235,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 105.01 de área total, 47.85 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713313335",
    "tipo": "apartamento",
    "geo": {
@@ -2298,7 +2277,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 47.85 de área total, 47.85 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714695460",
    "tipo": "apartamento",
    "geo": {
@@ -5259,7 +5238,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Casa, 60.25 de área total, 60.25 de área privativa, 155.67 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444421883732",
    "tipo": "casa",
    "geo": {
@@ -6141,7 +6120,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Apartamento, 46.35 de área total, 41.65 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435365690",
    "tipo": "apartamento",
    "geo": {
@@ -6309,7 +6288,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 80.54 de área total, 41.85 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708430140",
    "tipo": "apartamento",
    "geo": {
@@ -6498,7 +6477,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Casa, 24.15 de área total, 24.15 de área privativa, 127.92 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426818394",
    "tipo": "casa",
    "geo": {
@@ -6841,27 +6820,6 @@
     "fonte": "google",
     "lat": -22.3194239,
     "lng": -49.01369469999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444433496542",
-   "uf": "SP",
-   "cidade": "BAURU",
-   "bairro": "CONJUNTO HABITACIONAL ISAURA PITTA GARMS",
-   "endereco": "RUA CHARLES CORREIA ALVES, N. 127, LT 12 QD 19",
-   "preco": 139015.11,
-   "valor_avaliacao": 230000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Casa, 87.84 de área total, 87.84 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433496542",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.2878859,
-    "lng": -49.0301294
    },
    "geo_pendente": false
   },
@@ -8756,23 +8714,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8787706714591",
+   "id": "8787711673822",
    "uf": "SP",
    "cidade": "BIRIGUI",
-   "bairro": "CONJUNTO HABITACIONAL PREFEITO FRANCISCO",
-   "endereco": "RUA JOAO CASTELLO, N. 123,",
-   "preco": 68787.97,
-   "valor_avaliacao": 120000.0,
-   "desconto": 42.68,
+   "bairro": "VILA GIAMPIETRO",
+   "endereco": "RUA ARMANDO DELLE, N. 78, Apto 401, PAV 4 . BL 8. VAGA 32",
+   "preco": 76464.05,
+   "valor_avaliacao": 132000.0,
+   "desconto": 42.08,
    "financiamento": "Não",
-   "descricao": "Casa, 89.18 de área total, 49.18 de área privativa, 160.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787706714591",
-   "tipo": "casa",
+   "descricao": "Apartamento, 88.28 de área total, 39.30 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711673822",
+   "tipo": "apartamento",
    "geo": {
     "fonte": "google",
-    "lat": -21.3136304,
-    "lng": -50.3682791
+    "lat": -21.2870239,
+    "lng": -50.3560084
    },
    "geo_pendente": false
   },
@@ -8850,7 +8808,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Casa, 42.48 de área total, 42.48 de área privativa, 160.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714454412",
    "tipo": "casa",
    "geo": {
@@ -9900,7 +9858,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 68.21 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424425816",
    "tipo": "casa",
    "geo": {
@@ -10243,6 +10201,27 @@
     "fonte": "google",
     "lat": -22.9535554,
     "lng": -47.1808792
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555534274741",
+   "uf": "SP",
+   "cidade": "CAMPINAS",
+   "bairro": "PARQUE DAS CONSTELACOES",
+   "endereco": "RUA JAIR LUIZ DOS SANTOS, N. 57, Apto 206, PAV 2 BL 6 VG 168",
+   "preco": 139015.11,
+   "valor_avaliacao": 230000.0,
+   "desconto": 39.56,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 57.84 de área total, 47.94 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555534274741",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -22.8663247,
+    "lng": -47.1430293
    },
    "geo_pendente": false
   },
@@ -11475,7 +11454,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Casa, 52.30 de área total, 52.30 de área privativa, 52.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708488220",
    "tipo": "casa",
    "geo": {
@@ -11496,7 +11475,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Casa, 48.03 de área total, 48.03 de área privativa, 133.20 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424993881",
    "tipo": "casa",
    "geo": {
@@ -12578,6 +12557,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787712953403",
+   "uf": "SP",
+   "cidade": "COTIA",
+   "bairro": "CENTRO (CAUCAIA DO ALTO)",
+   "endereco": "RUA JOSE MANOEL DE OLIVEIRA, N. 743, Apto 06, BL D",
+   "preco": 126322.42,
+   "valor_avaliacao": 220000.0,
+   "desconto": 42.59,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 96.73 de área total, 67.14 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712953403",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.6920077,
+    "lng": -47.027062
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8555536053998",
    "uf": "SP",
    "cidade": "COTIA",
@@ -12798,7 +12798,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 99.35 de área total, 44.33 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555525977620",
    "tipo": "apartamento",
    "geo": {
@@ -12840,7 +12840,7 @@
    "desconto": 38.96,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 128.28 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444407733283",
    "tipo": "terreno",
    "geo": {
@@ -15476,6 +15476,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444428606815",
+   "uf": "SP",
+   "cidade": "FRANCISCO MORATO",
+   "bairro": "VILA GUILHERME",
+   "endereco": "RUA ULISSES GUIMARAES, N. 2403, Apto 44, PAV 04",
+   "preco": 117860.63,
+   "valor_avaliacao": 195000.0,
+   "desconto": 39.56,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 105.73 de área total, 53.39 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428606815",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.3017784,
+    "lng": -46.72644160000001
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787705072073",
    "uf": "SP",
    "cidade": "FRANCISCO MORATO",
@@ -15518,6 +15539,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787710886636",
+   "uf": "SP",
+   "cidade": "FRANCO DA ROCHA",
+   "bairro": "JARDIM LUCIANA",
+   "endereco": "ESTRADA MUNICIPAL DOS ABREUS, N. 1051, Apto 408, BL 01",
+   "preco": 159199.17,
+   "valor_avaliacao": 260000.0,
+   "desconto": 38.77,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 166.54 de área total, 45.78 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710886636",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.318754,
+    "lng": -46.7554107
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787711297863",
    "uf": "SP",
    "cidade": "FRANCO DA ROCHA",
@@ -15549,7 +15591,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Casa, 62.20 de área total, 62.20 de área privativa, 57.84 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412683084",
    "tipo": "casa",
    "geo": {
@@ -15959,27 +16001,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444409761070",
-   "uf": "SP",
-   "cidade": "GUARACAI",
-   "bairro": "CONJUNTO HABITACIONAL SANTO ANTONIO",
-   "endereco": "RUA ANTONIO ZILLI, N. 151, LOTE 3, QUADRA C",
-   "preco": 76577.75,
-   "valor_avaliacao": 137000.0,
-   "desconto": 44.11,
-   "financiamento": "Não",
-   "descricao": "Casa, 114.61 de área total, 114.61 de área privativa, 189.54 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444409761070",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -21.0372175,
-    "lng": -51.2133601
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "10289447",
    "uf": "SP",
    "cidade": "GUARACI",
@@ -16326,7 +16347,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Casa, 316.92 de área total, 316.92 de área privativa, 300.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1600000165747",
    "tipo": "casa",
    "geo": {
@@ -17870,27 +17891,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444412984604",
-   "uf": "SP",
-   "cidade": "ILHA SOLTEIRA",
-   "bairro": "ZONA NORTE",
-   "endereco": "VIELA 100  PASSEIO BARRAS ANTIGA RUA COCAL, N. 113, LT 02 QD",
-   "preco": 125884.66,
-   "valor_avaliacao": 200000.0,
-   "desconto": 37.06,
-   "financiamento": "Não",
-   "descricao": "Casa, 152.79 de área total, 106.32 de área privativa, 169.20 de área do terreno,  2 qto(s).",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444412984604",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.4236829,
-    "lng": -51.3413676
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444430481765",
    "uf": "SP",
    "cidade": "INDAIATUBA",
@@ -18006,7 +18006,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Casa, 60.48 de área total, 60.48 de área privativa, 176.70 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424390141",
    "tipo": "casa",
    "geo": {
@@ -19634,48 +19634,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787714890522",
-   "uf": "SP",
-   "cidade": "JACAREI",
-   "bairro": "COLONIA",
-   "endereco": "AVENIDA JOAQUIM BERNARDINO DE SOUZA, N. 320, Apto 303, BL 12 VG 303",
-   "preco": 128135.66,
-   "valor_avaliacao": 212000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 93.58 de área total, 38.92 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714890522",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.3073882,
-    "lng": -45.9500909
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787715158515",
-   "uf": "SP",
-   "cidade": "JACAREI",
-   "bairro": "COLONIA",
-   "endereco": "AVENIDA JOAQUIM BERNARDINO DE SOUZA, N. 320, Apto 201, BL 07 VG 99",
-   "preco": 128135.66,
-   "valor_avaliacao": 212000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 93.58 de área total, 38.92 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715158515",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.3073882,
-    "lng": -45.9500909
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787711130225",
    "uf": "SP",
    "cidade": "JACAREI",
@@ -19714,27 +19672,6 @@
     "fonte": "google",
     "lat": -23.2905915,
     "lng": -45.9472614
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1787701305857",
-   "uf": "SP",
-   "cidade": "JACAREI",
-   "bairro": "QUATRO RIBEIROS",
-   "endereco": "AVENIDA JOAQUIM BERNARDINO DE SOUZA, N. 498, Apto 202, BL 03 VG 142",
-   "preco": 133437.74,
-   "valor_avaliacao": 212000.0,
-   "desconto": 37.06,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 87.18 de área total, 38.92 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701305857",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.3056442,
-    "lng": -45.9504695
    },
    "geo_pendente": false
   },
@@ -20337,7 +20274,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Casa, 51.81 de área total, 51.81 de área privativa, 160.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435658426",
    "tipo": "casa",
    "geo": {
@@ -21377,6 +21314,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787716557189",
+   "uf": "SP",
+   "cidade": "MARILIA",
+   "bairro": "ANTENOR BARION",
+   "endereco": "RUA PAULO ALVES DAMACENO, N. 90, Apto 303, PAV 3 BL 13 VG 98",
+   "preco": 90746.77,
+   "valor_avaliacao": 155000.0,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 39.30 de área total, 39.30 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716557189",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -22.1480574,
+    "lng": -49.9443181
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444438556829",
    "uf": "SP",
    "cidade": "MARILIA",
@@ -21471,7 +21429,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Casa, 43.85 de área total, 43.85 de área privativa, 160.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718815363",
    "tipo": "casa",
    "geo": {
@@ -21513,7 +21471,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Casa, 43.85 de área total, 43.85 de área privativa, 160.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719991246",
    "tipo": "casa",
    "geo": {
@@ -21555,7 +21513,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Casa, 43.85 de área total, 43.85 de área privativa, 160.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787721379250",
    "tipo": "casa",
    "geo": {
@@ -21576,7 +21534,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Casa, 43.85 de área total, 43.85 de área privativa, 177.67 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787721452063",
    "tipo": "casa",
    "geo": {
@@ -22931,27 +22889,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787715585375",
-   "uf": "SP",
-   "cidade": "MIRASSOL",
-   "bairro": "JARDIM LAGUNA",
-   "endereco": "RUA JOAO PAULO II, N. 2969, Apto 403, BL 11 VG 38",
-   "preco": 100741.08,
-   "valor_avaliacao": 170000.0,
-   "desconto": 40.75,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 84.34 de área total, 39.30 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715585375",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.799722,
-    "lng": -49.5008047
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444411403314",
    "uf": "SP",
    "cidade": "MIRASSOL",
@@ -23162,6 +23099,27 @@
    "geo_pendente": false
   },
   {
+   "id": "1444401084941",
+   "uf": "SP",
+   "cidade": "MOGI DAS CRUZES",
+   "bairro": "VILA REI",
+   "endereco": "RUA TENENTE AGENOR BERTINI, N. 32, LT 49A QD 03",
+   "preco": 350522.87,
+   "valor_avaliacao": 550000.0,
+   "desconto": 36.27,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 93.10 de área privativa, 145.43 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444401084941",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.5481987,
+    "lng": -46.1915597
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1444401450042",
    "uf": "SP",
    "cidade": "MOGI DAS CRUZES",
@@ -23361,7 +23319,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 87.45 de área total, 42.91 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787720416128",
    "tipo": "apartamento",
    "geo": {
@@ -23424,7 +23382,7 @@
    "desconto": 37.06,
    "financiamento": "Não",
    "descricao": "Casa, 77.10 de área total, 50.90 de área privativa, 43.20 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428447733",
    "tipo": "casa",
    "geo": {
@@ -26742,7 +26700,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Apartamento, 66.16 de área total, 47.50 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703819120",
    "tipo": "apartamento",
    "geo": {
@@ -26805,7 +26763,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Apartamento, 117.49 de área total, 45.37 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710597227",
    "tipo": "apartamento",
    "geo": {
@@ -27057,7 +27015,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 60.59 de área total, 45.37 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718084121",
    "tipo": "apartamento",
    "geo": {
@@ -27078,7 +27036,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 60.59 de área total, 45.37 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718443385",
    "tipo": "apartamento",
    "geo": {
@@ -27099,7 +27057,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 117.00 de área total, 45.37 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718594189",
    "tipo": "apartamento",
    "geo": {
@@ -27162,7 +27120,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 85.92 de área total, 45.37 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717741935",
    "tipo": "apartamento",
    "geo": {
@@ -27267,7 +27225,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Casa, 181.33 de área total, 54.42 de área privativa, 77.77 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787720996760",
    "tipo": "casa",
    "geo": {
@@ -29409,7 +29367,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Casa, 43.50 de área total, 43.50 de área privativa, 160.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787722101795",
    "tipo": "casa",
    "geo": {
@@ -30060,7 +30018,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Casa, 62.73 de área total, 54.60 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444410778452",
    "tipo": "casa",
    "geo": {
@@ -30281,23 +30239,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8444430502819",
+   "id": "8444412880521",
    "uf": "SP",
    "cidade": "PRAIA GRANDE",
-   "bairro": "MIRIM",
-   "endereco": "RUA VINTE E TRES DE MAIO, N. 1156, CS 04 PAV SUPERIOR",
-   "preco": 195325.14,
-   "valor_avaliacao": 319000.0,
+   "bairro": "JARDIM TREVO",
+   "endereco": "AVENIDA ROCHA POMBO, N. 114, CASA 04",
+   "preco": 151851.52,
+   "valor_avaliacao": 248000.0,
    "desconto": 38.77,
    "financiamento": "Não",
-   "descricao": "Casa, 58.15 de área total, 50.14 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "descricao": "Casa, 42.21 de área total, 41.10 de área privativa, 102.24 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430502819",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412880521",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -24.0254302,
-    "lng": -46.49099710000001
+    "lat": -24.0266244,
+    "lng": -46.5078339
    },
    "geo_pendente": false
   },
@@ -30501,7 +30459,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Casa, 173.27 de área total, 173.27 de área privativa, 161.25 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419357591",
    "tipo": "casa",
    "geo": {
@@ -31572,7 +31530,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Prédio, 0.00 de área total, 740.00 de área privativa, 1265.78 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10311532",
    "tipo": "predio",
    "geo": {
@@ -32097,7 +32055,7 @@
    "desconto": 41.91,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 182.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444437996906",
    "tipo": "terreno",
    "geo": {
@@ -32297,27 +32255,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787705169824",
-   "uf": "SP",
-   "cidade": "RIBEIRAO PRETO",
-   "bairro": "JARDIM HEITOR RIGON",
-   "endereco": "RUA JOSE DE ALCANTARA, N. 765, Apto 02, TR 04 BL C",
-   "preco": 71910.86,
-   "valor_avaliacao": 143000.0,
-   "desconto": 49.72,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 89.45 de área total, 43.06 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705169824",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -21.1137519,
-    "lng": -47.8184692
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8555540138544",
    "uf": "SP",
    "cidade": "RIBEIRAO PRETO",
@@ -32370,7 +32307,7 @@
    "desconto": 48.63,
    "financiamento": "Não",
    "descricao": "Apartamento, 79.93 de área total, 40.82 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713684805",
    "tipo": "apartamento",
    "geo": {
@@ -32412,7 +32349,7 @@
    "desconto": 48.15,
    "financiamento": "Não",
    "descricao": "Apartamento, 78.11 de área total, 40.31 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787702927914",
    "tipo": "apartamento",
    "geo": {
@@ -32654,6 +32591,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787708725426",
+   "uf": "SP",
+   "cidade": "RIBEIRAO PRETO",
+   "bairro": "RESERVA REAL",
+   "endereco": "RUA JOAO E GUIOMAR SOEIRA, N. 155, Apto 401, BL 61 VG 980",
+   "preco": 82872.29,
+   "valor_avaliacao": 149000.0,
+   "desconto": 44.39,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 80.32 de área total, 41.85 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708725426",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -21.1900881,
+    "lng": -47.73104420000001
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444437285538",
    "uf": "SP",
    "cidade": "RIBEIRAO PRETO",
@@ -32780,27 +32738,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444438725108",
-   "uf": "SP",
-   "cidade": "RIBEIRAO PRETO",
-   "bairro": "JARDIM JAVARI",
-   "endereco": "RUA ITAJUBA, N. 1865, Apto 31, T 02 BL D",
-   "preco": 62856.87,
-   "valor_avaliacao": 110000.0,
-   "desconto": 42.86,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 49.15 de área total, 42.96 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444438725108",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -21.1376362,
-    "lng": -47.823836
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787705766598",
    "uf": "SP",
    "cidade": "RIBEIRAO PRETO",
@@ -32839,6 +32776,27 @@
     "fonte": "google",
     "lat": -21.204259,
     "lng": -47.8310685
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787716945561",
+   "uf": "SP",
+   "cidade": "RIBEIRAO PRETO",
+   "bairro": "LAR FLORENÇA",
+   "endereco": "AVENIDA GENERAL EUCLYDES DE FIGUEIREDO, N. 1655, Apto 24, TR 8 BL B",
+   "preco": 99378.11,
+   "valor_avaliacao": 172000.0,
+   "desconto": 42.23,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 104.17 de área total, 42.81 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716945561",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -21.1108985,
+    "lng": -47.7887237
    },
    "geo_pendente": false
   },
@@ -32937,7 +32895,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Apartamento, 101.48 de área total, 43.06 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555539777148",
    "tipo": "apartamento",
    "geo": {
@@ -33189,7 +33147,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Apartamento, 89.19 de área total, 43.06 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713156817",
    "tipo": "apartamento",
    "geo": {
@@ -33504,7 +33462,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Apartamento, 80.32 de área total, 41.85 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703721546",
    "tipo": "apartamento",
    "geo": {
@@ -33914,6 +33872,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8555539811796",
+   "uf": "SP",
+   "cidade": "RIBEIRAO PRETO",
+   "bairro": "RESIDENCIAL DAS AMERICAS",
+   "endereco": "RUA RAPHAEL FRANCISCO LIPPI, N. 421, Apto 17, TORRE 5",
+   "preco": 103704.06,
+   "valor_avaliacao": 175000.0,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 95.55 de área total, 49.46 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555539811796",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -21.1327716,
+    "lng": -47.8199279
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787703386607",
    "uf": "SP",
    "cidade": "RIBEIRAO PRETO",
@@ -34008,7 +33987,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 88.70 de área total, 45.30 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715233410",
    "tipo": "apartamento",
    "geo": {
@@ -34061,27 +34040,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555536001262",
-   "uf": "SP",
-   "cidade": "RIBEIRAO PRETO",
-   "bairro": "RESIDENCIAL JEQUITIBA",
-   "endereco": "AVENIDA PROFESSORA EDUL RANGEL RABELLO, N. 405, Apto 103, BL 26 VG 382",
-   "preco": 92444.76,
-   "valor_avaliacao": 156000.0,
-   "desconto": 40.75,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 88.54 de área total, 41.85 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555536001262",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -21.2113073,
-    "lng": -47.7648736
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787722560765",
    "uf": "SP",
    "cidade": "RIBEIRAO PRETO",
@@ -34115,9 +34073,7 @@
    "descricao": "Apartamento, 43.27 de área total, 43.27 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712450622",
-   "tipo": "apartamento",
-   "geo": null,
-   "geo_pendente": true
+   "tipo": "apartamento"
   },
   {
    "id": "8787713951943",
@@ -34151,7 +34107,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 50.83 de área total, 43.27 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714306391",
    "tipo": "apartamento",
    "geo": {
@@ -34214,7 +34170,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 91.43 de área total, 43.30 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717834402",
    "tipo": "apartamento",
    "geo": {
@@ -34235,7 +34191,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 80.32 de área total, 41.85 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703000369",
    "tipo": "apartamento",
    "geo": {
@@ -34529,7 +34485,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 115.55 de área total, 41.48 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC Emp, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787721351194",
    "tipo": "apartamento",
    "geo": {
@@ -34550,7 +34506,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 91.64 de área total, 51.53 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708556764",
    "tipo": "apartamento",
    "geo": {
@@ -34578,27 +34534,6 @@
     "fonte": "google",
     "lat": -21.1829484,
     "lng": -47.86302269999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787720786910",
-   "uf": "SP",
-   "cidade": "RIBEIRAO PRETO",
-   "bairro": "VILA VIRGINIA",
-   "endereco": "RUA EUCLIDES DA CUNHA, N. 73, Apto 1803,",
-   "preco": 129948.9,
-   "valor_avaliacao": 215000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 84.73 de área total, 47.94 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787720786910",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -21.1803648,
-    "lng": -47.8259526
    },
    "geo_pendente": false
   },
@@ -34760,7 +34695,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 106.14 de área total, 40.82 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717589882",
    "tipo": "apartamento",
    "geo": {
@@ -34949,7 +34884,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Casa, 178.51 de área total, 129.90 de área privativa, 125.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444431708011",
    "tipo": "casa",
    "geo": {
@@ -34991,7 +34926,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Apartamento, 84.62 de área total, 47.86 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718465478",
    "tipo": "apartamento",
    "geo": {
@@ -35117,7 +35052,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Casa, 48.13 de área total, 48.13 de área privativa, 150.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719566960",
    "tipo": "casa",
    "geo": {
@@ -38404,27 +38339,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555538696950",
-   "uf": "SP",
-   "cidade": "SALTO",
-   "bairro": "JARDIM SANTA LUCIA",
-   "endereco": "RUA JOVINIANO DE SOUZA FREIRE, N. 211, Apto 14, BL 02",
-   "preco": 129948.9,
-   "valor_avaliacao": 215000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 113.26 de área total, 44.20 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555538696950",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.1847429,
-    "lng": -47.2850461
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8555538829888",
    "uf": "SP",
    "cidade": "SALTO",
@@ -38813,7 +38727,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 114.83 de área total, 42.21 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713071803",
    "tipo": "apartamento",
    "geo": {
@@ -38876,7 +38790,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 55.41 de área total, 48.79 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555538537097",
    "tipo": "apartamento",
    "geo": {
@@ -39317,7 +39231,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Casa, 45.62 de área total, 45.63 de área privativa, 174.57 de área do terreno,  2 qto(s), a.serv, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787721382731",
    "tipo": "casa",
    "geo": {
@@ -39828,27 +39742,6 @@
     "fonte": "google",
     "lat": -23.7113374,
     "lng": -46.50358019999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787715737760",
-   "uf": "SP",
-   "cidade": "SANTO ANDRE",
-   "bairro": "VILA PALMARES",
-   "endereco": "RUA MENDES LEAL, N. 02, Apto 409, TR 2",
-   "preco": 159199.17,
-   "valor_avaliacao": 260000.0,
-   "desconto": 38.77,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 55.49 de área total, 36.34 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Licitação Aberta",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715737760",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.6452894,
-    "lng": -46.5590436
    },
    "geo_pendente": false
   },
@@ -40647,27 +40540,6 @@
     "fonte": "google",
     "lat": -23.9483324,
     "lng": -46.3554274
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444424990922",
-   "uf": "SP",
-   "cidade": "SAO BERNARDO DO CAMPO",
-   "bairro": "RUDGE RAMOS",
-   "endereco": "RUA ERNESTO AUGUSTO CLETO, N. 349, LT 240 QD K",
-   "preco": 758446.91,
-   "valor_avaliacao": 1190067.3,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Casa, 197.50 de área total, 208.63 de área privativa, 265.20 de área do terreno,  3 qto(s), a.serv, WC, WC Emp, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444424990922",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.6649453,
-    "lng": -46.56521110000001
    },
    "geo_pendente": false
   },
@@ -42257,7 +42129,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Casa, 49.69 de área total, 49.69 de área privativa, 162.64 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444431968579",
    "tipo": "casa",
    "geo": {
@@ -42478,27 +42350,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787713537870",
-   "uf": "SP",
-   "cidade": "SAO JOSE DO RIO PRETO",
-   "bairro": "BOA VISTA",
-   "endereco": "RUA GERALDO FERNANDES, N. 651, Apto 104, BL 16 VG 254",
-   "preco": 97778.11,
-   "valor_avaliacao": 165000.0,
-   "desconto": 40.75,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 90.28 de área total, 39.30 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713537870",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.7791241,
-    "lng": -49.3911886
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787713702650",
    "uf": "SP",
    "cidade": "SAO JOSE DO RIO PRETO",
@@ -42572,7 +42423,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 85.79 de área total, 39.30 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718085306",
    "tipo": "apartamento",
    "geo": {
@@ -42621,27 +42472,6 @@
     "fonte": "google",
     "lat": -20.8496596,
     "lng": -49.3423284
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8444425879152",
-   "uf": "SP",
-   "cidade": "SAO JOSE DO RIO PRETO",
-   "bairro": "JARDIM SANTA ROSA II",
-   "endereco": "RUA EGILDO VESCIO, N. 215, Apto 121,",
-   "preco": 129677.52,
-   "valor_avaliacao": 214551.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 49.51 de área total, 49.51 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444425879152",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.785419,
-    "lng": -49.367403
    },
    "geo_pendente": false
   },
@@ -42709,27 +42539,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787712339420",
-   "uf": "SP",
-   "cidade": "SAO JOSE DO RIO PRETO",
-   "bairro": "LOTEAMENTO RESIDENCIAL MARIA ADELIA",
-   "endereco": "RUA SANTINA FERREIRA CRUZ (ANTIGA RUA PROJETADA 1), N. 302, Apto 32, TORRE 09 BL D",
-   "preco": 120882.7,
-   "valor_avaliacao": 200000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 91.05 de área total, 43.06 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712339420",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.8267077,
-    "lng": -49.350252
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787714120069",
    "uf": "SP",
    "cidade": "SAO JOSE DO RIO PRETO",
@@ -42782,7 +42591,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 91.05 de área total, 43.06 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717739647",
    "tipo": "apartamento",
    "geo": {
@@ -45271,27 +45080,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555538031169",
-   "uf": "SP",
-   "cidade": "SAO PAULO",
-   "bairro": "CHACARA BUSSOCABA",
-   "endereco": "RUA KENKITI SHIMOMOTO, N. 1382, Apto 22, BL 06",
-   "preco": 103111.46,
-   "valor_avaliacao": 174000.0,
-   "desconto": 40.75,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 0.00 de área total, 38.72 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555538031169",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.5745055,
-    "lng": -46.7836782
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787713033588",
    "uf": "SP",
    "cidade": "SAO PAULO",
@@ -45512,7 +45300,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 59.28 de área total, 40.20 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712162848",
    "tipo": "apartamento",
    "geo": {
@@ -45565,69 +45353,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787715919680",
-   "uf": "SP",
-   "cidade": "SAO PAULO",
-   "bairro": "DIST DE ITAQUERA",
-   "endereco": "AVENIDA ADELIA CHOHFI, N. 615, Apto 106, HIS2",
-   "preco": 140994.3,
-   "valor_avaliacao": 233274.57,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 45.41 de área total, 33.48 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715919680",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.6177821,
-    "lng": -46.4768808
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787716876373",
-   "uf": "SP",
-   "cidade": "SAO PAULO",
-   "bairro": "38°SUBD VILA MATILDE",
-   "endereco": "AVENIDA ARICANDUVA, N. 1771, Apto 006, BL 01 SUBCOND 01 ADAPTAVEL PNE HIS1",
-   "preco": 139619.52,
-   "valor_avaliacao": 231000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 49.95 de área total, 32.89 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716876373",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.5416995,
-    "lng": -46.53419239999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787717034686",
-   "uf": "SP",
-   "cidade": "SAO PAULO",
-   "bairro": "DISTRITO DE ITAQUERA",
-   "endereco": "RUA GOIATA, N. 232, Apto 706, T 02",
-   "preco": 138048.04,
-   "valor_avaliacao": 228400.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 58.18 de área total, 41.16 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717034686",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.5331084,
-    "lng": -46.4371933
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787717097505",
    "uf": "SP",
    "cidade": "SAO PAULO",
@@ -45659,7 +45384,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 50.76 de área total, 31.42 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717823923",
    "tipo": "apartamento",
    "geo": {
@@ -45680,7 +45405,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 51.15 de área total, 31.66 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718188237",
    "tipo": "apartamento",
    "geo": {
@@ -45785,7 +45510,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 60.97 de área total, 40.23 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787702702939",
    "tipo": "apartamento",
    "geo": {
@@ -45890,7 +45615,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 78.17 de área total, 44.17 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712302178",
    "tipo": "apartamento",
    "geo": {
@@ -45974,7 +45699,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 47.55 de área total, 32.39 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716825000",
    "tipo": "apartamento",
    "geo": {
@@ -46247,7 +45972,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 78.85 de área total, 38.69 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714274635",
    "tipo": "apartamento",
    "geo": {
@@ -46333,27 +46058,6 @@
    "descricao": "Apartamento, 50.76 de área total, 31.42 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Licitação Aberta",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716791920",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.5796205,
-    "lng": -46.7799335
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787717389425",
-   "uf": "SP",
-   "cidade": "SAO PAULO",
-   "bairro": "JARDIM GILDA MARIA",
-   "endereco": "RUA MARCO GIANNINI, N. 240, Apto 9, BLOCO 02",
-   "preco": 129948.9,
-   "valor_avaliacao": 215000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 51.15 de área total, 31.66 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717389425",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -46846,6 +46550,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787717969715",
+   "uf": "SP",
+   "cidade": "SAO PAULO",
+   "bairro": "VILA EMA",
+   "endereco": "AVENIDA VILA EMA, N. 2208, Apto 1302, HIS",
+   "preco": 139015.11,
+   "valor_avaliacao": 230000.0,
+   "desconto": 39.56,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 39.90 de área total, 28.64 de área privativa, 0.00 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717969715",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.5814318,
+    "lng": -46.5548695
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787717831608",
    "uf": "SP",
    "cidade": "SAO PAULO",
@@ -47045,7 +46770,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Apartamento, 35.10 de área total, 28.64 de área privativa, 0.00 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714401718",
    "tipo": "apartamento",
    "geo": {
@@ -47066,7 +46791,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Apartamento, 54.74 de área total, 37.38 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715332841",
    "tipo": "apartamento",
    "geo": {
@@ -47087,34 +46812,13 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Apartamento, 50.01 de área total, 32.75 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715636751",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -23.5972561,
     "lng": -46.7514678
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787716719278",
-   "uf": "SP",
-   "cidade": "SAO PAULO",
-   "bairro": "13 SUBDISTRITO BUTAN",
-   "endereco": "AVENIDA ALEXANDRE MACKENZIE, N. 443, Apto 13, SUBCOND 02 T 02 BL C HIS2",
-   "preco": 156137.65,
-   "valor_avaliacao": 255000.0,
-   "desconto": 38.77,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 55.11 de área total, 37.67 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716719278",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.4659751,
-    "lng": -46.63416400000001
    },
    "geo_pendente": false
   },
@@ -47129,34 +46833,13 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Apartamento, 49.70 de área total, 33.19 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718020085",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -23.6807973,
     "lng": -46.7062231
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787723076646",
-   "uf": "SP",
-   "cidade": "SAO PAULO",
-   "bairro": "DIST DE ITAQUERA",
-   "endereco": "AVENIDA PIRES DO RIO, N. 4615, Apto 98, T 03",
-   "preco": 244921.8,
-   "valor_avaliacao": 400000.0,
-   "desconto": 38.77,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 100.69 de área total, 54.00 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787723076646",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.5330003,
-    "lng": -46.4537262
    },
    "geo_pendente": false
   },
@@ -47654,7 +47337,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Apartamento, 53.01 de área total, 40.00 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719843980",
    "tipo": "apartamento",
    "geo": {
@@ -47822,7 +47505,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Apartamento, 44.52 de área total, 35.18 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714453319",
    "tipo": "apartamento",
    "geo": {
@@ -48095,34 +47778,13 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Apartamento, 49.65 de área total, 34.70 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713893641",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
     "lat": -23.5548806,
     "lng": -46.612035
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787714479946",
-   "uf": "SP",
-   "cidade": "SAO PAULO",
-   "bairro": "MOOCA",
-   "endereco": "AVENIDA PRESIDENTE WILSON, N. 84, Apto 908, T 01 HIS2",
-   "preco": 200722.61,
-   "valor_avaliacao": 327815.01,
-   "desconto": 38.77,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 50.14 de área total, 35.22 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714479946",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.5552184,
-    "lng": -46.6115033
    },
    "geo_pendente": false
   },
@@ -48358,6 +48020,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787719932070",
+   "uf": "SP",
+   "cidade": "SAO PAULO",
+   "bairro": "VILA INDEPENDENCIA",
+   "endereco": "AVENIDA PRESIDENTE WILSON, N. 4200, Apto 101, TORRE  B",
+   "preco": 188340.72,
+   "valor_avaliacao": 307593.23,
+   "desconto": 38.77,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 62.46 de área total, 37.47 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719932070",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.5887448,
+    "lng": -46.59521789999999
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787715630915",
    "uf": "SP",
    "cidade": "SAO PAULO",
@@ -48494,7 +48177,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Apartamento, 40.11 de área total, 28.74 de área privativa, 0.00 de área do terreno,  1 qto(s), WC, cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711976710",
    "tipo": "apartamento",
    "geo": {
@@ -48746,7 +48429,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Apartamento, 113.95 de área total, 54.38 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555533966293",
    "tipo": "apartamento",
    "geo": {
@@ -48809,7 +48492,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Apartamento, 122.39 de área total, 57.05 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8116603001579",
    "tipo": "apartamento",
    "geo": {
@@ -48893,7 +48576,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Casa, 115.72 de área total, 115.72 de área privativa, 83.11 de área do terreno,  3 qto(s).",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444420711018",
    "tipo": "casa",
    "geo": {
@@ -48914,7 +48597,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Apartamento, 0.00 de área total, 21.77 de área privativa, 0.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444415176363",
    "tipo": "apartamento",
    "geo": {
@@ -49177,6 +48860,27 @@
    "geo_pendente": false
   },
   {
+   "id": "1444414342138",
+   "uf": "SP",
+   "cidade": "SAO PAULO",
+   "bairro": "MOOCA",
+   "endereco": "RUA JOAO ANTONIO DE OLIVEIRA, N. 1228, Apto 132, T 03 ED AVANTI",
+   "preco": 822135.45,
+   "valor_avaliacao": 1290000.0,
+   "desconto": 36.27,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 225.14 de área total, 121.60 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444414342138",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.5633851,
+    "lng": -46.6034029
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1444420087853",
    "uf": "SP",
    "cidade": "SAO PAULO",
@@ -49187,34 +48891,13 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Casa, 180.00 de área total, 180.00 de área privativa, 300.00 de área do terreno, 4 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444420087853",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -23.5033465,
     "lng": -46.4983393
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1787702278683",
-   "uf": "SP",
-   "cidade": "SAO PAULO",
-   "bairro": "LAPA DE BAIXO",
-   "endereco": "RUA ANTONIO FIDELIS, N. 353, Apto 1803, T 03 HMP",
-   "preco": 205215.2,
-   "valor_avaliacao": 322000.0,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 53.82 de área total, 36.60 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787702278683",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.5141979,
-    "lng": -46.7046858
    },
    "geo_pendente": false
   },
@@ -62165,7 +61848,7 @@
    "desconto": 37.06,
    "financiamento": "Não",
    "descricao": "Apartamento, 62.13 de área total, 53.06 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555534596480",
    "tipo": "apartamento",
    "geo": {
@@ -64003,27 +63686,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1787702677901",
-   "uf": "SP",
-   "cidade": "SUMARE",
-   "bairro": "SUMARE",
-   "endereco": "RUA OSCAR PIRES DE ASSIS, N. 64, Apto 402, TIPO 01 T 02",
-   "preco": 189845.06,
-   "valor_avaliacao": 297882.95,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 144.11 de área total, 51.47 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787702677901",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.80435,
-    "lng": -47.2847428
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "10300588",
    "uf": "SP",
    "cidade": "SUMARE",
@@ -64601,7 +64263,7 @@
    "desconto": 41.07,
    "financiamento": "Não",
    "descricao": "Apartamento, 105.79 de área total, 40.82 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713627534",
    "tipo": "apartamento",
    "geo": {
@@ -66159,9 +65821,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444429419938",
    "tipo": "terreno",
    "geo": {
+    "fonte": "google",
     "lat": -22.38991,
-    "lng": -51.28839079999999,
-    "fonte": "google"
+    "lng": -51.28839079999999
    },
    "geo_pendente": false
   },
@@ -66288,27 +65950,6 @@
     "fonte": "google",
     "lat": -23.3238748,
     "lng": -47.7732608
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787717578562",
-   "uf": "SP",
-   "cidade": "TATUI",
-   "bairro": "CENTRO",
-   "endereco": "AVENIDA WILMA POTOMATI, N. 1155, Apto 401, BL 16",
-   "preco": 119673.87,
-   "valor_avaliacao": 198000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 132.46 de área total, 45.24 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s).",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717578562",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.3458566,
-    "lng": -47.8181135
    },
    "geo_pendente": false
   },
@@ -67625,7 +67266,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Apartamento, 52.70 de área total, 52.70 de área privativa, 0.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444408201374",
    "tipo": "apartamento",
    "geo": {
@@ -67804,27 +67445,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8555534802411",
-   "uf": "SP",
-   "cidade": "VARZEA PAULISTA",
-   "bairro": "VILA TUPI",
-   "endereco": "AVENIDA BERTIOGA, N. 1345, Apto 15, BL A",
-   "preco": 169608.35,
-   "valor_avaliacao": 277000.0,
-   "desconto": 38.77,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 91.23 de área total, 46.47 de área privativa, 0.00 de área do terreno,  1 qto(s), 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555534802411",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.2243147,
-    "lng": -46.84176009999999
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444410142124",
    "uf": "SP",
    "cidade": "VARZEA PAULISTA",
@@ -67877,7 +67497,7 @@
    "desconto": 42.59,
    "financiamento": "Não",
    "descricao": "Apartamento, 90.99 de área total, 41.35 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711029729",
    "tipo": "apartamento",
    "geo": {
@@ -68339,7 +67959,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Apartamento, 86.62 de área total, 40.47 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711888861",
    "tipo": "apartamento",
    "geo": {
@@ -68360,50 +67980,8 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Casa, 43.85 de área total, 43.85 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718838967",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.4182055,
-    "lng": -49.976268
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787721557400",
-   "uf": "SP",
-   "cidade": "VOTUPORANGA",
-   "bairro": "PARQUE ESPLANADA",
-   "endereco": "RUA 11, N. 4427, LT 34 QD 12",
-   "preco": 103704.06,
-   "valor_avaliacao": 175000.0,
-   "desconto": 40.75,
-   "financiamento": "Não",
-   "descricao": "Casa, 43.85 de área total, 43.85 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787721557400",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -20.3898424,
-    "lng": -49.9415294
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787722056625",
-   "uf": "SP",
-   "cidade": "VOTUPORANGA",
-   "bairro": "PARQUE ESPLANADA",
-   "endereco": "RUA 15, N. 2424, LT 19 QD 02",
-   "preco": 103704.06,
-   "valor_avaliacao": 175000.0,
-   "desconto": 40.75,
-   "financiamento": "Não",
-   "descricao": "Casa, 43.85 de área total, 43.85 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787722056625",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
