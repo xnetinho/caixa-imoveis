@@ -1,7 +1,7 @@
 {
  "uf": "MT",
- "data_geracao_caixa": "23/12/2026",
- "coletado_em": "24/12/2026 03:17",
+ "data_geracao_caixa": "24/12/2026",
+ "coletado_em": "25/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_MT.csv",
  "total": 138,
  "colunas": [
@@ -345,7 +345,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Casa, 242.24 de área total, 242.24 de área privativa, 429.90 de área do terreno,  4 qto(s), varanda, a.serv, WC, 2 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555540235070",
    "tipo": "casa",
    "geo": {
@@ -499,6 +499,27 @@
     "fonte": "google",
     "lat": -15.5891183,
     "lng": -56.0852434
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787710387060",
+   "uf": "MT",
+   "cidade": "CUIABA",
+   "bairro": "COND TUIUIU",
+   "endereco": "AVENIDA D, N. SN, CS 457, QD 19",
+   "preco": 131384.38,
+   "valor_avaliacao": 235000.0,
+   "desconto": 44.1,
+   "financiamento": "Não",
+   "descricao": "Casa, 51.02 de área total, 51.02 de área privativa, 135.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710387060",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -15.690607,
+    "lng": -56.0265589
    },
    "geo_pendente": false
   },
@@ -786,7 +807,7 @@
    "desconto": 38.24,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 270.78 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10300071",
    "tipo": "terreno",
    "geo": {
@@ -1668,7 +1689,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Casa, 81.95 de área total, 81.95 de área privativa, 360.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418057861",
    "tipo": "casa",
    "geo": {
@@ -1689,7 +1710,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 3000.00 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10298830",
    "tipo": "terreno",
    "geo": {
@@ -2029,9 +2050,30 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444400834201",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -15.6578085,
-    "lng": -56.1651703,
-    "fonte": "google"
+    "lng": -56.1651703
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787701986305",
+   "uf": "MT",
+   "cidade": "VARZEA GRANDE",
+   "bairro": "ALAMEDA",
+   "endereco": "ALAMEDA JULIO MULLER, N. SN, Apto 203, BL 25 PAV 02 LT 03 QD 174 VG 457",
+   "preco": 117709.53,
+   "valor_avaliacao": 205000.0,
+   "desconto": 42.59,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 39.96 de área total, 39.96 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787701986305",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -15.6256457,
+    "lng": -56.0957909
    },
    "geo_pendente": false
   },
@@ -2067,7 +2109,7 @@
    "desconto": 41.07,
    "financiamento": "Não",
    "descricao": "Apartamento, 57.77 de área total, 57.77 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427785422",
    "tipo": "apartamento",
    "geo": {
@@ -2095,27 +2137,6 @@
     "fonte": "google",
     "lat": -15.6457801,
     "lng": -56.2091237
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787713982024",
-   "uf": "MT",
-   "cidade": "VARZEA GRANDE",
-   "bairro": "JARDIM OURO VERDE",
-   "endereco": "RUA 72, N. SN, QD 111 ÁREA 08A",
-   "preco": 123904.77,
-   "valor_avaliacao": 205000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Casa, 50.42 de área total, 50.42 de área privativa, 180.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713982024",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.6859193,
-    "lng": -56.1616623
    },
    "geo_pendente": false
   },
@@ -2473,27 +2494,6 @@
     "fonte": "google",
     "lat": -15.6613504,
     "lng": -56.1510854
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787719352421",
-   "uf": "MT",
-   "cidade": "VARZEA GRANDE",
-   "bairro": "NOVO MUNDO",
-   "endereco": "AVENIDA PERU, N. SN, AREA B8 QUADRA 11",
-   "preco": 100669.52,
-   "valor_avaliacao": 163000.0,
-   "desconto": 38.24,
-   "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 50.42 de área privativa, 180.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719352421",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -15.6562664,
-    "lng": -56.1998076
    },
    "geo_pendente": false
   },
