@@ -1,9 +1,9 @@
 {
  "uf": "SP",
- "data_geracao_caixa": "28/12/2026",
- "coletado_em": "29/12/2026 03:18",
+ "data_geracao_caixa": "29/12/2026",
+ "coletado_em": "30/12/2026 03:18",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_SP.csv",
- "total": 3375,
+ "total": 3380,
  "colunas": [
   "id",
   "uf",
@@ -160,9 +160,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787707525296",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -21.669814,
-    "lng": -51.0596971,
-    "fonte": "google"
+    "lng": -51.0596971
    },
    "geo_pendente": false
   },
@@ -664,9 +664,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444413284789",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.7231271,
-    "lng": -47.3340361,
-    "fonte": "google"
+    "lng": -47.3340361
    },
    "geo_pendente": false
   },
@@ -961,6 +961,27 @@
     "fonte": "google",
     "lat": -21.1998083,
     "lng": -50.426123
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787716113256",
+   "uf": "SP",
+   "cidade": "ARACATUBA",
+   "bairro": "CHACARAS TV",
+   "endereco": "RUA NOEL ROSA, N. 719, Apto 303, BL 05, VG 28",
+   "preco": 75305.17,
+   "valor_avaliacao": 147000.0,
+   "desconto": 48.78,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 84.65 de área total, 39.30 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716113256",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -21.1824265,
+    "lng": -50.4607045
    },
    "geo_pendente": false
   },
@@ -1378,9 +1399,30 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555537278306",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -21.175183,
-    "lng": -50.449631,
-    "fonte": "google"
+    "lng": -50.449631
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1444418542220",
+   "uf": "SP",
+   "cidade": "ARACOIABA DA SERRA",
+   "bairro": "RIO VERDE",
+   "endereco": "RUA ROXINHO, N. SN, LT 12 QD R",
+   "preco": 694486.29,
+   "valor_avaliacao": 1229605.06,
+   "desconto": 43.52,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 1000.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418542220",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.4781852,
+    "lng": -47.5617886
    },
    "geo_pendente": false
   },
@@ -1836,7 +1878,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 87.16 de área total, 43.06 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708440782",
    "tipo": "apartamento",
    "geo": {
@@ -3478,9 +3520,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713303143",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -21.7955395,
-    "lng": -48.1560272,
-    "fonte": "google"
+    "lng": -48.1560272
    },
    "geo_pendente": false
   },
@@ -3730,9 +3772,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555540176543",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -21.8393843,
-    "lng": -48.1422624,
-    "fonte": "google"
+    "lng": -48.1422624
    },
    "geo_pendente": false
   },
@@ -4150,9 +4192,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717738063",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -21.7257956,
-    "lng": -48.1636444,
-    "fonte": "google"
+    "lng": -48.1636444
    },
    "geo_pendente": false
   },
@@ -4321,27 +4363,6 @@
     "fonte": "google",
     "lat": -22.3827271,
     "lng": -47.3915946
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555538321523",
-   "uf": "SP",
-   "cidade": "ARARAS",
-   "bairro": "JARDIM JOSE OMETTO II",
-   "endereco": "AVENIDA AUGUSTA VIOLA DA COSTA, N. 896, Apto 403, BLOCO46",
-   "preco": 77043.32,
-   "valor_avaliacao": 133000.0,
-   "desconto": 42.08,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 94.64 de área total, 41.85 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555538321523",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.3612353,
-    "lng": -47.344007
    },
    "geo_pendente": false
   },
@@ -4570,9 +4591,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708436670",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.3681636,
-    "lng": -47.3640242,
-    "fonte": "google"
+    "lng": -47.3640242
    },
    "geo_pendente": false
   },
@@ -5144,6 +5165,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444428178295",
+   "uf": "SP",
+   "cidade": "BADY BASSITT",
+   "bairro": "BADY BASSIT",
+   "endereco": "RUA ORLANDO ROSSI, N. 205, LT 28 QD G, ANTIGA RUA PROJETADA 04",
+   "preco": 104827.96,
+   "valor_avaliacao": 187500.0,
+   "desconto": 44.1,
+   "financiamento": "Não",
+   "descricao": "Terreno, 45.00 de área total, 0.00 de área privativa, 160.00 de área do terreno,  1 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428178295",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.9291085,
+    "lng": -49.44739149999999
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787715659395",
    "uf": "SP",
    "cidade": "BADY BASSITT",
@@ -5284,9 +5326,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713186163",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -20.9274923,
-    "lng": -49.4603761,
-    "fonte": "google"
+    "lng": -49.4603761
    },
    "geo_pendente": false
   },
@@ -5410,9 +5452,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10008453",
    "tipo": "comercial",
    "geo": {
+    "fonte": "google",
     "lat": -22.4882991,
-    "lng": -48.5506043,
-    "fonte": "google"
+    "lng": -48.5506043
    },
    "geo_pendente": false
   },
@@ -5515,9 +5557,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444424492157",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -20.5239804,
-    "lng": -48.5648863,
-    "fonte": "google"
+    "lng": -48.5648863
    },
    "geo_pendente": false
   },
@@ -5725,9 +5767,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444400406600",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.5108582,
-    "lng": -46.8935947,
-    "fonte": "google"
+    "lng": -46.8935947
    },
    "geo_pendente": false
   },
@@ -5795,23 +5837,23 @@
    "geo_pendente": false
   },
   {
-   "id": "8444433585375",
+   "id": "1444420493592",
    "uf": "SP",
    "cidade": "BATATAIS",
-   "bairro": "LT  NOVA ALVORADA",
-   "endereco": "RUA LUIZ TASSINARI, N. 88, LT 27 QD 04",
-   "preco": 215531.18,
-   "valor_avaliacao": 352000.0,
-   "desconto": 38.77,
+   "bairro": "CENTRO",
+   "endereco": "RUA CARLOS GOMES, N. 455,",
+   "preco": 492819.48,
+   "valor_avaliacao": 1241704.39,
+   "desconto": 60.32,
    "financiamento": "Não",
-   "descricao": "Casa, 143.74 de área total, 143.74 de área privativa, 160.00 de área do terreno,  4 qto(s), a.serv, WC, 1 sala(s), 1 lavabo(s), cozinha, Terraco, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433585375",
+   "descricao": "Casa, 0.00 de área total, 315.04 de área privativa, 476.40 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444420493592",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -20.9062531,
-    "lng": -47.573752
+    "lat": -20.8931322,
+    "lng": -47.58232049999999
    },
    "geo_pendente": false
   },
@@ -6404,27 +6446,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787703854716",
-   "uf": "SP",
-   "cidade": "BAURU",
-   "bairro": "JARDIM ALVORADA",
-   "endereco": "RUA OLAVO MOURA QUADRA, N. 10-20, Apto 502, PAV 05 BL 10 VG 127",
-   "preco": 100741.08,
-   "valor_avaliacao": 170000.0,
-   "desconto": 40.75,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 93.04 de área total, 41.85 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703854716",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.3143097,
-    "lng": -49.0848926
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787708430140",
    "uf": "SP",
    "cidade": "BAURU",
@@ -6463,27 +6484,6 @@
     "fonte": "google",
     "lat": -22.3191641,
     "lng": -49.0137969
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787717632613",
-   "uf": "SP",
-   "cidade": "BAURU",
-   "bairro": "JARDIM COUNTRY CLUB",
-   "endereco": "RUA AUGUSTO PAULO LIMA, N. 1-166, Apto 502, BL 06",
-   "preco": 97778.11,
-   "valor_avaliacao": 165000.0,
-   "desconto": 40.75,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 81.95 de área total, 39.30 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717632613",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.3194852,
-    "lng": -49.0133544
    },
    "geo_pendente": false
   },
@@ -7237,9 +7237,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435738357",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.2883868,
-    "lng": -49.0729415,
-    "fonte": "google"
+    "lng": -49.0729415
    },
    "geo_pendente": false
   },
@@ -7594,9 +7594,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444430026715",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.339074,
-    "lng": -49.03801929999999,
-    "fonte": "google"
+    "lng": -49.03801929999999
    },
    "geo_pendente": false
   },
@@ -7846,9 +7846,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444439722161",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.2991861,
-    "lng": -49.0329969,
-    "fonte": "google"
+    "lng": -49.0329969
    },
    "geo_pendente": false
   },
@@ -8035,9 +8035,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719235352",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.3451124,
-    "lng": -49.1154014,
-    "fonte": "google"
+    "lng": -49.1154014
    },
    "geo_pendente": false
   },
@@ -8875,9 +8875,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417093471",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -20.9131966,
-    "lng": -48.5042067,
-    "fonte": "google"
+    "lng": -48.5042067
    },
    "geo_pendente": false
   },
@@ -8941,27 +8941,6 @@
     "fonte": "google",
     "lat": -21.247725,
     "lng": -50.30861489999999
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787711673822",
-   "uf": "SP",
-   "cidade": "BIRIGUI",
-   "bairro": "VILA GIAMPIETRO",
-   "endereco": "RUA ARMANDO DELLE, N. 78, Apto 401, PAV 4 . BL 8. VAGA 32",
-   "preco": 76464.05,
-   "valor_avaliacao": 132000.0,
-   "desconto": 42.08,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 88.28 de área total, 39.30 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711673822",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -21.2870239,
-    "lng": -50.3560084
    },
    "geo_pendente": false
   },
@@ -10425,7 +10404,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 57.84 de área total, 47.94 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555534274741",
    "tipo": "apartamento",
    "geo": {
@@ -10744,9 +10723,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555537400039",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.895132,
-    "lng": -47.1517918,
-    "fonte": "google"
+    "lng": -47.1517918
    },
    "geo_pendente": false
   },
@@ -11332,9 +11311,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715495635",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.8997564,
-    "lng": -47.0257532,
-    "fonte": "google"
+    "lng": -47.0257532
    },
    "geo_pendente": false
   },
@@ -11479,9 +11458,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555526603871",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.9562507,
-    "lng": -47.0581149,
-    "fonte": "google"
+    "lng": -47.0581149
    },
    "geo_pendente": false
   },
@@ -12840,7 +12819,7 @@
    "desconto": 42.59,
    "financiamento": "Não",
    "descricao": "Apartamento, 96.73 de área total, 67.14 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712953403",
    "tipo": "apartamento",
    "geo": {
@@ -15469,9 +15448,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426260903",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -20.5483574,
-    "lng": -47.3529473,
-    "fonte": "google"
+    "lng": -47.3529473
    },
    "geo_pendente": false
   },
@@ -15759,7 +15738,7 @@
    "desconto": 39.56,
    "financiamento": "Não",
    "descricao": "Apartamento, 105.73 de área total, 53.39 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428606815",
    "tipo": "apartamento",
    "geo": {
@@ -15822,7 +15801,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Apartamento, 166.54 de área total, 45.78 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710886636",
    "tipo": "apartamento",
    "geo": {
@@ -15910,9 +15889,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712123958",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.316234,
-    "lng": -46.7246493,
-    "fonte": "google"
+    "lng": -46.7246493
    },
    "geo_pendente": false
   },
@@ -16102,6 +16081,27 @@
     "fonte": "google",
     "lat": -20.7931879,
     "lng": -50.1970555
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "10208908",
+   "uf": "SP",
+   "cidade": "GLICERIO",
+   "bairro": "CENTRO",
+   "endereco": "AVENIDA ADOLPHO HECHT JUNIOR, N. 00, ÁREA 01,ESQ RUA JOÃO ANTÔNIO DE CASTIL",
+   "preco": 309938.96,
+   "valor_avaliacao": 1127995.5,
+   "desconto": 72.53,
+   "financiamento": "Não",
+   "descricao": "Galpão, 0.00 de área total, 891.95 de área privativa, 986.85 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10208908",
+   "tipo": "galpao",
+   "geo": {
+    "fonte": "google",
+    "lat": -21.3775873,
+    "lng": -50.2118862
    },
    "geo_pendente": false
   },
@@ -17548,9 +17548,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716746844",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.9027802,
-    "lng": -47.1687547,
-    "fonte": "google"
+    "lng": -47.1687547
    },
    "geo_pendente": false
   },
@@ -17716,9 +17716,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555537993501",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.8656239,
-    "lng": -47.2039669,
-    "fonte": "google"
+    "lng": -47.2039669
    },
    "geo_pendente": false
   },
@@ -17884,9 +17884,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787720051049",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.8837231,
-    "lng": -47.21169,
-    "fonte": "google"
+    "lng": -47.21169
    },
    "geo_pendente": false
   },
@@ -18073,9 +18073,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787720036937",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.8837231,
-    "lng": -47.21169,
-    "fonte": "google"
+    "lng": -47.21169
    },
    "geo_pendente": false
   },
@@ -18913,9 +18913,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717339371",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.5798527,
-    "lng": -48.09453569999999,
-    "fonte": "google"
+    "lng": -48.09453569999999
    },
    "geo_pendente": false
   },
@@ -19291,9 +19291,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411149823",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.4433547,
-    "lng": -46.3793723,
-    "fonte": "google"
+    "lng": -46.3793723
    },
    "geo_pendente": false
   },
@@ -19333,9 +19333,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709510474",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.4586722,
-    "lng": -46.3748635,
-    "fonte": "google"
+    "lng": -46.3748635
    },
    "geo_pendente": false
   },
@@ -19354,9 +19354,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787709541795",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.4586722,
-    "lng": -46.3748635,
-    "fonte": "google"
+    "lng": -46.3748635
    },
    "geo_pendente": false
   },
@@ -19375,9 +19375,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710956898",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.4586722,
-    "lng": -46.3748635,
-    "fonte": "google"
+    "lng": -46.3748635
    },
    "geo_pendente": false
   },
@@ -19438,9 +19438,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787702272209",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.4413753,
-    "lng": -46.3110609,
-    "fonte": "google"
+    "lng": -46.3110609
    },
    "geo_pendente": false
   },
@@ -19753,9 +19753,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444405568900",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.2864833,
-    "lng": -47.2816507,
-    "fonte": "google"
+    "lng": -47.2816507
    },
    "geo_pendente": false
   },
@@ -19942,9 +19942,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444421534659",
    "tipo": "terreno",
    "geo": {
+    "fonte": "google",
     "lat": -23.1338583,
-    "lng": -47.0520395,
-    "fonte": "google"
+    "lng": -47.0520395
    },
    "geo_pendente": false
   },
@@ -20087,6 +20087,27 @@
    "descricao": "Apartamento, 88.73 de área total, 43.06 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Licitação Aberta",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716443884",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -21.2515484,
+    "lng": -48.2963597
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787721901925",
+   "uf": "SP",
+   "cidade": "JABOTICABAL",
+   "bairro": "ATHENAS PAULISTA",
+   "endereco": "RUA PROFESSORA LUZIA MARQUES, N. 101, Apto 22, BL A, TORRE 07",
+   "preco": 98963.3,
+   "valor_avaliacao": 167000.0,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 88.74 de área total, 43.06 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787721901925",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -20446,9 +20467,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716574377",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.2989838,
-    "lng": -45.95059149999999,
-    "fonte": "google"
+    "lng": -45.95059149999999
    },
    "geo_pendente": false
   },
@@ -20530,9 +20551,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444415927857",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5337387,
-    "lng": -46.9066274,
-    "fonte": "google"
+    "lng": -46.9066274
    },
    "geo_pendente": false
   },
@@ -20677,9 +20698,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714128191",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -21.0300713,
-    "lng": -47.763341,
-    "fonte": "google"
+    "lng": -47.763341
    },
    "geo_pendente": false
   },
@@ -20719,9 +20740,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1325400000687",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -22.3178676,
-    "lng": -48.5466562,
-    "fonte": "google"
+    "lng": -48.5466562
    },
    "geo_pendente": false
   },
@@ -20740,9 +20761,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555518522258",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -22.2975052,
-    "lng": -48.55715199999999,
-    "fonte": "google"
+    "lng": -48.55715199999999
    },
    "geo_pendente": false
   },
@@ -21013,9 +21034,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435329775",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -22.0121901,
-    "lng": -49.7955142,
-    "fonte": "google"
+    "lng": -49.7955142
    },
    "geo_pendente": false
   },
@@ -21076,9 +21097,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419536259",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.193724,
-    "lng": -46.8540496,
-    "fonte": "google"
+    "lng": -46.8540496
    },
    "geo_pendente": false
   },
@@ -21475,9 +21496,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444409338942",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -22.5873998,
-    "lng": -47.4267724,
-    "fonte": "google"
+    "lng": -47.4267724
    },
    "geo_pendente": false
   },
@@ -22000,9 +22021,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555530429660",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5469798,
-    "lng": -47.1824311,
-    "fonte": "google"
+    "lng": -47.1824311
    },
    "geo_pendente": false
   },
@@ -22042,9 +22063,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444413675656",
    "tipo": "terreno",
    "geo": {
+    "fonte": "google",
     "lat": -23.551323,
-    "lng": -47.2054999,
-    "fonte": "google"
+    "lng": -47.2054999
    },
    "geo_pendente": false
   },
@@ -22143,7 +22164,7 @@
    "desconto": 41.46,
    "financiamento": "Não",
    "descricao": "Apartamento, 39.30 de área total, 39.30 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716557189",
    "tipo": "apartamento",
    "geo": {
@@ -22588,9 +22609,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444433311429",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.2361678,
-    "lng": -49.9861547,
-    "fonte": "google"
+    "lng": -49.9861547
    },
    "geo_pendente": false
   },
@@ -22672,9 +22693,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715855674",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.1480574,
-    "lng": -49.9443181,
-    "fonte": "google"
+    "lng": -49.9443181
    },
    "geo_pendente": false
   },
@@ -22777,9 +22798,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717697340",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -22.1537776,
-    "lng": -49.9829175,
-    "fonte": "google"
+    "lng": -49.9829175
    },
    "geo_pendente": false
   },
@@ -22966,9 +22987,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787723094067",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -22.1439438,
-    "lng": -49.9453039,
-    "fonte": "google"
+    "lng": -49.9453039
    },
    "geo_pendente": false
   },
@@ -22987,9 +23008,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787722247110",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -22.1405593,
-    "lng": -49.9439852,
-    "fonte": "google"
+    "lng": -49.9439852
    },
    "geo_pendente": false
   },
@@ -23176,9 +23197,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719791093",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.5557714,
-    "lng": -46.6395571,
-    "fonte": "google"
+    "lng": -46.6395571
    },
    "geo_pendente": false
   },
@@ -23785,9 +23806,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444424126519",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.6494336,
-    "lng": -46.4388549,
-    "fonte": "google"
+    "lng": -46.4388549
    },
    "geo_pendente": false
   },
@@ -23974,9 +23995,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787720905528",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -21.1618163,
-    "lng": -47.7936073,
-    "fonte": "google"
+    "lng": -47.7936073
    },
    "geo_pendente": false
   },
@@ -24075,7 +24096,7 @@
    "desconto": 36.27,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 93.10 de área privativa, 145.43 de área do terreno.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444401084941",
    "tipo": "casa",
    "geo": {
@@ -24373,9 +24394,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555522024089",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -22.3843432,
-    "lng": -46.93773179999999,
-    "fonte": "google"
+    "lng": -46.93773179999999
    },
    "geo_pendente": false
   },
@@ -25486,9 +25507,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719341020",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -20.7149392,
-    "lng": -48.0436787,
-    "fonte": "google"
+    "lng": -48.0436787
    },
    "geo_pendente": false
   },
@@ -25640,6 +25661,27 @@
    "geo_pendente": false
   },
   {
+   "id": "1444418696260",
+   "uf": "SP",
+   "cidade": "NOVA ODESSA",
+   "bairro": "JARDIM RECANTO DAS AGUAS",
+   "endereco": "RUA DOUTORA RENATA CARVALHO ARJONAS, N. SN, LT 06, QD 01",
+   "preco": 742580.33,
+   "valor_avaliacao": 1871000.0,
+   "desconto": 60.32,
+   "financiamento": "Não",
+   "descricao": "Casa, 352.49 de área total, 352.49 de área privativa, 308.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418696260",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -22.810844,
+    "lng": -47.3207552
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1444424301523",
    "uf": "SP",
    "cidade": "NOVA ODESSA",
@@ -25780,9 +25822,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10324069",
    "tipo": "terreno",
    "geo": {
+    "fonte": "google",
     "lat": -20.7345555,
-    "lng": -48.9219501,
-    "fonte": "google"
+    "lng": -48.9219501
    },
    "geo_pendente": false
   },
@@ -26221,9 +26263,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555539478574",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5826529,
-    "lng": -46.815144,
-    "fonte": "google"
+    "lng": -46.815144
    },
    "geo_pendente": false
   },
@@ -26473,9 +26515,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555524627562",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -22.9709981,
-    "lng": -49.8578842,
-    "fonte": "google"
+    "lng": -49.8578842
    },
    "geo_pendente": false
   },
@@ -26494,9 +26536,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8032760699820",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -22.9929988,
-    "lng": -49.8865699,
-    "fonte": "google"
+    "lng": -49.8865699
    },
    "geo_pendente": false
   },
@@ -26956,9 +26998,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719333362",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -21.4267925,
-    "lng": -50.0762442,
-    "fonte": "google"
+    "lng": -50.0762442
    },
    "geo_pendente": false
   },
@@ -27187,9 +27229,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10326082",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -24.2953218,
-    "lng": -46.971213,
-    "fonte": "google"
+    "lng": -46.971213
    },
    "geo_pendente": false
   },
@@ -27208,9 +27250,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10326083",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -24.2953561,
-    "lng": -46.9711678,
-    "fonte": "google"
+    "lng": -46.9711678
    },
    "geo_pendente": false
   },
@@ -27271,9 +27313,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10322139",
    "tipo": "gleba urbana",
    "geo": {
+    "fonte": "google",
     "lat": -23.7269314,
-    "lng": -47.3875763,
-    "fonte": "google"
+    "lng": -47.3875763
    },
    "geo_pendente": false
   },
@@ -28531,9 +28573,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712034211",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.7487863,
-    "lng": -47.6961563,
-    "fonte": "google"
+    "lng": -47.6961563
    },
    "geo_pendente": false
   },
@@ -29476,9 +29518,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712879645",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.7487175,
-    "lng": -47.6958873,
-    "fonte": "google"
+    "lng": -47.6958873
    },
    "geo_pendente": false
   },
@@ -29581,9 +29623,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714559478",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -22.6711214,
-    "lng": -47.7116474,
-    "fonte": "google"
+    "lng": -47.7116474
    },
    "geo_pendente": false
   },
@@ -29623,9 +29665,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712169095",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.7487863,
-    "lng": -47.6961563,
-    "fonte": "google"
+    "lng": -47.6961563
    },
    "geo_pendente": false
   },
@@ -29749,9 +29791,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555525057580",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.7112414,
-    "lng": -47.6874455,
-    "fonte": "google"
+    "lng": -47.6874455
    },
    "geo_pendente": false
   },
@@ -30106,9 +30148,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715065959",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -22.6902243,
-    "lng": -47.7164104,
-    "fonte": "google"
+    "lng": -47.7164104
    },
    "geo_pendente": false
   },
@@ -31488,7 +31530,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Casa, 42.21 de área total, 41.10 de área privativa, 102.24 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444412880521",
    "tipo": "casa",
    "geo": {
@@ -31954,9 +31996,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419660065",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -24.0099692,
-    "lng": -46.4309565,
-    "fonte": "google"
+    "lng": -46.4309565
    },
    "geo_pendente": false
   },
@@ -32290,9 +32332,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444418044440",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -24.0253947,
-    "lng": -46.5315571,
-    "fonte": "google"
+    "lng": -46.5315571
    },
    "geo_pendente": false
   },
@@ -32416,9 +32458,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8034508935529",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -24.0272224,
-    "lng": -46.4937319,
-    "fonte": "google"
+    "lng": -46.4937319
    },
    "geo_pendente": false
   },
@@ -32671,27 +32713,6 @@
     "fonte": "google",
     "lat": -24.0468038,
     "lng": -46.5254289
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "10149824",
-   "uf": "SP",
-   "cidade": "PRESIDENTE PRUDENTE",
-   "bairro": "VILA FORMOSA",
-   "endereco": "AVENIDA JOAQUIM CONSTANTINO, N. 3756",
-   "preco": 3593741.99,
-   "valor_avaliacao": 6450000.0,
-   "desconto": 44.29,
-   "financiamento": "Não",
-   "descricao": "Comercial, 0.00 de área total, 819.08 de área privativa, 8804.83 de área do terreno.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10149824",
-   "tipo": "comercial",
-   "geo": {
-    "fonte": "google",
-    "lat": -22.1537942,
-    "lng": -51.385786
    },
    "geo_pendente": false
   },
@@ -33067,9 +33088,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716023281",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.1539111,
-    "lng": -51.4569711,
-    "fonte": "google"
+    "lng": -51.4569711
    },
    "geo_pendente": false
   },
@@ -33130,9 +33151,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718356059",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.1053455,
-    "lng": -51.4140871,
-    "fonte": "google"
+    "lng": -51.4140871
    },
    "geo_pendente": false
   },
@@ -33193,9 +33214,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703219557",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.1019983,
-    "lng": -51.40990499999999,
-    "fonte": "google"
+    "lng": -51.40990499999999
    },
    "geo_pendente": false
   },
@@ -33557,6 +33578,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787700636076",
+   "uf": "SP",
+   "cidade": "RIBEIRAO PRETO",
+   "bairro": "PARQUE RIBEIRAO PRETO",
+   "endereco": "AVENIDA DOS ANDRADAS, N. 550, Apto 44, BL 14",
+   "preco": 68850.44,
+   "valor_avaliacao": 147000.0,
+   "desconto": 53.17,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 65.27 de área total, 47.64 de área privativa, 0.00 de área do terreno,  2 qto(s), 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787700636076",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -21.2070944,
+    "lng": -47.83521770000001
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787716966879",
    "uf": "SP",
    "cidade": "RIBEIRAO PRETO",
@@ -33788,6 +33830,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787717185633",
+   "uf": "SP",
+   "cidade": "RIBEIRAO PRETO",
+   "bairro": "VALENTINA FIGUEIREDO",
+   "endereco": "AVENIDA GOVERNADOR MARIO COVAS, N. 7555, Apto 32, TORRE 04 BL B",
+   "preco": 83750.18,
+   "valor_avaliacao": 160000.0,
+   "desconto": 47.66,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 43.06 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717185633",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -21.1150399,
+    "lng": -47.8067472
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787717429346",
    "uf": "SP",
    "cidade": "RIBEIRAO PRETO",
@@ -33966,7 +34029,7 @@
    "desconto": 44.39,
    "financiamento": "Não",
    "descricao": "Apartamento, 80.32 de área total, 41.85 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708725426",
    "tipo": "apartamento",
    "geo": {
@@ -34155,7 +34218,7 @@
    "desconto": 42.23,
    "financiamento": "Não",
    "descricao": "Apartamento, 104.17 de área total, 42.81 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716945561",
    "tipo": "apartamento",
    "geo": {
@@ -35226,7 +35289,7 @@
    "desconto": 40.75,
    "financiamento": "Não",
    "descricao": "Apartamento, 95.55 de área total, 49.46 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555539811796",
    "tipo": "apartamento",
    "geo": {
@@ -35417,9 +35480,7 @@
    "descricao": "Apartamento, 43.27 de área total, 43.27 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712450622",
-   "tipo": "apartamento",
-   "geo": null,
-   "geo_pendente": true
+   "tipo": "apartamento"
   },
   {
    "id": "8787713951943",
@@ -36570,9 +36631,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555537776829",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -21.135623,
-    "lng": -47.8051,
-    "fonte": "google"
+    "lng": -47.8051
    },
    "geo_pendente": false
   },
@@ -37095,9 +37156,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705162218",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -21.1137519,
-    "lng": -47.8184692,
-    "fonte": "google"
+    "lng": -47.8184692
    },
    "geo_pendente": false
   },
@@ -38019,9 +38080,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555537701543",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -21.1489305,
-    "lng": -47.80012490000001,
-    "fonte": "google"
+    "lng": -47.80012490000001
    },
    "geo_pendente": false
   },
@@ -38082,9 +38143,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717438884",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -21.1962081,
-    "lng": -47.7399488,
-    "fonte": "google"
+    "lng": -47.7399488
    },
    "geo_pendente": false
   },
@@ -38145,9 +38206,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444411563859",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -21.1827229,
-    "lng": -47.7364921,
-    "fonte": "google"
+    "lng": -47.7364921
    },
    "geo_pendente": false
   },
@@ -38355,9 +38416,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787721748884",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -21.2066714,
-    "lng": -47.7341191,
-    "fonte": "google"
+    "lng": -47.7341191
    },
    "geo_pendente": false
   },
@@ -38502,9 +38563,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710772410",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -21.1823282,
-    "lng": -47.736248,
-    "fonte": "google"
+    "lng": -47.736248
    },
    "geo_pendente": false
   },
@@ -38880,9 +38941,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715129973",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -21.1343783,
-    "lng": -47.7553911,
-    "fonte": "google"
+    "lng": -47.7553911
    },
    "geo_pendente": false
   },
@@ -39510,9 +39571,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718740428",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -21.1161775,
-    "lng": -47.772116,
-    "fonte": "google"
+    "lng": -47.772116
    },
    "geo_pendente": false
   },
@@ -39790,6 +39851,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787718948410",
+   "uf": "SP",
+   "cidade": "RIO CLARO",
+   "bairro": "JARDIM CHERVESON",
+   "endereco": "AVENIDA M 31, N. 1881, Apto AP 10, BL B",
+   "preco": 153076.13,
+   "valor_avaliacao": 250000.0,
+   "desconto": 38.77,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 99.54 de área total, 49.52 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718948410",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -22.3790567,
+    "lng": -47.5739862
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1444417029740",
    "uf": "SP",
    "cidade": "RIO CLARO",
@@ -39930,9 +40012,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444401609700",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.7445054,
-    "lng": -46.3961408,
-    "fonte": "google"
+    "lng": -46.3961408
    },
    "geo_pendente": false
   },
@@ -40602,9 +40684,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715970120",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.7477942,
-    "lng": -47.3876246,
-    "fonte": "google"
+    "lng": -47.3876246
    },
    "geo_pendente": false
   },
@@ -41400,9 +41482,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444419900161",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.6884132,
-    "lng": -46.5247138,
-    "fonte": "google"
+    "lng": -46.5247138
    },
    "geo_pendente": false
   },
@@ -41589,9 +41671,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555524659268",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.6931895,
-    "lng": -46.50405869999999,
-    "fonte": "google"
+    "lng": -46.50405869999999
    },
    "geo_pendente": false
   },
@@ -42324,9 +42406,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444403640531",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.7208384,
-    "lng": -46.5658887,
-    "fonte": "google"
+    "lng": -46.5658887
    },
    "geo_pendente": false
   },
@@ -43059,9 +43141,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8304700002362",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -22.0026249,
-    "lng": -47.87139370000001,
-    "fonte": "google"
+    "lng": -47.87139370000001
    },
    "geo_pendente": false
   },
@@ -43843,6 +43925,27 @@
    "geo_pendente": false
   },
   {
+   "id": "1444408335109",
+   "uf": "SP",
+   "cidade": "SAO JOSE DO RIO PRETO",
+   "bairro": "PARQUE RESIDENCIAL COMENDADOR MANCOR DAU",
+   "endereco": "RUA MIGUEL BUCHIDID, N. 141, QD10 LT11",
+   "preco": 674712.22,
+   "valor_avaliacao": 1300000.0,
+   "desconto": 48.1,
+   "financiamento": "Não",
+   "descricao": "Prédio, 328.89 de área total, 328.89 de área privativa, 552.00 de área do terreno,  4 qto(s), a.serv, WC, WC Emp, 2 sala(s), 1 lavabo(s), DCE, cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444408335109",
+   "tipo": "predio",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.8240609,
+    "lng": -49.35945050000001
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787714782789",
    "uf": "SP",
    "cidade": "SAO JOSE DO RIO PRETO",
@@ -44529,9 +44632,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444405726433",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -20.8397226,
-    "lng": -49.387072,
-    "fonte": "google"
+    "lng": -49.387072
    },
    "geo_pendente": false
   },
@@ -46062,9 +46165,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10324090",
    "tipo": "terreno",
    "geo": {
+    "fonte": "google",
     "lat": -20.7974269,
-    "lng": -49.3763454,
-    "fonte": "google"
+    "lng": -49.3763454
    },
    "geo_pendente": false
   },
@@ -46230,9 +46333,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10324051",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.2278314,
-    "lng": -45.8971349,
-    "fonte": "google"
+    "lng": -45.8971349
    },
    "geo_pendente": false
   },
@@ -46377,9 +46480,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712130164",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.175469,
-    "lng": -45.782325,
-    "fonte": "google"
+    "lng": -45.782325
    },
    "geo_pendente": false
   },
@@ -46573,6 +46676,27 @@
    "geo_pendente": false
   },
   {
+   "id": "1444419831072",
+   "uf": "SP",
+   "cidade": "SAO MANUEL",
+   "bairro": "JARDIM ALVORADA",
+   "endereco": "RUA JOSE LUIZ DA MOTA MACEDO, N. SN,",
+   "preco": 342836.24,
+   "valor_avaliacao": 607000.0,
+   "desconto": 43.52,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 206.62 de área privativa, 1000.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419831072",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -22.7528411,
+    "lng": -48.5703381
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1444404828720",
    "uf": "SP",
    "cidade": "SAO PAULO",
@@ -46587,9 +46711,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444404828720",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.4636217,
-    "lng": -46.596546,
-    "fonte": "google"
+    "lng": -46.596546
    },
    "geo_pendente": false
   },
@@ -46674,6 +46798,48 @@
     "fonte": "google",
     "lat": -23.5457294,
     "lng": -46.39456
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1555501499924",
+   "uf": "SP",
+   "cidade": "SAO PAULO",
+   "bairro": "VILA SAO JOSE (IPIRANGA)",
+   "endereco": "RUA OLIVEIRA MELO, N. 826,",
+   "preco": 916677.46,
+   "valor_avaliacao": 1623000.0,
+   "desconto": 43.52,
+   "financiamento": "Não",
+   "descricao": "Casa, 350.00 de área total, 270.00 de área privativa, 277.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555501499924",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.5904381,
+    "lng": -46.6178447
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787710500258",
+   "uf": "SP",
+   "cidade": "SAO PAULO",
+   "bairro": "JARDIM SAO SAVERIO",
+   "endereco": "AVENIDA DOS OURIVES, N. SN, Apto 48, BL 02 LT 06",
+   "preco": 147115.73,
+   "valor_avaliacao": 259746.65,
+   "desconto": 43.37,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 0.00 de área total, 44.18 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710500258",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.655084,
+    "lng": -46.6088736
    },
    "geo_pendente": false
   },
@@ -47073,27 +47239,6 @@
     "fonte": "google",
     "lat": -23.5596551,
     "lng": -46.4368135
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8787712162848",
-   "uf": "SP",
-   "cidade": "SAO PAULO",
-   "bairro": "DIST DE ITAQUERA",
-   "endereco": "RUA FORTE DA RIBEIRA, N. 250, Apto 27, SUBCOND 01 BL 01",
-   "preco": 129948.9,
-   "valor_avaliacao": 215000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 59.28 de área total, 40.20 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787712162848",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.6044046,
-    "lng": -46.4664121
    },
    "geo_pendente": false
   },
@@ -48316,27 +48461,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787717969715",
-   "uf": "SP",
-   "cidade": "SAO PAULO",
-   "bairro": "VILA EMA",
-   "endereco": "AVENIDA VILA EMA, N. 2208, Apto 1302, HIS",
-   "preco": 139015.11,
-   "valor_avaliacao": 230000.0,
-   "desconto": 39.56,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 39.90 de área total, 28.64 de área privativa, 0.00 de área do terreno,  1 qto(s), WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717969715",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.5814318,
-    "lng": -46.5548695
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787717831608",
    "uf": "SP",
    "cidade": "SAO PAULO",
@@ -48967,27 +49091,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787718919428",
-   "uf": "SP",
-   "cidade": "SAO PAULO",
-   "bairro": "JARDIM PEREIRA LEITE",
-   "endereco": "RUA MAESTRO GABRIEL MIGLIORI, N. 410, Apto 1611, PAV 16 BL 2 SUB 4 HIS2",
-   "preco": 164097.61,
-   "valor_avaliacao": 268000.0,
-   "desconto": 38.77,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 50.11 de área total, 32.89 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718919428",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.5065345,
-    "lng": -46.6800307
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787715957035",
    "uf": "SP",
    "cidade": "SAO PAULO",
@@ -49513,6 +49616,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8787714479946",
+   "uf": "SP",
+   "cidade": "SAO PAULO",
+   "bairro": "MOOCA",
+   "endereco": "AVENIDA PRESIDENTE WILSON, N. 84, Apto 908, T 01 HIS2",
+   "preco": 200722.61,
+   "valor_avaliacao": 327815.01,
+   "desconto": 38.77,
+   "financiamento": "Não",
+   "descricao": "Apartamento, 50.14 de área total, 35.22 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714479946",
+   "tipo": "apartamento",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.5552184,
+    "lng": -46.6115033
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8787716922189",
    "uf": "SP",
    "cidade": "SAO PAULO",
@@ -49754,7 +49878,7 @@
    "desconto": 38.77,
    "financiamento": "Não",
    "descricao": "Apartamento, 62.46 de área total, 37.47 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719932070",
    "tipo": "apartamento",
    "geo": {
@@ -50290,27 +50414,6 @@
    "geo_pendente": false
   },
   {
-   "id": "1444420711018",
-   "uf": "SP",
-   "cidade": "SAO PAULO",
-   "bairro": "JARDIM CIDADE PIRITUBA",
-   "endereco": "RUA MANUEL ALVARES PASSOS, N. 201, LT 15C",
-   "preco": 414254.3,
-   "valor_avaliacao": 650000.0,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Casa, 115.72 de área total, 115.72 de área privativa, 83.11 de área do terreno,  3 qto(s).",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444420711018",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.4800931,
-    "lng": -46.7236227
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "1444415176363",
    "uf": "SP",
    "cidade": "SAO PAULO",
@@ -50559,27 +50662,6 @@
     "fonte": "google",
     "lat": -23.5063765,
     "lng": -46.7156388
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "1444414342138",
-   "uf": "SP",
-   "cidade": "SAO PAULO",
-   "bairro": "MOOCA",
-   "endereco": "RUA JOAO ANTONIO DE OLIVEIRA, N. 1228, Apto 132, T 03 ED AVANTI",
-   "preco": 822135.45,
-   "valor_avaliacao": 1290000.0,
-   "desconto": 36.27,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 225.14 de área total, 121.60 de área privativa, 0.00 de área do terreno,  3 qto(s), a.serv, WC, 1 sala(s), cozinha, 2 vaga(s) de garagem.",
-   "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444414342138",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.5633851,
-    "lng": -46.6034029
    },
    "geo_pendente": false
   },
@@ -51312,9 +51394,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787718277701",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.61098,
-    "lng": -46.7250865,
-    "fonte": "google"
+    "lng": -46.7250865
    },
    "geo_pendente": false
   },
@@ -51375,9 +51457,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787705856660",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5551632,
-    "lng": -46.6449347,
-    "fonte": "google"
+    "lng": -46.6449347
    },
    "geo_pendente": false
   },
@@ -51438,9 +51520,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714830104",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5451738,
-    "lng": -46.5930677,
-    "fonte": "google"
+    "lng": -46.5930677
    },
    "geo_pendente": false
   },
@@ -51816,9 +51898,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715018497",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.483368,
-    "lng": -46.671992,
-    "fonte": "google"
+    "lng": -46.671992
    },
    "geo_pendente": false
   },
@@ -52026,9 +52108,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10189035",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5521916,
-    "lng": -46.6496757,
-    "fonte": "google"
+    "lng": -46.6496757
    },
    "geo_pendente": false
   },
@@ -52257,9 +52339,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714100580",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5424838,
-    "lng": -46.4204243,
-    "fonte": "google"
+    "lng": -46.4204243
    },
    "geo_pendente": false
   },
@@ -52278,9 +52360,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714720600",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5776035,
-    "lng": -46.4389561,
-    "fonte": "google"
+    "lng": -46.4389561
    },
    "geo_pendente": false
   },
@@ -52341,9 +52423,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719068111",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.638655,
-    "lng": -46.71793539999999,
-    "fonte": "google"
+    "lng": -46.71793539999999
    },
    "geo_pendente": false
   },
@@ -52509,9 +52591,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715819546",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.537776,
-    "lng": -46.7501728,
-    "fonte": "google"
+    "lng": -46.7501728
    },
    "geo_pendente": false
   },
@@ -52530,9 +52612,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716566757",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.537776,
-    "lng": -46.7501728,
-    "fonte": "google"
+    "lng": -46.7501728
    },
    "geo_pendente": false
   },
@@ -52593,9 +52675,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717305078",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5379747,
-    "lng": -46.7490659,
-    "fonte": "google"
+    "lng": -46.7490659
    },
    "geo_pendente": false
   },
@@ -52719,9 +52801,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719031536",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.6584156,
-    "lng": -46.61131839999999,
-    "fonte": "google"
+    "lng": -46.61131839999999
    },
    "geo_pendente": false
   },
@@ -53055,9 +53137,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555513669941",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.4562692,
-    "lng": -46.5893439,
-    "fonte": "google"
+    "lng": -46.5893439
    },
    "geo_pendente": false
   },
@@ -53181,9 +53263,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716081460",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.6572457,
-    "lng": -46.7377884,
-    "fonte": "google"
+    "lng": -46.7377884
    },
    "geo_pendente": false
   },
@@ -53286,9 +53368,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787710276722",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.6637567,
-    "lng": -46.6899289,
-    "fonte": "google"
+    "lng": -46.6899289
    },
    "geo_pendente": false
   },
@@ -53391,9 +53473,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787700873002",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.6065392,
-    "lng": -46.5080131,
-    "fonte": "google"
+    "lng": -46.5080131
    },
    "geo_pendente": false
   },
@@ -53664,9 +53746,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716486958",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5199397,
-    "lng": -46.6646476,
-    "fonte": "google"
+    "lng": -46.6646476
    },
    "geo_pendente": false
   },
@@ -53727,9 +53809,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1600000213750",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.5650959,
-    "lng": -46.6882571,
-    "fonte": "google"
+    "lng": -46.6882571
    },
    "geo_pendente": false
   },
@@ -53790,9 +53872,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787708333048",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5501572,
-    "lng": -46.6146584,
-    "fonte": "google"
+    "lng": -46.6146584
    },
    "geo_pendente": false
   },
@@ -53853,9 +53935,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787713460400",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5548806,
-    "lng": -46.612035,
-    "fonte": "google"
+    "lng": -46.612035
    },
    "geo_pendente": false
   },
@@ -54819,9 +54901,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444403358690",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.5002529,
-    "lng": -46.5902029,
-    "fonte": "google"
+    "lng": -46.5902029
    },
    "geo_pendente": false
   },
@@ -54861,9 +54943,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1301900002886",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.4682184,
-    "lng": -46.6380589,
-    "fonte": "google"
+    "lng": -46.6380589
    },
    "geo_pendente": false
   },
@@ -54882,9 +54964,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555530843980",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.4661525,
-    "lng": -46.658408,
-    "fonte": "google"
+    "lng": -46.658408
    },
    "geo_pendente": false
   },
@@ -55197,9 +55279,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717212304",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5131215,
-    "lng": -46.7459981,
-    "fonte": "google"
+    "lng": -46.7459981
    },
    "geo_pendente": false
   },
@@ -55428,9 +55510,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555519572941",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.4417774,
-    "lng": -46.7238265,
-    "fonte": "google"
+    "lng": -46.7238265
    },
    "geo_pendente": false
   },
@@ -55890,9 +55972,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787711119710",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.4998064,
-    "lng": -46.6721969,
-    "fonte": "google"
+    "lng": -46.6721969
    },
    "geo_pendente": false
   },
@@ -56016,9 +56098,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787706588200",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5846422,
-    "lng": -46.5488161,
-    "fonte": "google"
+    "lng": -46.5488161
    },
    "geo_pendente": false
   },
@@ -56541,9 +56623,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787714070584",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5457294,
-    "lng": -46.39456,
-    "fonte": "google"
+    "lng": -46.39456
    },
    "geo_pendente": false
   },
@@ -56940,9 +57022,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444423445416",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.7564512,
-    "lng": -46.6793443,
-    "fonte": "google"
+    "lng": -46.6793443
    },
    "geo_pendente": false
   },
@@ -56982,9 +57064,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787703936313",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.4499896,
-    "lng": -46.7518542,
-    "fonte": "google"
+    "lng": -46.7518542
    },
    "geo_pendente": false
   },
@@ -57045,9 +57127,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1555532724830",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.4840786,
-    "lng": -46.7217891,
-    "fonte": "google"
+    "lng": -46.7217891
    },
    "geo_pendente": false
   },
@@ -57402,9 +57484,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787722083894",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.4914826,
-    "lng": -46.6947143,
-    "fonte": "google"
+    "lng": -46.6947143
    },
    "geo_pendente": false
   },
@@ -57507,9 +57589,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717674065",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5222008,
-    "lng": -46.6707619,
-    "fonte": "google"
+    "lng": -46.6707619
    },
    "geo_pendente": false
   },
@@ -57591,9 +57673,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435456130",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5398477,
-    "lng": -46.6462161,
-    "fonte": "google"
+    "lng": -46.6462161
    },
    "geo_pendente": false
   },
@@ -57780,9 +57862,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719494641",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5978405,
-    "lng": -46.4710992,
-    "fonte": "google"
+    "lng": -46.4710992
    },
    "geo_pendente": false
   },
@@ -58116,9 +58198,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10326079",
    "tipo": "predio",
    "geo": {
+    "fonte": "google",
     "lat": -23.5489126,
-    "lng": -46.56238279999999,
-    "fonte": "google"
+    "lng": -46.56238279999999
    },
    "geo_pendente": false
   },
@@ -58221,9 +58303,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717228600",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5978405,
-    "lng": -46.4710992,
-    "fonte": "google"
+    "lng": -46.4710992
    },
    "geo_pendente": false
   },
@@ -60594,9 +60676,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1787701992633",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.4878232,
-    "lng": -46.7256879,
-    "fonte": "google"
+    "lng": -46.7256879
    },
    "geo_pendente": false
   },
@@ -60972,9 +61054,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444417847761",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.6890451,
-    "lng": -46.69296019999999,
-    "fonte": "google"
+    "lng": -46.69296019999999
    },
    "geo_pendente": false
   },
@@ -61308,9 +61390,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787717800885",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5088974,
-    "lng": -46.55943629999999,
-    "fonte": "google"
+    "lng": -46.55943629999999
    },
    "geo_pendente": false
   },
@@ -62337,9 +62419,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787716996131",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.6483032,
-    "lng": -46.7877447,
-    "fonte": "google"
+    "lng": -46.7877447
    },
    "geo_pendente": false
   },
@@ -62484,9 +62566,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10324067",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.6194277,
-    "lng": -46.6524326,
-    "fonte": "google"
+    "lng": -46.6524326
    },
    "geo_pendente": false
   },
@@ -62988,9 +63070,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444413497758",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.6458338,
-    "lng": -46.6537655,
-    "fonte": "google"
+    "lng": -46.6537655
    },
    "geo_pendente": false
   },
@@ -63072,9 +63154,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444424378259",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.4599171,
-    "lng": -46.6041779,
-    "fonte": "google"
+    "lng": -46.6041779
    },
    "geo_pendente": false
   },
@@ -63093,9 +63175,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10326092",
    "tipo": "terreno",
    "geo": {
+    "fonte": "google",
     "lat": -23.5778581,
-    "lng": -46.5720475,
-    "fonte": "google"
+    "lng": -46.5720475
    },
    "geo_pendente": false
   },
@@ -63177,9 +63259,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444413770012",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -23.5625642,
-    "lng": -47.0731878,
-    "fonte": "google"
+    "lng": -47.0731878
    },
    "geo_pendente": false
   },
@@ -63870,9 +63952,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555538635226",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -21.1425725,
-    "lng": -47.9675899,
-    "fonte": "google"
+    "lng": -47.9675899
    },
    "geo_pendente": false
   },
@@ -64276,6 +64358,27 @@
    "geo_pendente": false
   },
   {
+   "id": "10211720",
+   "uf": "SP",
+   "cidade": "SOROCABA",
+   "bairro": "LOPES DE OLIVEIRA",
+   "endereco": "RUA PROTASSIO DE CAMARGO SAMPAIO, N. SN",
+   "preco": 515742.94,
+   "valor_avaliacao": 1535728.0,
+   "desconto": 66.42,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 3340.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10211720",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -23.478513,
+    "lng": -47.5000744
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "10281401",
    "uf": "SP",
    "cidade": "SOROCABA",
@@ -64519,27 +64622,6 @@
    "descricao": "Apartamento, 62.78 de área total, 53.61 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
    "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555538667179",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.4849274,
-    "lng": -47.4931122
-   },
-   "geo_pendente": false
-  },
-  {
-   "id": "8555534596480",
-   "uf": "SP",
-   "cidade": "SOROCABA",
-   "bairro": "JARDIM CELESTE",
-   "endereco": "RUA PROF NICACIO PIRES DE MIRANDA, N. 325, Apto 32, BL 05 VG 44",
-   "preco": 147914.48,
-   "valor_avaliacao": 235000.0,
-   "desconto": 37.06,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 62.13 de área total, 53.06 de área privativa, 0.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Venda Direta Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555534596480",
    "tipo": "apartamento",
    "geo": {
     "fonte": "google",
@@ -66663,9 +66745,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719205143",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -22.8108073,
-    "lng": -47.2364415,
-    "fonte": "google"
+    "lng": -47.2364415
    },
    "geo_pendente": false
   },
@@ -67692,9 +67774,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787704667880",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5588835,
-    "lng": -46.3327247,
-    "fonte": "google"
+    "lng": -46.3327247
    },
    "geo_pendente": false
   },
@@ -67881,9 +67963,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787715822393",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.5014256,
-    "lng": -46.29391450000001,
-    "fonte": "google"
+    "lng": -46.29391450000001
    },
    "geo_pendente": false
   },
@@ -68112,9 +68194,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10324087",
    "tipo": "terreno",
    "geo": {
+    "fonte": "google",
     "lat": -20.9680268,
-    "lng": -49.03281,
-    "fonte": "google"
+    "lng": -49.03281
    },
    "geo_pendente": false
   },
@@ -69036,9 +69118,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719982743",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -23.3403552,
-    "lng": -47.8122901,
-    "fonte": "google"
+    "lng": -47.8122901
    },
    "geo_pendente": false
   },
@@ -69372,9 +69454,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444435738543",
    "tipo": "terreno",
    "geo": {
+    "fonte": "google",
     "lat": -23.074077,
-    "lng": -45.5396137,
-    "fonte": "google"
+    "lng": -45.5396137
    },
    "geo_pendente": false
   },
@@ -70513,27 +70595,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8787720738931",
-   "uf": "SP",
-   "cidade": "VOTORANTIM",
-   "bairro": "VILA SANTO ANTONIO",
-   "endereco": "RUA ADELINA MONARI, N. 195, Apto 103, 1º PV BL 6A VG 302",
-   "preco": 224808.56,
-   "valor_avaliacao": 194000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Apartamento, 87.96 de área total, 53.54 de área privativa, 0.00 de área do terreno,  2 qto(s), WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787720738931",
-   "tipo": "apartamento",
-   "geo": {
-    "fonte": "google",
-    "lat": -23.5636042,
-    "lng": -47.4486156
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8787714319868",
    "uf": "SP",
    "cidade": "VOTORANTIM",
@@ -70611,9 +70672,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444418806244",
    "tipo": "terreno",
    "geo": {
+    "fonte": "google",
     "lat": -23.5576446,
-    "lng": -47.4602554,
-    "fonte": "google"
+    "lng": -47.4602554
    },
    "geo_pendente": false
   },
@@ -70786,6 +70847,48 @@
    "geo_pendente": false
   },
   {
+   "id": "8787721557400",
+   "uf": "SP",
+   "cidade": "VOTUPORANGA",
+   "bairro": "PARQUE ESPLANADA",
+   "endereco": "RUA 11, N. 4427, LT 34 QD 12",
+   "preco": 103704.06,
+   "valor_avaliacao": 175000.0,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Casa, 43.85 de área total, 43.85 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787721557400",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.3898424,
+    "lng": -49.9415294
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8787722056625",
+   "uf": "SP",
+   "cidade": "VOTUPORANGA",
+   "bairro": "PARQUE ESPLANADA",
+   "endereco": "RUA 15, N. 2424, LT 19 QD 02",
+   "preco": 103704.06,
+   "valor_avaliacao": 175000.0,
+   "desconto": 40.75,
+   "financiamento": "Não",
+   "descricao": "Casa, 43.85 de área total, 43.85 de área privativa, 180.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787722056625",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -20.4182055,
+    "lng": -49.976268
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444421345854",
    "uf": "SP",
    "cidade": "VOTUPORANGA",
@@ -70884,9 +70987,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8787719537600",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -16.0779194,
-    "lng": -47.9793927,
-    "fonte": "google"
+    "lng": -47.9793927
    },
    "geo_pendente": false
   }

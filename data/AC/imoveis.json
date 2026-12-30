@@ -1,9 +1,9 @@
 {
  "uf": "AC",
- "data_geracao_caixa": "28/12/2026",
- "coletado_em": "29/12/2026 03:17",
+ "data_geracao_caixa": "29/12/2026",
+ "coletado_em": "30/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_AC.csv",
- "total": 3,
+ "total": 5,
  "colunas": [
   "id",
   "uf",
@@ -19,6 +19,48 @@
   "link"
  ],
  "imoveis": [
+  {
+   "id": "10005122",
+   "uf": "AC",
+   "cidade": "CRUZEIRO DO SUL",
+   "bairro": "BAIRRO COHAB",
+   "endereco": "RUA DO PURUS, N. S/N, QUARTEIRÃO 272 LOTE 12",
+   "preco": 32190.6,
+   "valor_avaliacao": 150000.0,
+   "desconto": 78.54,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 600.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10005122",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.6302179,
+    "lng": -72.6825869
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "1444420699441",
+   "uf": "AC",
+   "cidade": "CRUZEIRO DO SUL",
+   "bairro": "CENTRO",
+   "endereco": "AVENIDA 17 DE NOVEMBRO, N. SN, QD 27 LT 18",
+   "preco": 185744.31,
+   "valor_avaliacao": 507000.0,
+   "desconto": 63.37,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 240.00 de área privativa, 300.00 de área do terreno,  3 qto(s), WC, 3 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444420699441",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -7.6326038,
+    "lng": -72.6701417
+   },
+   "geo_pendente": false
+  },
   {
    "id": "1555517646018",
    "uf": "AC",

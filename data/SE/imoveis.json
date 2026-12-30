@@ -1,9 +1,9 @@
 {
  "uf": "SE",
- "data_geracao_caixa": "28/12/2026",
- "coletado_em": "29/12/2026 03:18",
+ "data_geracao_caixa": "29/12/2026",
+ "coletado_em": "30/12/2026 03:18",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_SE.csv",
- "total": 163,
+ "total": 177,
  "colunas": [
   "id",
   "uf",
@@ -265,9 +265,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444419451458",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -10.9837938,
-    "lng": -37.050004,
-    "fonte": "google"
+    "lng": -37.050004
    },
    "geo_pendente": false
   },
@@ -874,9 +874,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=1444417305853",
    "tipo": "predio",
    "geo": {
+    "fonte": "google",
     "lat": -11.2766714,
-    "lng": -37.7908815,
-    "fonte": "google"
+    "lng": -37.7908815
    },
    "geo_pendente": false
   },
@@ -1000,9 +1000,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444407354604",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -10.3443531,
-    "lng": -36.9202961,
-    "fonte": "google"
+    "lng": -36.9202961
    },
    "geo_pendente": false
   },
@@ -1322,23 +1322,233 @@
    "geo_pendente": false
   },
   {
-   "id": "8444427561753",
+   "id": "8444419090488",
    "uf": "SE",
    "cidade": "NOSSA SENHORA DO SOCORRO",
-   "bairro": "JARDIM VILA NEY",
-   "endereco": "RUA D, N. SN, QD 21, LT 62-C",
-   "preco": 24473.16,
-   "valor_avaliacao": 146000.0,
-   "desconto": 83.24,
+   "bairro": "COMPLEXO JARDIM",
+   "endereco": "AVENIDA ROSA DE MAIO, N. 83, LT 13 QD 03",
+   "preco": 24849.12,
+   "valor_avaliacao": 130000.0,
+   "desconto": 80.89,
    "financiamento": "Não",
-   "descricao": "Casa, 0.00 de área total, 69.70 de área privativa, 133.75 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
+   "descricao": "Casa, 0.00 de área total, 63.10 de área privativa, 125.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
    "modalidade": "Venda Online",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427561753",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444419090488",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
-    "lat": -10.8949074,
-    "lng": -37.136425
+    "lat": -10.887248,
+    "lng": -37.15001520000001
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444417593393",
+   "uf": "SE",
+   "cidade": "NOSSA SENHORA DO SOCORRO",
+   "bairro": "SANTA INES",
+   "endereco": "RUA 4 DE MARCO, N. 127, Apto ., QD 59, LT 5-A",
+   "preco": 28356.46,
+   "valor_avaliacao": 145000.0,
+   "desconto": 80.45,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 66.25 de área privativa, 137.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417593393",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -10.8908618,
+    "lng": -37.1503045
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444417072911",
+   "uf": "SE",
+   "cidade": "NOSSA SENHORA DO SOCORRO",
+   "bairro": "COMPEXO JARDIM",
+   "endereco": "RUA 05 DE ABRIL, N. 25-A, QD 75 LT 25-A",
+   "preco": 26963.19,
+   "valor_avaliacao": 110000.0,
+   "desconto": 75.49,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 61.96 de área privativa, 132.50 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417072911",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -10.8898393,
+    "lng": -37.1456338
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444420477560",
+   "uf": "SE",
+   "cidade": "NOSSA SENHORA DO SOCORRO",
+   "bairro": "GUAJARA",
+   "endereco": "RUA M, N. 120, LT 35-A, QD 20",
+   "preco": 29959.11,
+   "valor_avaliacao": 110000.0,
+   "desconto": 72.77,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 67.50 de área privativa, 125.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444420477560",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -10.8989307,
+    "lng": -37.1556814
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444426288166",
+   "uf": "SE",
+   "cidade": "NOSSA SENHORA DO SOCORRO",
+   "bairro": "SANTA INES",
+   "endereco": "RUA 9 DE JANEIRO, N. SN, QD 19 , LT 02",
+   "preco": 32303.86,
+   "valor_avaliacao": 108000.0,
+   "desconto": 70.09,
+   "financiamento": "Não",
+   "descricao": "Casa, 125.00 de área total, 68.75 de área privativa, 125.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426288166",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -10.8942888,
+    "lng": -37.1539751
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444420153218",
+   "uf": "SE",
+   "cidade": "NOSSA SENHORA DO SOCORRO",
+   "bairro": "ROSA DE MAIO",
+   "endereco": "RUA 6 DE MARCO, N. 105, QD62  LT20-A4",
+   "preco": 40036.26,
+   "valor_avaliacao": 105000.0,
+   "desconto": 61.88,
+   "financiamento": "Não",
+   "descricao": "Casa, 67.20 de área total, 67.20 de área privativa, 125.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444420153218",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -10.8901447,
+    "lng": -37.1491226
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444431691291",
+   "uf": "SE",
+   "cidade": "NOSSA SENHORA DO SOCORRO",
+   "bairro": "SANTA INES",
+   "endereco": "AVENIDA SANEAMENTO 1, N. SN, LT 38-C QD 20",
+   "preco": 20912.78,
+   "valor_avaliacao": 45000.0,
+   "desconto": 53.53,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 125.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444431691291",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -10.8867001,
+    "lng": -37.1574415
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444428199845",
+   "uf": "SE",
+   "cidade": "NOSSA SENHORA DO SOCORRO",
+   "bairro": "COMPEXO JARDIM",
+   "endereco": "RUA R, N. 27, QD36 LT1/2-D",
+   "preco": 66491.01,
+   "valor_avaliacao": 140000.0,
+   "desconto": 52.51,
+   "financiamento": "Não",
+   "descricao": "Casa, 71.67 de área total, 71.67 de área privativa, 125.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444428199845",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -10.8942498,
+    "lng": -37.1465437
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444417441011",
+   "uf": "SE",
+   "cidade": "NOSSA SENHORA DO SOCORRO",
+   "bairro": "SANTA INES",
+   "endereco": "RUA 4 DE ABRIL, N. 15, LT 15 QD 72",
+   "preco": 53926.39,
+   "valor_avaliacao": 110000.0,
+   "desconto": 50.98,
+   "financiamento": "Não",
+   "descricao": "Casa, 65.52 de área total, 65.52 de área privativa, 200.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444417441011",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -10.8896371,
+    "lng": -37.1529919
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444426221177",
+   "uf": "SE",
+   "cidade": "NOSSA SENHORA DO SOCORRO",
+   "bairro": "SANTA INES",
+   "endereco": "RUA D, N. 388, LT 17 QD 18",
+   "preco": 53926.39,
+   "valor_avaliacao": 110000.0,
+   "desconto": 50.98,
+   "financiamento": "Não",
+   "descricao": "Casa, 66.80 de área total, 66.80 de área privativa, 200.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444426221177",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -10.8872333,
+    "lng": -37.1571007
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444406375900",
+   "uf": "SE",
+   "cidade": "NOSSA SENHORA DO SOCORRO",
+   "bairro": "SANTA INES",
+   "endereco": "RUA 12 DE MARCO, N. 0, LT 18H QD 52 LOT JARDIM",
+   "preco": 51078.75,
+   "valor_avaliacao": 100000.0,
+   "desconto": 48.93,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 62.90 de área privativa, 125.00 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444406375900",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -10.8909663,
+    "lng": -37.153974
    },
    "geo_pendente": false
   },
@@ -1574,6 +1784,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444427116881",
+   "uf": "SE",
+   "cidade": "NOSSA SENHORA DO SOCORRO",
+   "bairro": "SANTA INES",
+   "endereco": "RUA D, N. SN, LT 54A, QD 21",
+   "preco": 61884.86,
+   "valor_avaliacao": 108298.98,
+   "desconto": 42.86,
+   "financiamento": "Não",
+   "descricao": "Casa, 69.03 de área total, 69.03 de área privativa, 132.50 de área do terreno,  2 qto(s), a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427116881",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -10.8949074,
+    "lng": -37.136425
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444413867979",
    "uf": "SE",
    "cidade": "NOSSA SENHORA DO SOCORRO",
@@ -1591,6 +1822,27 @@
     "fonte": "google",
     "lat": -10.8909663,
     "lng": -37.153974
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444415397589",
+   "uf": "SE",
+   "cidade": "NOSSA SENHORA DO SOCORRO",
+   "bairro": "COMPLEXO JARDIM",
+   "endereco": "RUA 5 DE JANEIRO, N. 12, LT 03 QD 14",
+   "preco": 69934.44,
+   "valor_avaliacao": 122000.0,
+   "desconto": 42.68,
+   "financiamento": "Não",
+   "descricao": "Casa, 66.46 de área total, 66.46 de área privativa, 133.25 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415397589",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -10.8936009,
+    "lng": -37.1527038
    },
    "geo_pendente": false
   },
@@ -1654,6 +1906,27 @@
     "fonte": "google",
     "lat": -10.8599071,
     "lng": -37.0914183
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444427053766",
+   "uf": "SE",
+   "cidade": "NOSSA SENHORA DO SOCORRO",
+   "bairro": "COMPLEXO JARDIM",
+   "endereco": "RUA 9 DE FEVEREIRO, N. 27, QD 42 LT 28D3",
+   "preco": 68862.49,
+   "valor_avaliacao": 120130.0,
+   "desconto": 42.68,
+   "financiamento": "Não",
+   "descricao": "Casa, 63.90 de área total, 63.90 de área privativa, 138.75 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427053766",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -10.8897681,
+    "lng": -37.15520739999999
    },
    "geo_pendente": false
   },
@@ -2204,6 +2477,27 @@
    "geo_pendente": false
   },
   {
+   "id": "8444432293818",
+   "uf": "SE",
+   "cidade": "NOSSA SENHORA DO SOCORRO",
+   "bairro": "JARDIM",
+   "endereco": "RUA D, N. SN, LT 05, QD B,",
+   "preco": 36016.46,
+   "valor_avaliacao": 62000.0,
+   "desconto": 41.91,
+   "financiamento": "Não",
+   "descricao": "Terreno, 0.00 de área total, 0.00 de área privativa, 200.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444432293818",
+   "tipo": "terreno",
+   "geo": {
+    "fonte": "google",
+    "lat": -10.8949074,
+    "lng": -37.136425
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "8444429649968",
    "uf": "SE",
    "cidade": "NOSSA SENHORA DO SOCORRO",
@@ -2410,6 +2704,27 @@
     "fonte": "google",
     "lat": -10.8931421,
     "lng": -37.11442479999999
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8444421548305",
+   "uf": "SE",
+   "cidade": "NOSSA SENHORA DO SOCORRO",
+   "bairro": "PAI ANDRE",
+   "endereco": "RUA PROFESSOR ANTONIO AYRES, N. 39, LT 1745D QD 36",
+   "preco": 81379.36,
+   "valor_avaliacao": 139000.0,
+   "desconto": 41.46,
+   "financiamento": "Não",
+   "descricao": "Casa, 64.49 de área total, 64.49 de área privativa, 125.00 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444421548305",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -10.9125116,
+    "lng": -37.15334989999999
    },
    "geo_pendente": false
   },
@@ -2722,9 +3037,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555537468270",
    "tipo": "apartamento",
    "geo": {
+    "fonte": "google",
     "lat": -10.846225,
-    "lng": -37.0580605,
-    "fonte": "google"
+    "lng": -37.0580605
    },
    "geo_pendente": false
   },
@@ -2813,27 +3128,6 @@
    "geo_pendente": false
   },
   {
-   "id": "8444415601569",
-   "uf": "SE",
-   "cidade": "NOSSA SENHORA DO SOCORRO",
-   "bairro": "SANTA INES",
-   "endereco": "RUA 6 DE ABRIL, N. 20-A, QD 80  LT 20A E 22A",
-   "preco": 130000.0,
-   "valor_avaliacao": 130000.0,
-   "desconto": 0.0,
-   "financiamento": "Não",
-   "descricao": "Casa, 57.75 de área total, 57.75 de área privativa, 133.33 de área do terreno,  2 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha, 1 vaga(s) de garagem.",
-   "modalidade": "Leilão SFI - Edital Único",
-   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444415601569",
-   "tipo": "casa",
-   "geo": {
-    "fonte": "google",
-    "lat": -10.8899136,
-    "lng": -37.1484079
-   },
-   "geo_pendente": false
-  },
-  {
    "id": "8444418811050",
    "uf": "SE",
    "cidade": "NOSSA SENHORA DO SOCORRO",
@@ -2848,9 +3142,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444418811050",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -10.8924297,
-    "lng": -37.1522452,
-    "fonte": "google"
+    "lng": -37.1522452
    },
    "geo_pendente": false
   },
@@ -2869,9 +3163,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427916543",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -10.8950402,
-    "lng": -37.1355387,
-    "fonte": "google"
+    "lng": -37.1355387
    },
    "geo_pendente": false
   },
@@ -3205,9 +3499,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444427657009",
    "tipo": "terreno",
    "geo": {
+    "fonte": "google",
     "lat": -10.894287,
-    "lng": -37.1353761,
-    "fonte": "google"
+    "lng": -37.1353761
    },
    "geo_pendente": false
   },

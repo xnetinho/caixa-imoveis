@@ -1,9 +1,9 @@
 {
  "uf": "MT",
- "data_geracao_caixa": "28/12/2026",
- "coletado_em": "29/12/2026 03:17",
+ "data_geracao_caixa": "29/12/2026",
+ "coletado_em": "30/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_MT.csv",
- "total": 142,
+ "total": 144,
  "colunas": [
   "id",
   "uf",
@@ -454,9 +454,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10322116",
    "tipo": "terreno",
    "geo": {
+    "fonte": "google",
     "lat": -15.4582484,
-    "lng": -55.7526486,
-    "fonte": "google"
+    "lng": -55.7526486
    },
    "geo_pendente": false
   },
@@ -1490,6 +1490,27 @@
    "geo_pendente": false
   },
   {
+   "id": "10210693",
+   "uf": "MT",
+   "cidade": "PONTES E LACERDA",
+   "bairro": "JARDIM ALMEIDA",
+   "endereco": "RUA TEREZINHA COURA GARBIM, N. 00, QD 04, LT 08/09-A",
+   "preco": 512903.41,
+   "valor_avaliacao": 1400000.0,
+   "desconto": 63.37,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 471.67 de área privativa, 700.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10210693",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -15.2284132,
+    "lng": -59.32071550000001
+   },
+   "geo_pendente": false
+  },
+  {
    "id": "1444418741690",
    "uf": "MT",
    "cidade": "POXOREU",
@@ -1672,9 +1693,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10324086",
    "tipo": "galpao",
    "geo": {
+    "fonte": "google",
     "lat": -15.5250787,
-    "lng": -54.2914537,
-    "fonte": "google"
+    "lng": -54.2914537
    },
    "geo_pendente": false
   },
@@ -1966,9 +1987,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10324099",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -11.8903359,
-    "lng": -55.5129628,
-    "fonte": "google"
+    "lng": -55.5129628
    },
    "geo_pendente": false
   },
@@ -2130,13 +2151,34 @@
    "desconto": 49.63,
    "financiamento": "Não",
    "descricao": "Casa, 0.00 de área total, 123.66 de área privativa, 360.00 de área do terreno,  3 qto(s), varanda, a.serv, WC, 1 sala(s), cozinha.",
-   "modalidade": "Venda Online",
+   "modalidade": "Venda Direta Online",
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8444400834201",
    "tipo": "casa",
    "geo": {
     "fonte": "google",
     "lat": -15.6578085,
     "lng": -56.1651703
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "10282358",
+   "uf": "MT",
+   "cidade": "VARZEA GRANDE",
+   "bairro": "SANTA ISABEL",
+   "endereco": "RUA OCEANO ATLANTICO, N. 00, ÁREA REMANESCENTE",
+   "preco": 1505655.03,
+   "valor_avaliacao": 2700000.0,
+   "desconto": 44.24,
+   "financiamento": "Não",
+   "descricao": "Gleba Urbana, 0.00 de área total, 0.00 de área privativa, 28270.00 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=10282358",
+   "tipo": "gleba urbana",
+   "geo": {
+    "fonte": "google",
+    "lat": -15.6460478,
+    "lng": -56.1743117
    },
    "geo_pendente": false
   },
