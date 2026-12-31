@@ -1,9 +1,9 @@
 {
  "uf": "AL",
- "data_geracao_caixa": "29/12/2026",
- "coletado_em": "30/12/2026 03:17",
+ "data_geracao_caixa": "30/12/2026",
+ "coletado_em": "31/12/2026 03:17",
  "fonte": "https://venda-imoveis.caixa.gov.br/listaweb/Lista_imoveis_AL.csv",
- "total": 82,
+ "total": 83,
  "colunas": [
   "id",
   "uf",
@@ -559,9 +559,9 @@
    "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555513027036",
    "tipo": "casa",
    "geo": {
+    "fonte": "google",
     "lat": -9.5478462,
-    "lng": -35.7846467,
-    "fonte": "google"
+    "lng": -35.7846467
    },
    "geo_pendente": false
   },
@@ -1360,6 +1360,27 @@
     "fonte": "google",
     "lat": -10.2946593,
     "lng": -36.3072639
+   },
+   "geo_pendente": false
+  },
+  {
+   "id": "8555520206501",
+   "uf": "AL",
+   "cidade": "OLHO D'AGUA DAS FLORES",
+   "bairro": "Centro",
+   "endereco": "RUA PREFEITO ARNOBIO SILVA, N. 85, CS 01",
+   "preco": 68797.93,
+   "valor_avaliacao": 115000.0,
+   "desconto": 40.18,
+   "financiamento": "Não",
+   "descricao": "Casa, 0.00 de área total, 89.90 de área privativa, 167.96 de área do terreno.",
+   "modalidade": "Venda Online",
+   "link": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnimovel=8555520206501",
+   "tipo": "casa",
+   "geo": {
+    "fonte": "google",
+    "lat": -9.5236904,
+    "lng": -37.29748
    },
    "geo_pendente": false
   },
